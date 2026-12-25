@@ -47,6 +47,8 @@ WEATHER_METRICS_PATH = DATA_DIR / "processed" / "multiple" / "weather_normals_20
 COUNTRY_ALIASES_PATH = DATA_DIR / "reference" / "country_aliases.json"
 M49_REGIONS_PATH = DATA_DIR / "reference" / "m49_regions.json"
 VISA_REQUIREMENTS_PATH = DATA_DIR / "reference" / "visa_requirements.json"
+AIRLINE_ROUTES_PATH = DATA_DIR / "processed" / "multiple" / "airline_routes_enhanced.csv"
+AIRPORTS_PATH = DATA_DIR / "reference" / "airports.json"
 
 # visa_requirements.json names its ~199 countries in plain English from its own
 # source site, not this project's country_aliases.json join key. Most match a
@@ -904,3 +906,64 @@ def load_beaches() -> list[dict] | None:
                 "country_code": row["country_code"] or None,
             })
     return beaches
+
+
+def load_airline_routes() -> dict[str, list[dict]] | None:
+    """Every route in airline_routes_enhanced.csv, grouped by airline code.
+
+    - Backs /operations-research. Same None-instead-of-raising rule as
+      load_beaches(): a missing file means the page says so rather than 500ing.
+    - Duplicate (airline, departure, destination) rows are collapsed -- the
+      source is a merge of several route dumps, and a route listed twice is
+      still one route for anyone exploring a network.
+    """
+    if not AIRLINE_ROUTES_PATH.exists():
+        print(f"[data_loader] {AIRLINE_ROUTES_PATH.name} not found -- /api/operations will be empty.")
+        return None
+
+    by_airline: dict[str, list[dict]] = {}
+    seen: set[tuple[str, str, str]] = set()
+    with open(AIRLINE_ROUTES_PATH, encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            code = (row.get("Airline ID") or "").strip()
+            dep = (row.get("Departure") or "").strip()
+            dst = (row.get("Destination") or "").strip()
+            if not code or not dep or not dst or (code, dep, dst) in seen:
+                continue
+            seen.add((code, dep, dst))
+            try:
+                distance_km = float(row["distance_km"]) if row.get("distance_km") else None
+            except ValueError:
+                distance_km = None
+            by_airline.setdefault(code, []).append({
+                "departure": dep,
+                "destination": dst,
+                "distance_km": distance_km,
+                "is_domestic": row.get("is_domestic") == "1",
+            })
+    return by_airline
+
+
+def load_airport_lookup() -> dict[str, dict]:
+    """IATA code -> {name, city, country, lat, lng} from airports.json.
+
+    Empty dict (not None) when the file is missing: callers only use it to
+    decorate route rows, and an undecorated route is still a route."""
+    if not AIRPORTS_PATH.exists():
+        return {}
+    with open(AIRPORTS_PATH, encoding="utf-8") as f:
+        airports = json.load(f).get("airports", [])
+    lookup = {}
+    for a in airports:
+        iata = a.get("iata")
+        if not iata or iata in lookup:
+            continue
+        lookup[iata] = {
+            "iata": iata,
+            "name": a.get("name"),
+            "city": a.get("city"),
+            "country": a.get("country"),
+            "lat": a.get("lat"),
+            "lng": a.get("lng"),
+        }
+    return lookup

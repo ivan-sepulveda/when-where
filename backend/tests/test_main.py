@@ -1516,3 +1516,32 @@ class TestTravelerRecommendations:
         }
         for row in body["recommendations"]:
             assert row["destination_key"] not in visited
+
+
+# --- /api/operations --------------------------------------------------------
+
+def test_operations_airlines_are_the_top_three_by_route_count(client):
+    body = client.get("/api/operations/airlines").json()
+    assert body["available"] is True
+    airlines = body["airlines"]
+    assert [a["rank"] for a in airlines] == [1, 2, 3]
+    counts = [a["route_count"] for a in airlines]
+    assert counts == sorted(counts, reverse=True)
+    for a in airlines:
+        assert a["name"] != a["code"], f"{a['code']} needs an AIRLINE_NAMES entry"
+        assert 0 <= a["domestic_route_count"] <= a["route_count"]
+
+
+def test_operations_routes_match_the_summary(client):
+    airline = client.get("/api/operations/airlines").json()["airlines"][0]
+    # Lower-case on purpose: the route upper-cases the code.
+    body = client.get(f"/api/operations/airlines/{airline['code'].lower()}/routes").json()
+    assert body["airline"] == airline
+    assert len(body["routes"]) == airline["route_count"]
+    assert len(body["airports"]) == airline["airport_count"]
+    pairs = {(r["departure"], r["destination"]) for r in body["routes"]}
+    assert len(pairs) == len(body["routes"]), "duplicate routes should be collapsed"
+
+
+def test_operations_routes_404_for_an_airline_not_offered(client):
+    assert client.get("/api/operations/airlines/ZZZ/routes").status_code == 404

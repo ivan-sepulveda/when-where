@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-05",
+ "generated": "2026-09-06",
  "generated_by": "data/scripts/multiple/export_dataset.py",
  "countable_only": false,
  "counts": {
@@ -9,11 +9,11 @@
   "interactions": 916
  },
  "sources": {
-  "travelers_anon.json": "2026-09-05T23:44:28",
-  "trips_enhanced.json": "2026-09-05T23:43:05",
-  "traveler_tags.json": "2026-09-05T23:44:28",
-  "trip_city_matches.json": "2026-09-05T23:44:28",
-  "monthly_scores_2025_by_city.json": "2026-07-20T04:15:11"
+  "travelers_anon.json": "2026-09-05T16:44:28",
+  "trips_enhanced.json": "2026-09-05T16:43:05",
+  "traveler_tags.json": "2026-09-05T16:44:28",
+  "trip_city_matches.json": "2026-09-05T16:44:28",
+  "monthly_scores_2025_by_city.json": "2026-07-19T21:15:11"
  },
  "notes": {
   "null_is_not_zero": "Blank scores mean unknown. See DATA_DICTIONARY.md.",

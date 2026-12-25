@@ -82,7 +82,7 @@ Boise|United States,Boise,United States,US,city,Americas,Northern America,1,1840
 Kailua-Kona|United States,Kailua-Kona,United States,US,city,Americas,Northern America,0,,,,,,8,2,0.0,0.0,0.0,7.0,1125.0,350.0,2,0.125,KOA,,,,,,,,,,,,,,
 Liberia|Costa Rica,Liberia,Costa Rica,CR,city,Americas,Central America,0,,,,,,8,2,0.0,0.0,0.0,8.0,1325.0,687.5,2,0.0,LIR,,,,,,,,,,,,,,
 Austin|United States,Austin,United States,US,city,Americas,Northern America,1,1840019590,0.0,6.12,0.7542,0.2458,7,3,0.0,0.0,0.0,4.0,925.0,275.0,4,0.1429,AUS,september,7.39,7.22,7.36,7.41,7.2,7.31,7.34,7.32,6.59,8.06,8.0,7.51,7.39
-Edinburgh|United Kingdom,Edinburgh,United Kingdom,GB,city,Europe,Northern Europe,1,1826492520,5.78,6.22,0.6479,0.3521,7,6,0.0,0.0,0.0,6.0,1787.5,817.5,2,0.1429,EDI,may,6.87,6.58,6.47,7.04,7.6,7.71,7.09,7.09,7.44,6.85,6.47,5.93,6.11
+Edinburgh|United Kingdom,Edinburgh,United Kingdom,GB,city,Europe,Northern Europe,1,1826492520,5.78,6.22,0.6479,0.3521,7,6,0.0,0.0,0.0,6.0,1787.5,817.5,2,0.1429,EDI,may,6.86,6.58,6.47,7.04,7.6,7.71,7.09,7.09,7.44,6.85,6.47,5.93,6.11
 Rio de Janeiro|Brazil,Rio de Janeiro,Brazil,BR,city,Americas,South America,1,1076887657,5.78,6.02,0.5458,0.4542,7,6,0.2857,0.0,0.0,7.0,900.0,600.0,1,0.2857,GIG,february,7.48,7.48,8.08,7.61,7.08,7.82,7.56,7.54,7.53,7.38,7.0,7.2,7.51
 Sacramento|United States,Sacramento,United States,US,city,Americas,Northern America,1,1840021491,0.0,4.06,0.7118,0.2882,7,1,0.0,0.0,0.0,0.0,,,2,0.0,SMF,june,7.75,7.92,7.14,7.27,8.03,8.4,8.5,8.43,7.22,8.19,7.66,7.37,6.92
 Shanghai|China,Shanghai,China,CN,city,Asia,Eastern Asia,1,1156073548,0.0,7.99,0.7618,0.2382,7,3,0.0,0.0,0.0,12.0,3650.0,1250.0,2,0.2857,PVG,january,7.25,7.86,7.46,7.23,7.78,7.39,6.4,6.9,6.36,6.87,7.48,7.54,7.78
@@ -215,10 +215,10 @@ Shannon|Ireland,Shannon,Ireland,IE,city,Europe,Northern Europe,0,,,,,,1,1,0.0,0.
 Split|Croatia,Split,Croatia,HR,city,Europe,Southern Europe,1,1191440208,6.71,4.82,0.3897,0.6103,1,1,0.0,0.0,0.0,5.0,,,1,1.0,SPU,,,,,,,,,,,,,,
 St. John's|Canada,St. John's,Canada,CA,city,Americas,Northern America,0,,,,,,1,1,0.0,0.0,0.0,5.0,,,1,1.0,YYT,,,,,,,,,,,,,,
 Tashkent|Uzbekistan,Tashkent,Uzbekistan,UZ,city,Asia,Central Asia,1,1860331871,2.89,0.0,0.4103,0.5897,1,1,0.0,0.0,0.0,5.0,,,1,1.0,TAS,september,7.31,6.08,5.97,7.45,7.82,8.15,7.02,7.21,7.17,8.27,8.05,7.96,6.53
-Tbilisi|Georgia,Tbilisi,Georgia,GE,city,Asia,Western Asia,1,1268203191,2.89,0.0,0.3141,0.6859,1,1,0.0,0.0,0.0,5.0,,,1,1.0,TBS,november,7.47,7.77,6.01,7.6,6.89,7.33,7.91,7.95,8.07,7.3,7.39,8.11,7.25
+Tbilisi|Georgia,Tbilisi,Georgia,GE,city,Asia,Western Asia,1,1268203191,2.89,0.0,0.3141,0.6859,1,1,0.0,0.0,0.0,5.0,,,1,1.0,TBS,november,7.46,7.77,6.01,7.6,6.89,7.33,7.91,7.95,8.07,7.3,7.39,8.11,7.25
 Tehran|Iran,Tehran,Iran,IR,city,Asia,Southern Asia,1,1364305026,5.78,0.0,0.3492,0.6508,1,1,0.0,0.0,0.0,5.0,,,1,1.0,IKA,june,7.81,7.89,6.46,7.85,7.92,8.35,8.45,7.17,7.26,8.34,8.28,8.21,7.57
 Tel Aviv|Israel,Tel Aviv,Israel,IL,city,Asia,Western Asia,1,1376401542,4.58,0.0,0.5531,0.4469,1,1,1.0,0.0,0.0,5.0,,,1,1.0,TLV,june,7.9,7.86,7.23,7.78,7.83,8.18,8.39,8.39,8.29,8.13,8.08,7.66,7.03
-Tripoli|Libya,Tripoli,Libya,LY,city,Africa,Northern Africa,1,1434201852,0.0,0.0,0.2822,0.7178,1,1,0.0,0.0,0.0,5.0,,,1,1.0,TIP,july,7.94,7.65,7.79,7.65,7.87,7.91,8.34,8.44,8.36,8.07,7.89,7.77,7.48
+Tripoli|Libya,Tripoli,Libya,LY,city,Africa,Northern Africa,1,1434201852,0.0,0.0,0.2822,0.7178,1,1,0.0,0.0,0.0,5.0,,,1,1.0,TIP,july,7.93,7.65,7.79,7.65,7.87,7.91,8.34,8.44,8.36,8.07,7.89,7.77,7.48
 Veracruz|Mexico,Veracruz,Mexico,MX,city,Americas,Central America,1,1484992153,0.0,0.0,0.3051,0.6949,1,1,1.0,0.0,0.0,4.0,675.0,425.0,1,0.0,VER,march,7.09,7.28,7.28,7.86,7.85,7.6,6.2,6.85,6.99,6.39,6.84,6.88,7.01
 Windhoek|Namibia,Windhoek,Namibia,NA,city,Africa,Southern Africa,1,1516802003,0.0,0.0,0.3518,0.6482,1,1,0.0,0.0,0.0,5.0,,,1,1.0,WDH,may,7.79,7.77,7.41,7.24,7.71,8.12,8.11,8.01,8.12,8.07,7.91,7.82,7.25
 Yangon|Burma,Yangon,Burma,MM,city,Asia,South-eastern Asia,0,,,,,,1,1,0.0,0.0,0.0,5.0,,,1,1.0,RGN,,,,,,,,,,,,,,

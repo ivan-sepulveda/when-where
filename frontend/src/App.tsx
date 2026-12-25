@@ -9,6 +9,9 @@ import FlightsByMonth from "./pages/FlightsByMonth";
 import Destinations from "./pages/Destinations";
 import DestinationDetail from "./pages/DestinationDetail";
 import RecSys from "./pages/RecSys";
+import OperationsResearch from "./pages/OperationsResearch";
+import OperationsResearchDisruptions from "./pages/OperationsResearchDisruptions";
+import OperationsResearchStaffing from "./pages/OperationsResearchStaffing";
 import TravelerDetail from "./pages/TravelerDetail";
 import { DepartureCountryProvider } from "./lib/departureCountry";
 import { getNextWeekRange } from "./lib/nextWeek";
@@ -95,6 +98,14 @@ function App() {
         {/* Same "URL only, not in the nav yet" treatment as the route above,
             for the same reason: it's a placeholder. See pages/RecSys.tsx. */}
         <Route path="/rec-sys" element={<RecSys />} />
+        {/* Same treatment -- not in NavBar yet, URL only. See
+            pages/OperationsResearch.tsx. */}
+        <Route path="/operations-research" element={<OperationsResearch />} />
+        <Route
+          path="/operations-research/disruptions"
+          element={<OperationsResearchDisruptions />}
+        />
+        <Route path="/operations-research/staffing" element={<OperationsResearchStaffing />} />
         {/* :travelerId is build_travelers.py's slug (e.g.
             "john-smith-american"), derived from the name and nationality it
             groups trips by -- so the URL shows what decided that this person

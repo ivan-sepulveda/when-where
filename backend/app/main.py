@@ -53,6 +53,8 @@ from .data_loader import (
     load_visa_requirements,
     resolve_travelers_path,
     load_beaches,
+    load_airline_routes,
+    load_airport_lookup,
 )
 from .scoring import (
     combine_domain_scores,
@@ -169,6 +171,10 @@ CITY_WEATHER_SCORES = load_city_weather_scores()
 CITY_WEATHER_METRICS = load_city_weather_metrics()
 CITY_CLUSTER_REPRESENTATIVES = load_city_cluster_representatives()
 VISA_REQUIREMENTS = load_visa_requirements()
+# /operations-research: routes grouped by airline code, plus an IATA lookup to
+# name the airports on them. See load_airline_routes().
+AIRLINE_ROUTES = load_airline_routes()
+AIRPORT_LOOKUP = load_airport_lookup()
 
 
 class DestinationScore(BaseModel):
@@ -861,6 +867,7 @@ def health():
         "travelers_source": resolve_travelers_path().name if resolve_travelers_path() else None,
         "city_clusters": len(set(CITY_CLUSTER_REPRESENTATIVES.values())),
         "countries_with_visa_requirements": len(VISA_REQUIREMENTS),
+        "airlines_with_routes": len(AIRLINE_ROUTES) if AIRLINE_ROUTES is not None else None,
     }
 
 
@@ -1533,3 +1540,123 @@ def visa_requirements(departure_country: str):
         departure_country_name=entry["country_name"] if entry is not None else None,
         requirements=entry["requirements"] if entry is not None else {},
     )
+
+
+
+# --- Operations Research -----------------------------------------------------
+#
+# /operations-research lets a user pick one of the busiest airlines and explore
+# or edit its route network. Nothing the user does is stored server-side: these
+# routes are read-only, and edits live in the browser's sessionStorage (see
+# frontend/src/lib/operations.ts).
+
+# How many airlines the picker offers. "Busiest" = most distinct routes in
+# airline_routes_enhanced.csv -- the only volume measure the file has (no
+# frequencies or seat counts).
+OPERATIONS_AIRLINE_COUNT = 3
+
+# The routes file carries only IATA airline codes. Names for the carriers that
+# can plausibly rank in the top few; anything else falls back to its code.
+AIRLINE_NAMES = {
+    "FR": "Ryanair",
+    "AA": "American Airlines",
+    "UA": "United Airlines",
+    "DL": "Delta Air Lines",
+    "MU": "China Eastern Airlines",
+    "CZ": "China Southern Airlines",
+    "US": "US Airways",
+    "CA": "Air China",
+}
+
+
+class OperationsAirline(BaseModel):
+    code: str
+    name: str
+    rank: int
+    route_count: int
+    airport_count: int
+    domestic_route_count: int
+
+
+class OperationsAirlinesResponse(BaseModel):
+    available: bool
+    airlines: list[OperationsAirline]
+
+
+class OperationsAirport(BaseModel):
+    iata: str
+    name: Optional[str] = None
+    city: Optional[str] = None
+    country: Optional[str] = None
+    lat: Optional[float] = None
+    lng: Optional[float] = None
+    route_count: int
+
+
+class OperationsRoute(BaseModel):
+    departure: str
+    destination: str
+    distance_km: Optional[float] = None
+    is_domestic: bool
+
+
+class OperationsRoutesResponse(BaseModel):
+    airline: OperationsAirline
+    airports: list[OperationsAirport]
+    routes: list[OperationsRoute]
+
+
+def _operations_airline_summaries() -> list[dict]:
+    ranked = sorted(
+        (AIRLINE_ROUTES or {}).items(),
+        key=lambda item: (-len(item[1]), item[0]),
+    )[:OPERATIONS_AIRLINE_COUNT]
+    summaries = []
+    for rank, (code, routes) in enumerate(ranked, start=1):
+        airports = {r["departure"] for r in routes} | {r["destination"] for r in routes}
+        summaries.append({
+            "code": code,
+            "name": AIRLINE_NAMES.get(code, code),
+            "rank": rank,
+            "route_count": len(routes),
+            "airport_count": len(airports),
+            "domestic_route_count": sum(1 for r in routes if r["is_domestic"]),
+        })
+    return summaries
+
+
+@app.get("/api/operations/airlines", response_model=OperationsAirlinesResponse)
+def operations_airlines():
+    """The airlines /operations-research offers: the top
+    OPERATIONS_AIRLINE_COUNT by distinct route count."""
+    return {"available": AIRLINE_ROUTES is not None, "airlines": _operations_airline_summaries()}
+
+
+@app.get("/api/operations/airlines/{code}/routes", response_model=OperationsRoutesResponse)
+def operations_airline_routes(code: str):
+    """One offered airline's full network: every route plus every airport it
+    touches (with coordinates, so the frontend can compute distances for
+    routes the user adds while editing).
+
+    404 for any airline not in the picker -- the page only ever asks for those,
+    and serving arbitrary carriers would quietly widen the feature."""
+    summary = next(
+        (a for a in _operations_airline_summaries() if a["code"] == code.upper()),
+        None,
+    )
+    if summary is None:
+        raise HTTPException(status_code=404, detail=f"Airline '{code}' is not offered on /operations-research.")
+
+    routes = AIRLINE_ROUTES[summary["code"]]
+    counts: dict[str, int] = {}
+    for r in routes:
+        counts[r["departure"]] = counts.get(r["departure"], 0) + 1
+        counts[r["destination"]] = counts.get(r["destination"], 0) + 1
+
+    airports = []
+    for iata, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])):
+        info = AIRPORT_LOOKUP.get(iata, {})
+        airports.append({**info, "iata": iata, "route_count": n})
+
+    ordered = sorted(routes, key=lambda r: (r["departure"], r["destination"]))
+    return {"airline": summary, "airports": airports, "routes": ordered}

@@ -1278,3 +1278,240 @@ h1 {
 .flights-by-month-table tbody th {
   color: inherit;
 }
+
+/* ---- /operations-research (OperationsResearch.tsx) ---- */
+
+.ops-muted {
+  color: #9aa4b1;
+  font-size: 0.9rem;
+}
+
+.ops-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  font-size: 0.9rem;
+  color: #6b7480;
+}
+
+.ops-step-current {
+  color: #f2f2f2;
+  font-weight: 600;
+}
+
+.ops-step-done {
+  color: #9aa4b1;
+}
+
+.ops-link-button {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #6ea8fe;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Same card box and hover affordance as .traveler-card. */
+.ops-card-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.6rem;
+}
+
+.ops-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  width: 100%;
+  height: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid #3a3f47;
+  border-radius: 8px;
+  background: #161b22;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ops-card:hover,
+.ops-card:focus-visible {
+  border-color: #3b82f6;
+}
+
+.ops-card-rank {
+  font-size: 0.8rem;
+  color: #9aa4b1;
+}
+
+.ops-card-title {
+  font-weight: 600;
+}
+
+.ops-card-meta {
+  font-size: 0.85rem;
+  color: #9aa4b1;
+}
+
+.ops-card-badge {
+  margin-top: 0.2rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: #1f2a3a;
+  color: #9cc3ff;
+  font-size: 0.75rem;
+}
+
+.ops-note {
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid #3b82f6;
+  background: #111820;
+  font-size: 0.9rem;
+}
+
+.ops-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.6rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.ops-stat {
+  display: flex;
+  flex-direction: column;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #3a3f47;
+  border-radius: 8px;
+  background: #161b22;
+}
+
+.ops-stat-value {
+  font-size: 1.3rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.ops-stat-label {
+  font-size: 0.8rem;
+  color: #9aa4b1;
+}
+
+.ops-hub-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.5rem;
+  line-height: 1.7;
+}
+
+.ops-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.ops-controls input,
+.ops-controls select {
+  flex: 1 1 160px;
+  min-width: 0;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #3a3f47;
+  border-radius: 6px;
+  background: #0f141a;
+  color: inherit;
+  font: inherit;
+}
+
+.ops-controls select {
+  flex: 0 0 auto;
+}
+
+.ops-small-button {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid #3a3f47;
+  border-radius: 6px;
+  background: #161b22;
+  color: inherit;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.ops-small-button:hover {
+  border-color: #3b82f6;
+}
+
+.ops-table-wrap {
+  overflow-x: auto;
+}
+
+.ops-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.ops-table th,
+.ops-table td {
+  padding: 0.35rem 0.6rem 0.35rem 0;
+  text-align: left;
+  border-bottom: 1px solid #20262e;
+  vertical-align: middle;
+}
+
+.ops-table thead th {
+  font-weight: 500;
+  color: #9aa4b1;
+}
+
+.ops-table .ops-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ops-tag-new {
+  margin-left: 0.4rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: #16331f;
+  color: #7ee2a0;
+  font-size: 0.72rem;
+}
+
+.ops-add-form {
+  margin: 1rem 0 1.5rem;
+}
+
+.ops-error {
+  color: #ff8a8a;
+  font-size: 0.9rem;
+}
+
+.ops-change-list {
+  margin: 0 0 0.75rem;
+  padding-left: 1.2rem;
+  line-height: 1.8;
+  font-size: 0.9rem;
+}
+
+.ops-change-add {
+  color: #7ee2a0;
+}
+
+.ops-change-remove {
+  color: #ff8a8a;
+}
+
+.ops-footer {
+  margin-top: 3rem;
+}
