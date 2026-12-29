@@ -450,7 +450,42 @@ h1 {
 }
 
 .about-sources a {
-  color: #3b82f6;
+  color: #6ea8fe;
+}
+
+.about-sources li {
+  line-height: 1.5;
+}
+
+/* Terms and privacy: long text, so more air than the app pages need. */
+.legal-page p,
+.legal-page li {
+  line-height: 1.6;
+}
+
+.legal-page h2 {
+  margin-top: 2.25rem;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid #3a3f47;
+  color: #b6bdc7;
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  list-style-type: "";
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+  padding: 0;
 }
 
 .destination-detail-weather-note {

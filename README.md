@@ -89,3 +89,9 @@ weather score resolved against those specific dates. See
 - Domestic air passenger data from Mexico's [Agencia Federal de Aviación Civil (AFAC)](https://www.gob.mx/afac/acciones-y-programas/estadisticas-280404), Monthly Bulletin of Operational Statistics.
 - Hiking trail counts from [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, via the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API), licensed under [ODbL](https://opendatacommons.org/licenses/odbl/). **License nuance** — unlike this project's CC BY sources, ODbL requires share-alike for derivative/produced databases in addition to attribution; see `data/README.md` for details before this goes beyond personal/internal use.
 - Visa requirement data (`data/reference/visa_requirements.json`) from [Passport Index](https://www.passportindex.org).
+- Beach locations from [GeoNames](https://www.geonames.org), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Airport data from [OpenFlights](https://openflights.org/data), licensed under [ODbL](https://opendatacommons.org/licenses/odbl/). OpenFlights asks for a separate license for commercial use.
+- Travel advisories based on [UK foreign travel advice](https://www.gov.uk/foreign-travel-advice). Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+- Museum lists and TV episode details from Wikipedia contributors, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+See [`data/LICENSES.md`](data/LICENSES.md) for the terms on the derived data files, and the site's About page for the full list of credits.

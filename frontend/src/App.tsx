@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { Route, Routes, useNavigate } from "react-router";
+import Footer from "./components/Footer";
 import NavBar from "./components/NavBar";
 import RouteFocus, { CONTENT_ID } from "./components/RouteFocus";
 import About from "./pages/About";
@@ -10,10 +11,12 @@ import FlightsByMonth from "./pages/FlightsByMonth";
 import Destinations from "./pages/Destinations";
 import DestinationDetail from "./pages/DestinationDetail";
 import NotFound from "./pages/NotFound";
+import Privacy from "./pages/Privacy";
 import RecSys from "./pages/RecSys";
 import OperationsResearch from "./pages/OperationsResearch";
 import OperationsResearchDisruptions from "./pages/OperationsResearchDisruptions";
 import OperationsResearchStaffing from "./pages/OperationsResearchStaffing";
+import Terms from "./pages/Terms";
 import TravelerDetail from "./pages/TravelerDetail";
 import { DepartureCountryProvider } from "./lib/departureCountry";
 import { getNextWeekRange } from "./lib/nextWeek";
@@ -101,6 +104,8 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/privacy" element={<Privacy />} />
           {/* Deliberately not in NavBar -- reachable directly by URL only. */}
           <Route path="/country-specific-sources" element={<CountrySpecificSources />} />
           {/* Same "URL only, not in the nav yet" treatment as the route above,
@@ -139,6 +144,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </RouteFocus>
+      <Footer />
     </DepartureCountryProvider>
   );
 }

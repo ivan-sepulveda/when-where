@@ -1,5 +1,5 @@
 import { useEffect, useRef, type ReactNode } from "react";
-import { useLocation } from "react-router";
+import { useLocation, useNavigationType } from "react-router";
 import { PAGE_ANNOUNCER_ID } from "../lib/pageTitle";
 
 export const CONTENT_ID = "content";
@@ -8,8 +8,13 @@ export const CONTENT_ID = "content";
 // the next Tab press starts at the new page instead of wherever the clicked
 // link used to be. Changing only the query string (a filter or a sort) leaves
 // focus on the control being used.
+//
+// Following a link also starts the new page at its top. Without that, the links
+// in the footer open a page already scrolled to its end. Back and forward are
+// left alone, because the browser restores their scroll position itself.
 export default function RouteFocus({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
+  const navigationType = useNavigationType();
   const contentRef = useRef<HTMLDivElement>(null);
   const previousPath = useRef(pathname);
 
@@ -17,7 +22,8 @@ export default function RouteFocus({ children }: { children: ReactNode }) {
     if (previousPath.current === pathname) return;
     previousPath.current = pathname;
     contentRef.current?.focus({ preventScroll: true });
-  }, [pathname]);
+    if (navigationType !== "POP") window.scrollTo(0, 0);
+  }, [pathname, navigationType]);
 
   return (
     <>
