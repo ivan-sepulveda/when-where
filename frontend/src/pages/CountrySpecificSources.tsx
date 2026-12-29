@@ -1,3 +1,6 @@
+import NewTabHint from "../components/NewTabHint";
+import { usePageTitle } from "../lib/pageTitle";
+
 // Not linked from NavBar on purpose -- reachable directly at
 // /country-specific-sources. Lists the per-country/region tourism data
 // sources pulled in data/ (see data/README.md's "Sources" section and
@@ -63,6 +66,7 @@ const SOURCES_BY_CONTINENT: { continent: string; sources: Source[] }[] = [
 ];
 
 export default function CountrySpecificSources() {
+  usePageTitle("Country-specific sources");
   return (
     <main className="page">
       <h1>Country-specific sources</h1>
@@ -80,6 +84,7 @@ export default function CountrySpecificSources() {
                 {source.url ? (
                   <a href={source.url} target="_blank" rel="noreferrer">
                     {source.name}
+                    <NewTabHint />
                   </a>
                 ) : (
                   source.name

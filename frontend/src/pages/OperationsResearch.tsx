@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { Link } from "react-router";
 import {
   EMPTY_EDITS,
@@ -19,6 +19,7 @@ import {
   type RouteEdits,
 } from "../lib/operations";
 import { API_BASE_URL } from "../lib/apiBaseUrl";
+import { usePageTitle } from "../lib/pageTitle";
 
 // Operations Research: pick one of the three busiest airlines in the routes
 // data, then explore or edit its route network.
@@ -29,6 +30,7 @@ import { API_BASE_URL } from "../lib/apiBaseUrl";
 // Nothing is saved anywhere but this tab's sessionStorage (see
 // lib/operations.ts). Like /rec-sys, this isn't linked from NavBar yet.
 export default function OperationsResearch() {
+  usePageTitle("Operations Research");
   const [session, setSession] = useState<OperationsSession>(loadSession);
 
   useEffect(() => {
@@ -40,9 +42,18 @@ export default function OperationsResearch() {
 
   const edits = (session.airlineCode && session.edits[session.airlineCode]) || EMPTY_EDITS;
 
-  const setView = (view: OperationsView) => setSession((s) => ({ ...s, view }));
-  const pickAirline = (code: string | null) =>
+  // True once the user has moved between steps. Each move removes the button
+  // that was pressed, so the new step's heading takes focus (see StepHeading);
+  // on first load nothing should steal it.
+  const hasMoved = useRef(false);
+  const setView = (view: OperationsView) => {
+    hasMoved.current = true;
+    setSession((s) => ({ ...s, view }));
+  };
+  const pickAirline = (code: string | null) => {
+    hasMoved.current = true;
     setSession((s) => ({ ...s, airlineCode: code, view: "menu" }));
+  };
   const setEdits = (next: RouteEdits) =>
     setSession((s) =>
       s.airlineCode ? { ...s, edits: { ...s.edits, [s.airlineCode]: next } } : s,
@@ -59,7 +70,10 @@ export default function OperationsResearch() {
       <p className="tagline">Explore and reshape the route network of one of the world's busiest airlines.</p>
 
       <ol className="ops-steps" aria-label="Progress">
-        <li className={session.airlineCode ? "ops-step-done" : "ops-step-current"}>
+        <li
+          className={session.airlineCode ? "ops-step-done" : "ops-step-current"}
+          aria-current={session.airlineCode ? undefined : "step"}
+        >
           {session.airlineCode ? (
             <button type="button" className="ops-link-button" onClick={() => pickAirline(null)}>
               1. {selected?.name ?? session.airlineCode}
@@ -72,6 +86,7 @@ export default function OperationsResearch() {
           className={
             !session.airlineCode ? "" : session.view === "menu" ? "ops-step-current" : "ops-step-done"
           }
+          aria-current={session.airlineCode ? "step" : undefined}
         >
           {session.airlineCode && session.view !== "menu" ? (
             <button type="button" className="ops-link-button" onClick={() => setView("menu")}>
@@ -83,9 +98,9 @@ export default function OperationsResearch() {
         </li>
       </ol>
 
-      {airlines.status === "loading" && <p className="ops-muted">Loading airlines…</p>}
+      {airlines.status === "loading" && <p className="ops-muted" role="status">Loading airlines…</p>}
       {airlines.status === "error" && (
-        <p className="ops-muted">
+        <p className="ops-muted" role="alert">
           Couldn't load airlines ({airlines.message}). Is the API running at {API_BASE_URL}?
         </p>
       )}
@@ -95,7 +110,7 @@ export default function OperationsResearch() {
 
       {airlines.status === "ready" && airlines.data.available && !session.airlineCode && (
         <section>
-          <h2>Step 1 · Pick an airline</h2>
+          <StepHeading takeFocus={hasMoved.current}>Step 1 · Pick an airline</StepHeading>
           <p className="ops-muted">The three airlines with the most routes in our data.</p>
           <ul className="ops-card-grid">
             {airlines.data.airlines.map((a) => (
@@ -120,10 +135,10 @@ export default function OperationsResearch() {
       )}
 
       {session.airlineCode && network?.status === "loading" && (
-        <p className="ops-muted">Loading routes…</p>
+        <p className="ops-muted" role="status">Loading routes…</p>
       )}
       {session.airlineCode && network?.status === "error" && (
-        <p className="ops-muted">
+        <p className="ops-muted" role="alert">
           Couldn't load routes for {session.airlineCode} ({network.message}).{" "}
           <button type="button" className="ops-link-button" onClick={() => pickAirline(null)}>
             Pick another airline
@@ -134,11 +149,23 @@ export default function OperationsResearch() {
       {session.airlineCode && network?.status === "ready" && (
         <>
           {session.view === "menu" && (
-            <ModeMenu network={network.data} edits={edits} onChoose={setView} />
+            <ModeMenu
+              network={network.data}
+              edits={edits}
+              onChoose={setView}
+              takeFocus={hasMoved.current}
+            />
           )}
-          {session.view === "explore" && <ExploreRoutes network={network.data} edits={edits} />}
+          {session.view === "explore" && (
+            <ExploreRoutes network={network.data} edits={edits} takeFocus={hasMoved.current} />
+          )}
           {session.view === "edit" && (
-            <EditRoutes network={network.data} edits={edits} onChange={setEdits} />
+            <EditRoutes
+              network={network.data}
+              edits={edits}
+              onChange={setEdits}
+              takeFocus={hasMoved.current}
+            />
           )}
         </>
       )}
@@ -151,21 +178,41 @@ export default function OperationsResearch() {
   );
 }
 
+// A step's heading. Takes focus when the step replaces another one, which both
+// announces the step and lets Tab continue from it.
+function StepHeading({ takeFocus, children }: { takeFocus: boolean; children: ReactNode }) {
+  const ref = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (takeFocus) ref.current?.focus();
+    // Only when the step appears, not whenever the flag changes.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  return (
+    <h2 ref={ref} tabIndex={-1}>
+      {children}
+    </h2>
+  );
+}
+
 // --- Step 2 -------------------------------------------------------------------
 
 function ModeMenu({
   network,
   edits,
   onChoose,
+  takeFocus,
 }: {
   network: OperationsNetwork;
   edits: RouteEdits;
   onChoose: (view: OperationsView) => void;
+  takeFocus: boolean;
 }) {
   const n = editCount(edits);
   return (
     <section>
-      <h2>Step 2 · What would you like to do with {network.airline.name}?</h2>
+      <StepHeading takeFocus={takeFocus}>
+        Step 2 · What would you like to do with {network.airline.name}?
+      </StepHeading>
       <ul className="ops-card-grid">
         <li>
           <button type="button" className="ops-card" onClick={() => onChoose("explore")}>
@@ -231,28 +278,55 @@ function RouteTable({
   airports,
   addedKeys,
   action,
+  labelledBy,
+  resetKey,
 }: {
   routes: OperationsRoute[];
   airports: Map<string, OperationsAirport>;
   addedKeys?: Set<string>;
   action?: { label: string; onClick: (route: OperationsRoute) => void };
+  labelledBy: string;
+  // The filter and sort in use. Changing them goes back to the first page;
+  // removing one route doesn't, or it would throw the user up the list.
+  resetKey: string;
 }) {
   const [shown, setShown] = useState(PAGE_SIZE);
-  useEffect(() => setShown(PAGE_SIZE), [routes]);
+  useEffect(() => setShown(PAGE_SIZE), [resetKey]);
 
-  if (routes.length === 0) return <p className="ops-muted">No routes match.</p>;
+  // Pressing a row's button can remove the row. Moving focus to the next
+  // row's button first keeps a keyboard user's place in the table.
+  function runAction(button: HTMLButtonElement, route: OperationsRoute) {
+    const row = button.closest("tr");
+    const neighbour = row?.nextElementSibling ?? row?.previousElementSibling;
+    neighbour?.querySelector("button")?.focus();
+    action?.onClick(route);
+  }
+
+  if (routes.length === 0)
+    return (
+      <p className="ops-muted" role="status">
+        No routes match.
+      </p>
+    );
 
   return (
     <>
-      <div className="ops-table-wrap">
-        <table className="ops-table">
+      {/* Focusable so that the arrow keys can scroll it on a narrow screen. */}
+      <div className="ops-table-wrap" role="region" aria-labelledby={labelledBy} tabIndex={0}>
+        <table className="ops-table" aria-labelledby={labelledBy}>
           <thead>
             <tr>
-              <th>From</th>
-              <th>To</th>
-              <th className="ops-num">Distance</th>
-              <th>Type</th>
-              {action && <th aria-label="Actions" />}
+              <th scope="col">From</th>
+              <th scope="col">To</th>
+              <th scope="col" className="ops-num">
+                Distance
+              </th>
+              <th scope="col">Type</th>
+              {action && (
+                <th scope="col">
+                  <span className="visually-hidden">Actions</span>
+                </th>
+              )}
             </tr>
           </thead>
           <tbody>
@@ -273,8 +347,16 @@ function RouteTable({
                 </td>
                 {action && (
                   <td>
-                    <button type="button" className="ops-small-button" onClick={() => action.onClick(r)}>
+                    <button
+                      type="button"
+                      className="ops-small-button"
+                      onClick={(e) => runAction(e.currentTarget, r)}
+                    >
                       {action.label}
+                      <span className="visually-hidden">
+                        {" "}
+                        {r.departure} to {r.destination}
+                      </span>
                     </button>
                   </td>
                 )}
@@ -284,7 +366,9 @@ function RouteTable({
         </table>
       </div>
       <p className="ops-muted">
-        Showing {Math.min(shown, routes.length).toLocaleString()} of {routes.length.toLocaleString()}
+        <span role="status">
+          Showing {Math.min(shown, routes.length).toLocaleString()} of {routes.length.toLocaleString()}
+        </span>
         {shown < routes.length && (
           <>
             {" "}
@@ -301,7 +385,15 @@ function RouteTable({
 
 // --- Explore ------------------------------------------------------------------
 
-function ExploreRoutes({ network, edits }: { network: OperationsNetwork; edits: RouteEdits }) {
+function ExploreRoutes({
+  network,
+  edits,
+  takeFocus,
+}: {
+  network: OperationsNetwork;
+  edits: RouteEdits;
+  takeFocus: boolean;
+}) {
   const airports = useAirportIndex(network);
   const routes = useMemo(() => applyEdits(network.routes, edits), [network, edits]);
   const addedKeys = useMemo(() => new Set(edits.added.map(routeKey)), [edits]);
@@ -338,7 +430,7 @@ function ExploreRoutes({ network, edits }: { network: OperationsNetwork; edits: 
 
   return (
     <section>
-      <h2>Explore routes · {network.airline.name}</h2>
+      <StepHeading takeFocus={takeFocus}>Explore routes · {network.airline.name}</StepHeading>
       {editCount(edits) > 0 && (
         <p className="ops-note">
           Includes your {editCount(edits)} edit{editCount(edits) === 1 ? "" : "s"} from this session.
@@ -367,9 +459,15 @@ function ExploreRoutes({ network, edits }: { network: OperationsNetwork; edits: 
         ))}
       </ol>
 
-      <h3>All routes</h3>
+      <h3 id="ops-all-routes">All routes</h3>
       <RouteControls query={query} onQuery={setQuery} sort={sort} onSort={setSort} />
-      <RouteTable routes={visible} airports={airports} addedKeys={addedKeys} />
+      <RouteTable
+        routes={visible}
+        airports={airports}
+        addedKeys={addedKeys}
+        labelledBy="ops-all-routes"
+        resetKey={`${sort}|${query}`}
+      />
     </section>
   );
 }
@@ -418,10 +516,12 @@ function EditRoutes({
   network,
   edits,
   onChange,
+  takeFocus,
 }: {
   network: OperationsNetwork;
   edits: RouteEdits;
   onChange: (next: RouteEdits) => void;
+  takeFocus: boolean;
 }) {
   const airports = useAirportIndex(network);
   const routes = useMemo(() => applyEdits(network.routes, edits), [network, edits]);
@@ -437,6 +537,10 @@ function EditRoutes({
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState<SortKey>("az");
+  // What the last edit did, for the live region below: the visible result is
+  // a row appearing or vanishing somewhere else on the page.
+  const [message, setMessage] = useState("");
+  const changesHeading = useRef<HTMLHeadingElement>(null);
 
   const visible = useMemo(
     () => sortRoutes(routes.filter((r) => matchesQuery(r, query, airports)), sort),
@@ -467,6 +571,7 @@ function EditRoutes({
     } else {
       onChange({ ...edits, added: [...edits.added, buildRoute(dep, dst)] });
     }
+    setMessage(`Added ${dep.iata} to ${dst.iata}.`);
     setFrom("");
     setTo("");
   }
@@ -478,17 +583,21 @@ function EditRoutes({
     } else {
       onChange({ ...edits, removed: [...edits.removed, key] });
     }
+    setMessage(`Removed ${route.departure} to ${route.destination}.`);
   }
 
   function restoreRoute(key: string) {
     onChange({ ...edits, removed: edits.removed.filter((k) => k !== key) });
+    setMessage(`Restored ${key.replace("-", " to ")}.`);
+    // The pressed button is about to disappear with its line.
+    changesHeading.current?.focus();
   }
 
   const n = editCount(edits);
 
   return (
     <section>
-      <h2>Edit routes · {network.airline.name}</h2>
+      <StepHeading takeFocus={takeFocus}>Edit routes · {network.airline.name}</StepHeading>
       <p className="ops-muted">
         Edits live in this browser tab only. They survive a reload, and disappear when you close the tab.
       </p>
@@ -509,6 +618,8 @@ function EditRoutes({
             value={from}
             onChange={(e) => setFrom(e.target.value)}
             aria-label="Departure airport"
+            aria-invalid={error !== null}
+            aria-describedby={error ? "ops-add-error" : undefined}
           />
           <input
             list="ops-airports"
@@ -516,15 +627,27 @@ function EditRoutes({
             value={to}
             onChange={(e) => setTo(e.target.value)}
             aria-label="Destination airport"
+            aria-invalid={error !== null}
+            aria-describedby={error ? "ops-add-error" : undefined}
           />
           <button type="submit" className="ops-small-button">
             Add
           </button>
         </div>
-        {error && <p className="ops-error">{error}</p>}
+        {error && (
+          <p id="ops-add-error" className="ops-error" role="alert">
+            {error}
+          </p>
+        )}
       </form>
 
-      <h3>Your changes {n > 0 && <span className="ops-muted">({n})</span>}</h3>
+      <p className="visually-hidden" role="status">
+        {message}
+      </p>
+
+      <h3 ref={changesHeading} tabIndex={-1}>
+        Your changes {n > 0 && <span className="ops-muted">({n})</span>}
+      </h3>
       {n === 0 ? (
         <p className="ops-muted">No changes yet.</p>
       ) : (
@@ -536,8 +659,19 @@ function EditRoutes({
                 {r.distance_km != null && (
                   <span className="ops-muted"> · {Math.round(r.distance_km).toLocaleString()} km</span>
                 )}{" "}
-                <button type="button" className="ops-link-button" onClick={() => removeRoute(r)}>
+                <button
+                  type="button"
+                  className="ops-link-button"
+                  onClick={() => {
+                    removeRoute(r);
+                    changesHeading.current?.focus();
+                  }}
+                >
                   undo
+                  <span className="visually-hidden">
+                    {" "}
+                    adding {r.departure} to {r.destination}
+                  </span>
                 </button>
               </li>
             ))}
@@ -548,25 +682,35 @@ function EditRoutes({
                   <span className="ops-change-remove">− removed</span>{" "}
                   {r ? `${r.departure} → ${r.destination}` : key}{" "}
                   <button type="button" className="ops-link-button" onClick={() => restoreRoute(key)}>
-                    restore
+                    restore<span className="visually-hidden"> {key.replace("-", " to ")}</span>
                   </button>
                 </li>
               );
             })}
           </ul>
-          <button type="button" className="ops-small-button" onClick={() => onChange(EMPTY_EDITS)}>
+          <button
+            type="button"
+            className="ops-small-button"
+            onClick={() => {
+              onChange(EMPTY_EDITS);
+              setMessage("Discarded all changes.");
+              changesHeading.current?.focus();
+            }}
+          >
             Discard all changes
           </button>
         </>
       )}
 
-      <h3>Current routes</h3>
+      <h3 id="ops-current-routes">Current routes</h3>
       <RouteControls query={query} onQuery={setQuery} sort={sort} onSort={setSort} />
       <RouteTable
         routes={visible}
         airports={airports}
         addedKeys={addedKeys}
         action={{ label: "Remove", onClick: removeRoute }}
+        labelledBy="ops-current-routes"
+        resetKey={`${sort}|${query}`}
       />
     </section>
   );

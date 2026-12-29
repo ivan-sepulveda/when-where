@@ -174,6 +174,31 @@ export default function PreferenceRadarChart({ title, axes, caption, emptyMessag
       </div>
 
       <p className="share-bar-caption">{caption}</p>
+
+      {/* The same numbers the tooltip shows, reachable without a pointer. */}
+      <details className="share-bar-table">
+        <summary>
+          View as table<span className="visually-hidden">: {title}</span>
+        </summary>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Preference</th>
+              <th scope="col">Value</th>
+              <th scope="col">Based on</th>
+            </tr>
+          </thead>
+          <tbody>
+            {axes.map((axis) => (
+              <tr key={axis.key}>
+                <th scope="row">{axis.label}</th>
+                <td>{formatPercent01(axis.value)}</td>
+                <td>{describeAxis(axis)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </details>
     </section>
   );
 }

@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Route, Routes, useNavigate } from "react-router";
 import NavBar from "./components/NavBar";
+import RouteFocus, { CONTENT_ID } from "./components/RouteFocus";
 import About from "./pages/About";
 import CityDetail from "./pages/CityDetail";
 import CountrySpecificSources from "./pages/CountrySpecificSources";
@@ -8,6 +9,7 @@ import Beaches from "./pages/Beaches";
 import FlightsByMonth from "./pages/FlightsByMonth";
 import Destinations from "./pages/Destinations";
 import DestinationDetail from "./pages/DestinationDetail";
+import NotFound from "./pages/NotFound";
 import RecSys from "./pages/RecSys";
 import OperationsResearch from "./pages/OperationsResearch";
 import OperationsResearchDisruptions from "./pages/OperationsResearchDisruptions";
@@ -15,11 +17,13 @@ import OperationsResearchStaffing from "./pages/OperationsResearchStaffing";
 import TravelerDetail from "./pages/TravelerDetail";
 import { DepartureCountryProvider } from "./lib/departureCountry";
 import { getNextWeekRange } from "./lib/nextWeek";
+import { usePageTitle } from "./lib/pageTitle";
 
 const INTERESTS = ["Hiking", "Beaches", "Food & culture", "Nightlife"] as const;
 type Interest = (typeof INTERESTS)[number];
 
 function Home() {
+  usePageTitle("Plan a trip");
   const navigate = useNavigate();
   const [interest, setInterest] = useState<Interest>("Food & culture");
 
@@ -89,46 +93,52 @@ function Home() {
 function App() {
   return (
     <DepartureCountryProvider>
+      <a href={`#${CONTENT_ID}`} className="skip-link">
+        Skip to main content
+      </a>
       <NavBar />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        {/* Deliberately not in NavBar -- reachable directly by URL only. */}
-        <Route path="/country-specific-sources" element={<CountrySpecificSources />} />
-        {/* Same "URL only, not in the nav yet" treatment as the route above,
-            for the same reason: it's a placeholder. See pages/RecSys.tsx. */}
-        <Route path="/rec-sys" element={<RecSys />} />
-        {/* Same treatment -- not in NavBar yet, URL only. See
-            pages/OperationsResearch.tsx. */}
-        <Route path="/operations-research" element={<OperationsResearch />} />
-        <Route
-          path="/operations-research/disruptions"
-          element={<OperationsResearchDisruptions />}
-        />
-        <Route path="/operations-research/staffing" element={<OperationsResearchStaffing />} />
-        {/* :travelerId is build_travelers.py's slug (e.g.
-            "john-smith-american"), derived from the name and nationality it
-            groups trips by -- so the URL shows what decided that this person
-            is one person. */}
-        <Route path="/rec-sys/travelers/:travelerId" element={<TravelerDetail />} />
-        <Route path="/beaches" element={<Beaches />} />
-        <Route path="/flights-by-month" element={<FlightsByMonth />} />
-        <Route path="/destinations" element={<Destinations />} />
-        {/* :cityId is a simplemaps_id (e.g. "1392419823"), the stable
-            unique key for a city in this project's data -- city names
-            aren't unique (two real cities are both named "Kanpur"), so
-            the id is what the ranked list links with. Declared before
-            /destinations/:country so "cities" can't be read as a country
-            code -- react-router ranks static segments above dynamic ones
-            regardless of order, but the explicit ordering documents the
-            intent. */}
-        <Route path="/destinations/cities/:cityId" element={<CityDetail />} />
-        {/* :country is the ISO 3166-1 alpha-2 code (e.g. "JP"). One
-            component template renders a page for all ~249 countries --
-            the react-router equivalent of a Next.js [country] route,
-            since this app is a Vite SPA rather than Next's app router. */}
-        <Route path="/destinations/:country" element={<DestinationDetail />} />
-      </Routes>
+      <RouteFocus>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          {/* Deliberately not in NavBar -- reachable directly by URL only. */}
+          <Route path="/country-specific-sources" element={<CountrySpecificSources />} />
+          {/* Same "URL only, not in the nav yet" treatment as the route above,
+              for the same reason: it's a placeholder. See pages/RecSys.tsx. */}
+          <Route path="/rec-sys" element={<RecSys />} />
+          {/* Same treatment -- not in NavBar yet, URL only. See
+              pages/OperationsResearch.tsx. */}
+          <Route path="/operations-research" element={<OperationsResearch />} />
+          <Route
+            path="/operations-research/disruptions"
+            element={<OperationsResearchDisruptions />}
+          />
+          <Route path="/operations-research/staffing" element={<OperationsResearchStaffing />} />
+          {/* :travelerId is build_travelers.py's slug (e.g.
+              "john-smith-american"), derived from the name and nationality it
+              groups trips by -- so the URL shows what decided that this person
+              is one person. */}
+          <Route path="/rec-sys/travelers/:travelerId" element={<TravelerDetail />} />
+          <Route path="/beaches" element={<Beaches />} />
+          <Route path="/flights-by-month" element={<FlightsByMonth />} />
+          <Route path="/destinations" element={<Destinations />} />
+          {/* :cityId is a simplemaps_id (e.g. "1392419823"), the stable
+              unique key for a city in this project's data -- city names
+              aren't unique (two real cities are both named "Kanpur"), so
+              the id is what the ranked list links with. Declared before
+              /destinations/:country so "cities" can't be read as a country
+              code -- react-router ranks static segments above dynamic ones
+              regardless of order, but the explicit ordering documents the
+              intent. */}
+          <Route path="/destinations/cities/:cityId" element={<CityDetail />} />
+          {/* :country is the ISO 3166-1 alpha-2 code (e.g. "JP"). One
+              component template renders a page for all ~249 countries --
+              the react-router equivalent of a Next.js [country] route,
+              since this app is a Vite SPA rather than Next's app router. */}
+          <Route path="/destinations/:country" element={<DestinationDetail />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </RouteFocus>
     </DepartureCountryProvider>
   );
 }

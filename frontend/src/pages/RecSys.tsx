@@ -1,5 +1,6 @@
 import { Link, useSearchParams } from "react-router";
 import TravelerTags from "../components/TravelerTags";
+import { usePageTitle } from "../lib/pageTitle";
 import {
   ENTROPY_COMPARATOR_OPTIONS,
   ENTROPY_METRIC_OPTIONS,
@@ -116,6 +117,7 @@ function entropyComparatorLabel(comparator: EntropyComparator): string {
 // hand, since for exactly those travelers a "next destination" prediction
 // risks being a lookup rather than something the system actually learned.
 export default function RecSys() {
+  usePageTitle("Travelers");
   const [searchParams, setSearchParams] = useSearchParams();
   const multiTripOnly = searchParams.get(SHOW_ALL_PARAM) !== SHOW_ALL_VALUE;
 
@@ -404,7 +406,10 @@ export default function RecSys() {
                         >
                           {option.label}
                           {!selected && (
-                            <span className="rec-sys-tag-option-count">{addCount}</span>
+                            <span className="rec-sys-tag-option-count">
+                              {addCount}
+                              <span className="visually-hidden"> matching</span>
+                            </span>
                           )}
                         </button>
                       </li>
@@ -422,7 +427,7 @@ export default function RecSys() {
             {/* Says what's hidden as well as what's shown -- with this
                 dataset the filters remove most of the grid, and a bare
                 count of 11 with no context reads like missing data. */}
-            <span className="rec-sys-filter-count">
+            <span className="rec-sys-filter-count" role="status">
               {shown.length === all.length
                 ? `Showing all ${all.length}`
                 : `Showing ${shown.length} of ${all.length}`}

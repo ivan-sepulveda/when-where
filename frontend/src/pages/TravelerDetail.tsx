@@ -5,6 +5,7 @@ import TravelerRecommendations from "../components/TravelerRecommendations";
 import TravelerTags from "../components/TravelerTags";
 import { airlineColor, shortenCarrier } from "../lib/airlineColors";
 import { formatDateRange } from "../lib/formatDate";
+import { usePageTitle } from "../lib/pageTitle";
 import { tripTagColor } from "../lib/tripTagColors";
 import {
   carrierBreakdown,
@@ -111,6 +112,9 @@ function TripCard({ trip }: { trip: TravelerTrip }) {
             <span key={score.key} className="trip-card-score" title={score.title}>
               <span className="trip-card-score-label">{score.label}</span>
               <span className="trip-card-score-value">{formatDestinationScore(score.value)}</span>
+              {/* The scales differ (see TripDestinationScore.scale), and the
+                  title above that says so is hover-only. */}
+              <span className="visually-hidden">out of {score.scale}</span>
             </span>
           ))}
         </span>
@@ -194,6 +198,15 @@ function parseTripOrder(raw: string | null): TripOrder {
 export default function TravelerDetail() {
   const { travelerId } = useParams<{ travelerId: string }>();
   const state = useTraveler(travelerId);
+  usePageTitle(
+    state.status === "loading"
+      ? undefined
+      : state.status === "not-found"
+        ? "Traveler not found"
+        : state.status === "error"
+          ? "Couldn't load this traveler"
+          : state.traveler.name,
+  );
   // Collapsed, and un-fetched, until the button beside the name is pressed
   // -- see useTravelerRecommendations. Called up here with the other hooks
   // because the early returns below (loading / not-found / error) would
@@ -322,7 +335,7 @@ export default function TravelerDetail() {
       {/* Directly under the name, above the stats: the tags are the one thing
           on this page that's a conclusion rather than a field, and they're
           what the "Airlines flown" bar further down is the evidence for. */}
-      <TravelerTags tags={traveler.tags} className="traveler-tags-detail" />
+      <TravelerTags tags={traveler.tags} className="traveler-tags-detail" describe />
       <p className="tagline">
         <Link to="/rec-sys">Back to travelers</Link>
       </p>

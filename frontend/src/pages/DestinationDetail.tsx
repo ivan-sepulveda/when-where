@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router";
 import CarouselLightbox, { type LightboxImage } from "../components/CarouselLightbox";
+import NewTabHint from "../components/NewTabHint";
 import TravelAdvisoryIcon from "../components/TravelAdvisoryIcon";
 import exampleImg from "../assets/example_img.png";
 import { formatDateRange } from "../lib/formatDate";
@@ -10,6 +11,7 @@ import { getTopArtMuseums, useArtMuseums } from "../lib/artMuseums";
 import { useDepartureCountry } from "../lib/departureCountry";
 import { formatHikingTrailCount, useHikingTrailCount } from "../lib/hiking";
 import { formatMichelinCount, getMichelinAwardCounts, getMichelinGuideUrl } from "../lib/michelin";
+import { usePageTitle } from "../lib/pageTitle";
 import { formatShortestFlight, useShortestFlight } from "../lib/shortestFlight";
 import { useTravelAdvisory } from "../lib/travelAdvisories";
 import { formatUnescoCount, getUnescoSiteCounts, getUnescoStatesPartyUrl } from "../lib/unesco";
@@ -49,6 +51,8 @@ const PLACEHOLDER_MICHELIN_IMAGES: LightboxImage[] = [
 export default function DestinationDetail() {
   const { country: countryParam } = useParams<{ country: string }>();
   const country = countryParam ? getCountryByCode(countryParam) : undefined;
+
+  usePageTitle(country ? country.name : "Destination not found");
 
   // Carried over from the Destinations search (see Destinations.tsx's
   // Link, which forwards its own searchParams). Displayed as-is, and
@@ -122,6 +126,9 @@ export default function DestinationDetail() {
         <p className="destination-detail-dates">Your dates: {formatDateRange(startDate, endDate)}</p>
       )}
 
+      {/* Every other section has a visible heading; this one gets a hidden
+          one so it can be reached when navigating by headings. */}
+      <h2 className="visually-hidden">Restaurants and heritage sites</h2>
       <ul className="destination-detail-stats">
         {michelin.status === "loaded" && MICHELIN_CARD_BEHAVIOR === "link" && (
           <li>
@@ -132,6 +139,7 @@ export default function DestinationDetail() {
               className="destination-detail-stat-card destination-detail-stat-card-link"
             >
               {formatMichelinCount(michelin.count)}
+              <NewTabHint />
             </a>
           </li>
         )}
@@ -168,6 +176,7 @@ export default function DestinationDetail() {
               className="destination-detail-stat-card destination-detail-stat-card-link"
             >
               {formatUnescoCount(unesco.count)}
+              <NewTabHint />
             </a>
           </li>
         ) : (
@@ -191,8 +200,8 @@ export default function DestinationDetail() {
           <li className="destination-detail-stat-card">Loading shortest flight data...</li>
         )}
         {departureCountry?.code !== country.code && shortestFlight.status === "error" && (
-          <li className="destination-detail-stat-card" role="alert">
-            Couldn't load shortest flight data.
+          <li className="destination-detail-stat-card">
+            <span role="alert">Couldn't load shortest flight data.</span>
           </li>
         )}
         {departureCountry?.code !== country.code &&
@@ -223,8 +232,8 @@ export default function DestinationDetail() {
               <li className="destination-detail-stat-card">Loading weather data...</li>
             )}
             {weather.status === "error" && (
-              <li className="destination-detail-stat-card" role="alert">
-                Couldn't load weather data for those dates.
+              <li className="destination-detail-stat-card">
+                <span role="alert">Couldn't load weather data for those dates.</span>
               </li>
             )}
             {weather.status === "loaded" && weather.metrics === null && (
@@ -249,8 +258,8 @@ export default function DestinationDetail() {
           <li className="destination-detail-stat-card">Loading hiking trail data...</li>
         )}
         {hiking.status === "error" && (
-          <li className="destination-detail-stat-card" role="alert">
-            Couldn't load hiking trail data.
+          <li className="destination-detail-stat-card">
+            <span role="alert">Couldn't load hiking trail data.</span>
           </li>
         )}
         {hiking.status === "loaded" && hiking.count === null && (
@@ -269,8 +278,8 @@ export default function DestinationDetail() {
           <li className="destination-detail-stat-card">Loading art museum data...</li>
         )}
         {artMuseums.status === "error" && (
-          <li className="destination-detail-stat-card" role="alert">
-            Couldn't load art museum data.
+          <li className="destination-detail-stat-card">
+            <span role="alert">Couldn't load art museum data.</span>
           </li>
         )}
         {artMuseums.status === "loaded" && artMuseums.museums.length === 0 && (

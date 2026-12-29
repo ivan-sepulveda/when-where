@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { API_BASE_URL } from "../lib/apiBaseUrl";
+import { getCountryByCode } from "../lib/countries";
+import { usePageTitle } from "../lib/pageTitle";
 
 // Every ocean beach in the dataset, plotted on one world map.
 //
@@ -49,7 +51,106 @@ function project(lat: number, lon: number, width: number, height: number) {
 const GRATICULE_LON = [-180, -120, -60, 0, 60, 120, 180];
 const GRATICULE_LAT = [-90, -60, -30, 0, 30, 60, 90];
 
+const UNKNOWN_COUNTRY = "??";
+const BEACHES_PER_PAGE = 50;
+
+function countryName(code: string): string {
+  if (code === UNKNOWN_COUNTRY) return "Country not recorded";
+  return getCountryByCode(code)?.name ?? code;
+}
+
+function formatLatitude(lat: number): string {
+  return `${Math.abs(lat).toFixed(4)}° ${lat < 0 ? "south" : "north"}`;
+}
+
+function formatLongitude(lon: number): string {
+  return `${Math.abs(lon).toFixed(4)}° ${lon < 0 ? "west" : "east"}`;
+}
+
+// The map as text: pick a country, get its beaches by name with their
+// coordinates. The map only gives those up under a mouse pointer, so this is
+// what makes them available to a keyboard, a touch screen or a screen reader.
+function BeachList({ beaches, byCountry }: { beaches: Beach[]; byCountry: [string, number][] }) {
+  const [code, setCode] = useState(byCountry[0]?.[0] ?? UNKNOWN_COUNTRY);
+  const [shown, setShown] = useState(BEACHES_PER_PAGE);
+
+  const countries = useMemo(
+    () => [...byCountry].sort((a, b) => countryName(a[0]).localeCompare(countryName(b[0]))),
+    [byCountry],
+  );
+  const inCountry = useMemo(
+    () =>
+      beaches
+        .filter((b) => (b.country_code ?? UNKNOWN_COUNTRY) === code)
+        .sort((a, b) => a.name.localeCompare(b.name)),
+    [beaches, code],
+  );
+
+  return (
+    <section aria-labelledby="beach-list-heading">
+      <h2 id="beach-list-heading">Beaches as a list</h2>
+      <label className="destinations-view-control">
+        Country:{" "}
+        <select
+          value={code}
+          onChange={(e) => {
+            setCode(e.target.value);
+            setShown(BEACHES_PER_PAGE);
+          }}
+          className="destinations-view-select"
+        >
+          {countries.map(([c, count]) => (
+            <option key={c} value={c}>
+              {countryName(c)} ({count.toLocaleString()})
+            </option>
+          ))}
+        </select>
+      </label>
+
+      <p className="ops-muted" role="status">
+        Showing {Math.min(shown, inCountry.length).toLocaleString()} of {inCountry.length.toLocaleString()}{" "}
+        {inCountry.length === 1 ? "beach" : "beaches"} in {countryName(code)}, in alphabetical order.
+      </p>
+
+      {/* Focusable so that the arrow keys can scroll it on a narrow screen. */}
+      <div className="ops-table-wrap" role="region" aria-label="Beach table" tabIndex={0}>
+        <table className="ops-table" aria-labelledby="beach-list-heading">
+          <thead>
+            <tr>
+              <th scope="col">Beach</th>
+              <th scope="col">Latitude</th>
+              <th scope="col">Longitude</th>
+            </tr>
+          </thead>
+          <tbody>
+            {inCountry.slice(0, shown).map((b, i) => (
+              <tr key={`${b.name}-${b.lat}-${b.lon}-${i}`}>
+                <th scope="row">{b.name}</th>
+                <td>{formatLatitude(b.lat)}</td>
+                <td>{formatLongitude(b.lon)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      {shown < inCountry.length && (
+        <p>
+          <button
+            type="button"
+            className="ops-small-button"
+            onClick={() => setShown(shown + BEACHES_PER_PAGE)}
+          >
+            Show {Math.min(BEACHES_PER_PAGE, inCountry.length - shown)} more beaches
+          </button>
+        </p>
+      )}
+    </section>
+  );
+}
+
 export default function Beaches() {
+  usePageTitle("Beaches");
   const [state, setState] = useState<LoadState>({ status: "loading" });
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const [hovered, setHovered] = useState<Beach | null>(null);
@@ -79,7 +180,7 @@ export default function Beaches() {
   const byCountry = useMemo(() => {
     const counts = new Map<string, number>();
     for (const b of beaches) {
-      const key = b.country_code ?? "??";
+      const key = b.country_code ?? UNKNOWN_COUNTRY;
       counts.set(key, (counts.get(key) ?? 0) + 1);
     }
     return [...counts.entries()].sort((a, b) => b[1] - a[1]);
@@ -200,12 +301,15 @@ export default function Beaches() {
               children, no text, nothing to announce. role="img" plus a label
               is the canvas equivalent of an <img alt="">. The label names
               what the picture SHOWS and points at the country list below,
-              which is where the numbers actually live. */}
+              which is where the names actually live. */}
           <canvas
             ref={canvasRef}
             className="beaches-map"
             role="img"
-            aria-label={`World map plotting ${beaches.length.toLocaleString()} ocean beaches as dots, one per beach. Country totals are listed below the map.`}
+            aria-label={`World map plotting ${beaches.length.toLocaleString()} ocean beaches as dots, one per beach. The dots trace the world's coastlines. The most are in ${byCountry
+              .slice(0, 5)
+              .map(([code, count]) => `${countryName(code)} with ${count.toLocaleString()}`)
+              .join(", ")}. Every beach is listed by country below the map.`}
             onMouseMove={handleMove}
             onMouseLeave={() => setHovered(null)}
           />
@@ -216,11 +320,11 @@ export default function Beaches() {
             {hovered ? (
               <>
                 <strong>{hovered.name}</strong>
-                {hovered.country_code ? ` · ${hovered.country_code}` : ""} ·{" "}
+                {hovered.country_code ? ` · ${countryName(hovered.country_code)}` : ""} ·{" "}
                 {hovered.lat.toFixed(4)}, {hovered.lon.toFixed(4)}
               </>
             ) : (
-              "Hover a dot for the beach's name and coordinates."
+              "Hover a dot for the beach's name and coordinates, or use the list below."
             )}
           </p>
 
@@ -228,10 +332,12 @@ export default function Beaches() {
           <ul className="destination-detail-stats">
             {byCountry.slice(0, 12).map(([code, count]) => (
               <li key={code} className="destination-detail-stat-card">
-                {code}: {count.toLocaleString()}
+                {countryName(code)}: {count.toLocaleString()}
               </li>
             ))}
           </ul>
+
+          <BeachList beaches={beaches} byCountry={byCountry} />
         </>
       )}
     </main>

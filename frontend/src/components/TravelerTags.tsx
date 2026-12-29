@@ -26,9 +26,14 @@ import type { TravelerTag } from "../lib/travelers";
 export default function TravelerTags({
   tags,
   className,
+  describe = false,
 }: {
   tags: TravelerTag[] | undefined;
   className?: string;
+  // Reads each chip's explanation out after its label. The same text is in
+  // the hover tooltip, which screen readers and keyboards don't reach. Off by
+  // default because on a grid of cards it would drown the names.
+  describe?: boolean;
 }) {
   // No chips and no empty container: an untagged traveler should look like a
   // traveler, not like a traveler missing something.
@@ -52,6 +57,9 @@ export default function TravelerTags({
               </span>
             )}
             {tag.label}
+            {describe && describeTag(tag) && (
+              <span className="visually-hidden">: {describeTag(tag)}</span>
+            )}
           </li>
         );
       })}

@@ -1,4 +1,6 @@
 import { Link } from "react-router";
+import NewTabHint from "../components/NewTabHint";
+import { usePageTitle } from "../lib/pageTitle";
 
 const DATA_SOURCES = [
   { name: "Michelin Guide", url: "https://guide.michelin.com/en" },
@@ -13,6 +15,7 @@ const DATA_SOURCES = [
 ] as const;
 
 export default function About() {
+  usePageTitle("About");
   return (
     <main className="page">
       <h1>About</h1>
@@ -27,6 +30,7 @@ export default function About() {
           <li key={source.name}>
             <a href={source.url} target="_blank" rel="noreferrer">
               {source.name}
+              <NewTabHint />
             </a>
           </li>
         ))}

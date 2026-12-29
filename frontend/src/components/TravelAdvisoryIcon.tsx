@@ -15,14 +15,18 @@
 // tooltip timing. aria-label carries the same text for screen readers.
 interface TravelAdvisoryIconProps {
   advisory: string;
+  // Set when the icon sits inside a link. The icon is then not a tab stop of
+  // its own (a focusable element inside a link is invalid, and doubles the
+  // Tab presses); index.css shows the tooltip when the link has focus.
+  insideLink?: boolean;
 }
 
-export default function TravelAdvisoryIcon({ advisory }: TravelAdvisoryIconProps) {
+export default function TravelAdvisoryIcon({ advisory, insideLink = false }: TravelAdvisoryIconProps) {
   return (
     <span
       className="travel-advisory-icon"
       data-tooltip={advisory}
-      tabIndex={0}
+      tabIndex={insideLink ? undefined : 0}
       role="img"
       aria-label={`Travel advisory: ${advisory}`}
     >

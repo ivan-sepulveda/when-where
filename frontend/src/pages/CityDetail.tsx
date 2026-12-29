@@ -1,11 +1,13 @@
 import { useEffect, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router";
+import NewTabHint from "../components/NewTabHint";
 import TravelAdvisoryIcon from "../components/TravelAdvisoryIcon";
 import { formatDateRange } from "../lib/formatDate";
 import { getCountryByCode } from "../lib/countries";
 import { countryCodeToFlagEmoji } from "../lib/flagEmoji";
 import { byGallerySpaceDescending, getArtMuseumsInCity, useArtMuseums } from "../lib/artMuseums";
 import { getMichelinGuideUrl } from "../lib/michelin";
+import { usePageTitle } from "../lib/pageTitle";
 import { useTravelAdvisory } from "../lib/travelAdvisories";
 import { getUnescoStatesPartyUrl } from "../lib/unesco";
 import {
@@ -97,6 +99,16 @@ export default function CityDetail() {
 
   const cityState = useCityDetail(cityId);
   const city = cityState.status === "loaded" ? cityState.city : undefined;
+
+  usePageTitle(
+    city
+      ? city.city_ascii
+      : cityState.status === "not-found"
+        ? "City not found"
+        : cityState.status === "error"
+          ? "Couldn't load this city"
+          : undefined,
+  );
 
   // Country-level lookups reused as-is from the country page: the travel
   // advisory and the art museum list are both published per country, not
@@ -238,6 +250,7 @@ export default function CityDetail() {
             className="destination-detail-stat-card destination-detail-stat-card-link"
           >
             {formatUnescoCountWithinRadius(city.unesco_site_count, city.radius_km)}
+            <NewTabHint />
           </a>
         </li>
         {city.unesco_sites.map((site) => (
@@ -260,6 +273,7 @@ export default function CityDetail() {
             className="destination-detail-stat-card destination-detail-stat-card-link"
           >
             {formatMichelinCountWithinRadius(city.michelin_count, city.radius_km)}
+            <NewTabHint />
           </a>
         </li>
         {city.michelin_restaurants.length > 0 && (
@@ -295,8 +309,8 @@ export default function CityDetail() {
               <li className="destination-detail-stat-card">Loading weather data...</li>
             )}
             {weather.status === "error" && (
-              <li className="destination-detail-stat-card" role="alert">
-                Couldn't load weather data for those dates.
+              <li className="destination-detail-stat-card">
+                <span role="alert">Couldn't load weather data for those dates.</span>
               </li>
             )}
             {weather.status === "loaded" && weather.metrics === null && (
@@ -321,8 +335,8 @@ export default function CityDetail() {
           <li className="destination-detail-stat-card">Loading art museum data...</li>
         )}
         {artMuseums.status === "error" && artMuseumEntries.length === 0 && (
-          <li className="destination-detail-stat-card" role="alert">
-            Couldn't load art museum data.
+          <li className="destination-detail-stat-card">
+            <span role="alert">Couldn't load art museum data.</span>
           </li>
         )}
         {artMuseums.status !== "loading" && artMuseumEntries.length === 0 && (

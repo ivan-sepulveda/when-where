@@ -9,6 +9,7 @@ import {
   YAxis,
 } from "recharts";
 import { API_BASE_URL } from "../lib/apiBaseUrl";
+import { usePageTitle } from "../lib/pageTitle";
 
 // Trips by departure month, every year stacked into one twelve-point profile.
 //
@@ -136,6 +137,7 @@ function Chart({
 }
 
 export default function FlightsByMonth() {
+  usePageTitle("Flights by month");
   const [state, setState] = useState<LoadState>({ status: "loading" });
   const [excludeLayovers, setExcludeLayovers] = useState(true);
 
@@ -214,8 +216,8 @@ export default function FlightsByMonth() {
 
           {/* The table is the accessibility path and the exact-value path:
               the chart answers "what shape", this answers "what number". */}
-          <h2>By the numbers</h2>
-          <table className="flights-by-month-table">
+          <h2 id="flights-by-month-heading">By the numbers</h2>
+          <table className="flights-by-month-table" aria-labelledby="flights-by-month-heading">
             <thead>
               <tr>
                 <th scope="col">Month</th>

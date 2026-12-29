@@ -282,7 +282,9 @@ export default function StackedShareBar({
       {/* The table twin: every value the bar encodes, reachable without
           color, hover, or a pointer. */}
       <details className="share-bar-table">
-        <summary>View as table</summary>
+        <summary>
+          View as table<span className="visually-hidden">: {title}</span>
+        </summary>
         <table>
           <thead>
             <tr>

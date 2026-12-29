@@ -3,6 +3,7 @@ import { Link, useSearchParams } from "react-router";
 import TravelAdvisoryIcon from "../components/TravelAdvisoryIcon";
 import { API_BASE_URL } from "../lib/apiBaseUrl";
 import { useDepartureCountry } from "../lib/departureCountry";
+import { usePageTitle } from "../lib/pageTitle";
 import {
   getTravelAdvisories,
   getTravelAdvisoryForCode,
@@ -173,6 +174,7 @@ async function fetchVisaRequirements(departureCountryCode: string): Promise<Visa
 }
 
 export default function Destinations() {
+  usePageTitle("Destinations");
   const [searchParams, setSearchParams] = useSearchParams();
   const startDate = searchParams.get("start_date");
   const endDate = searchParams.get("end_date");
@@ -332,6 +334,18 @@ export default function Destinations() {
     };
   }, [hasDateRange, startDate, endDate]);
 
+  // Read out when the lists finish loading or a dropdown above them changes
+  // what they show, since neither is otherwise audible.
+  const shownStates = [showCities && cityLoadState, showCountries && countryLoadState].filter(
+    (state) => state !== false,
+  );
+  const shownNames = [showCities && "cities", showCountries && "countries"].filter(Boolean).join(" and ");
+  const resultsStatus = shownStates.some((state) => state.status === "loading")
+    ? `Loading ${shownNames}`
+    : shownStates.every((state) => state.status === "loaded")
+      ? `Showing the top ${count} ${shownNames}`
+      : "";
+
   return (
     <main className="page">
       <h1>Destinations</h1>
@@ -348,6 +362,10 @@ export default function Destinations() {
           {interest && <li>Interest: {interest}</li>}
         </ul>
       )}
+
+      <p className="visually-hidden" role="status">
+        {resultsStatus}
+      </p>
 
       <div className="destinations-controls">
         <label className="destinations-view-control">
@@ -406,12 +424,17 @@ export default function Destinations() {
                       {destination.name}, {destination.countryName}
                       {getTravelAdvisoryForCode(travelAdvisories, destination.countryCode) && (
                         <TravelAdvisoryIcon
+                          insideLink
                           advisory={getTravelAdvisoryForCode(travelAdvisories, destination.countryCode)!}
                         />
                       )}
                       <span className="destinations-ranked-visa">{visaLabel(destination.countryCode)}</span>
                     </span>
-                    <span className="destinations-ranked-score">{destination.score.toFixed(2)}</span>
+                    <span className="destinations-ranked-score">
+                      <span className="visually-hidden">Score </span>
+                      {destination.score.toFixed(2)}
+                      <span className="visually-hidden"> out of 10</span>
+                    </span>
                   </Link>
                 </li>
               ))}
@@ -444,12 +467,17 @@ export default function Destinations() {
                       {destination.name}
                       {getTravelAdvisoryForCode(travelAdvisories, destination.code) && (
                         <TravelAdvisoryIcon
+                          insideLink
                           advisory={getTravelAdvisoryForCode(travelAdvisories, destination.code)!}
                         />
                       )}
                       <span className="destinations-ranked-visa">{visaLabel(destination.code)}</span>
                     </span>
-                    <span className="destinations-ranked-score">{destination.score.toFixed(2)}</span>
+                    <span className="destinations-ranked-score">
+                      <span className="visually-hidden">Score </span>
+                      {destination.score.toFixed(2)}
+                      <span className="visually-hidden"> out of 10</span>
+                    </span>
                   </Link>
                 </li>
               ))}

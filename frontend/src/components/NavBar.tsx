@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router";
-import { COUNTRIES } from "../lib/countries";
+import { useEffect, useRef, useState, type FocusEvent, type KeyboardEvent } from "react";
+import { Link, NavLink } from "react-router";
+import { COUNTRIES, getCountryByCode } from "../lib/countries";
 import { useDepartureCountry } from "../lib/departureCountry";
 import { countryCodeToFlagEmoji } from "../lib/flagEmoji";
 import { normalizeForSearch } from "../lib/search";
@@ -23,6 +23,8 @@ export default function NavBar() {
 
   const [countrySearch, setCountrySearch] = useState("");
   const countrySearchRef = useRef<HTMLInputElement>(null);
+  const browseToggleRef = useRef<HTMLButtonElement>(null);
+  const countryToggleRef = useRef<HTMLButtonElement>(null);
 
   const trimmedSearch = countrySearch.trim();
   const displayedCountries = trimmedSearch
@@ -46,15 +48,35 @@ export default function NavBar() {
     setOpenMenu((current) => (current === menu ? null : menu));
   }
 
+  // Closes the open menu and puts focus back on the button that opened it.
+  // Without that, closing removes the focused element from the page and a
+  // keyboard user is sent back to the top.
+  function closeAndReturnFocus() {
+    (openMenu === "browse" ? browseToggleRef : countryToggleRef).current?.focus();
+    setOpenMenu(null);
+  }
+
+  // Attached to each menu's wrapper: Escape closes it, and so does moving
+  // focus out of it (tabbing past the end, or pressing another control).
+  const menuHandlers = {
+    onKeyDown: (e: KeyboardEvent) => {
+      if (e.key === "Escape" && openMenu !== null) closeAndReturnFocus();
+    },
+    onBlur: (e: FocusEvent<HTMLDivElement>) => {
+      if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setOpenMenu(null);
+    },
+  };
+
   return (
-    <nav className="navbar">
+    <nav className="navbar" aria-label="Main">
       <Link to="/" className="navbar-brand">
         when/where
       </Link>
 
       <div className="navbar-links">
-        <div className="navbar-menu">
+        <div className="navbar-menu" {...menuHandlers}>
           <button
+            ref={browseToggleRef}
             type="button"
             className="navbar-browse-toggle"
             onClick={() => toggleMenu("browse")}
@@ -66,31 +88,33 @@ export default function NavBar() {
           {openMenu === "browse" && (
             <div className="navbar-dropdown">
               {BROWSE_LINKS.map((link) => (
-                <Link
+                <NavLink
                   key={link.label}
                   to={link.to}
                   className="navbar-dropdown-link"
                   onClick={() => setOpenMenu(null)}
                 >
                   {link.label}
-                </Link>
+                </NavLink>
               ))}
             </div>
           )}
         </div>
 
-        <Link to="/about" className="navbar-about-link">
+        <NavLink to="/about" className="navbar-about-link">
           About
-        </Link>
+        </NavLink>
 
-        <div className="navbar-menu">
+        <div className="navbar-menu" {...menuHandlers}>
           <button
+            ref={countryToggleRef}
             type="button"
             className="navbar-browse-toggle"
             onClick={() => toggleMenu("country")}
             aria-expanded={openMenu === "country"}
           >
             Departing from: {countryCode}{" "}
+            <span className="visually-hidden">{getCountryByCode(countryCode)?.name}</span>
             {/* The flag repeats the code beside it, and a screen reader
                 announces it as "flag: Japan" -- so it is decoration here,
                 not content. Same for the caret, which aria-expanded on the
@@ -113,6 +137,10 @@ export default function NavBar() {
                 placeholder="Search countries..."
                 className="navbar-dropdown-search"
               />
+              <p className="visually-hidden" role="status">
+                {trimmedSearch &&
+                  `${displayedCountries.length} ${displayedCountries.length === 1 ? "country matches" : "countries match"}`}
+              </p>
 
               <div className="navbar-dropdown-scroll">
                 {displayedCountries.length === 0 && (
@@ -127,7 +155,7 @@ export default function NavBar() {
                     aria-current={country.code === countryCode}
                     onClick={() => {
                       setCountryCode(country.code);
-                      setOpenMenu(null);
+                      closeAndReturnFocus();
                     }}
                   >
                     <span aria-hidden="true">{countryCodeToFlagEmoji(country.code)}</span>{" "}

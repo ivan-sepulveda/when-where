@@ -1,5 +1,7 @@
 :root {
-  color-scheme: light dark;
+  /* The page is always dark, so form controls must be too: with "light dark"
+     a visitor on a light system got black date-picker icons on black. */
+  color-scheme: dark;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
@@ -18,6 +20,62 @@ body {
   width: 100%;
 }
 
+/* Default link color. The browser's own dark blue is 1.6:1 on this
+   background; this is 8:1. */
+a {
+  color: #6ea8fe;
+}
+
+/* One focus ring for everything reached by keyboard. */
+:focus-visible {
+  outline: 2px solid #6ea8fe;
+  outline-offset: 2px;
+}
+
+/* These take focus from code, to say where the user is now. They aren't
+   controls, so a ring around them would only confuse. */
+[tabindex="-1"]:focus {
+  outline: none;
+}
+
+/* Lists in this file drop their bullets with list-style-type: "" instead of
+   list-style: none, because Safari stops announcing a list as a list when it
+   sees "none". */
+
+/* Text for screen readers only. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Off screen until reached with Tab, where it is the first stop. */
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 30;
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+}
+
+.skip-link:not(:focus) {
+  transform: translateY(-200%);
+}
+
+/* Anchors .visually-hidden text to the page, so it can't add scroll area. */
+.route-content {
+  position: relative;
+}
+
 .page {
   max-width: 640px;
   width: 100%;
@@ -28,14 +86,16 @@ body {
 .navbar {
   width: 100%;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  padding: 1rem 1.5rem;
+  padding: 0.8rem 1.5rem;
   border-bottom: 1px solid #3a3f47;
   background: #111820;
 }
 
 .navbar-brand {
+  padding: 0.4rem 0;
   font-weight: 700;
   font-size: 1.1rem;
   color: #f2f2f2;
@@ -44,6 +104,7 @@ body {
 
 .navbar-links {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
 }
@@ -115,8 +176,12 @@ body {
 }
 
 .navbar-dropdown-search:focus {
-  outline: none;
   background: #1c232c;
+}
+
+/* The dropdown clips its overflow, so rings inside it are drawn inward. */
+.navbar-dropdown :focus-visible {
+  outline-offset: -2px;
 }
 
 .navbar-dropdown-scroll {
@@ -198,14 +263,14 @@ h1 {
   padding: 0.75rem 1rem;
   border-radius: 8px;
   border: none;
-  background: #3b82f6;
+  background: #2563eb;
   color: white;
   font-size: 1rem;
   cursor: pointer;
 }
 
 .search-form button:hover:not(:disabled) {
-  background: #2563eb;
+  background: #1d4ed8;
 }
 
 .search-form button:disabled {
@@ -214,7 +279,7 @@ h1 {
 }
 
 .destinations-search-summary {
-  list-style: none;
+  list-style-type: "";
   padding: 0;
   margin: 0 0 2rem;
   display: grid;
@@ -243,6 +308,7 @@ h1 {
 }
 
 .destinations-view-select {
+  min-width: 0; /* lets a long option shrink on a phone */
   padding: 0.4rem 0.6rem;
   border: 1px solid #3a3f47;
   border-radius: 8px;
@@ -253,7 +319,7 @@ h1 {
 }
 
 .destinations-ranked-list {
-  list-style: none;
+  list-style-type: "";
   padding: 0;
   margin: 0;
   display: grid;
@@ -338,7 +404,7 @@ h1 {
   left: 50%;
   transform: translateX(-50%);
   width: max-content;
-  max-width: 260px;
+  max-width: min(260px, 50vw);
   padding: 0.5rem 0.65rem;
   border: 1px solid #3a3f47;
   border-radius: 6px;
@@ -357,7 +423,8 @@ h1 {
 }
 
 .travel-advisory-icon:hover::after,
-.travel-advisory-icon:focus-visible::after {
+.travel-advisory-icon:focus-visible::after,
+.destinations-ranked-link:focus-visible .travel-advisory-icon::after {
   opacity: 1;
   visibility: visible;
 }
@@ -375,7 +442,7 @@ h1 {
 }
 
 .about-sources {
-  list-style: none;
+  list-style-type: "";
   padding: 0;
   margin: 0;
   display: grid;
@@ -393,7 +460,7 @@ h1 {
 }
 
 .destination-detail-stats {
-  list-style: none;
+  list-style-type: "";
   padding: 0;
   margin: 1rem 0 0;
   display: grid;
@@ -478,7 +545,7 @@ h1 {
    without a media query -- the page is a plain list of names, and how many
    fit per row is a function of width, not of a breakpoint someone picked. */
 .traveler-card-grid {
-  list-style: none;
+  list-style-type: "";
   padding: 0;
   margin: 0;
   display: grid;
@@ -519,7 +586,7 @@ h1 {
    "Delta Loyalist". Wraps rather than truncating: the card grid goes down to
    a 180px column, and a clipped tag would read as a different tag. */
 .traveler-tags {
-  list-style: none;
+  list-style-type: "";
   margin: 0.15rem 0 0;
   padding: 0;
   display: flex;
@@ -770,7 +837,7 @@ h1 {
 }
 
 .rec-sys-tag-options {
-  list-style: none;
+  list-style-type: "";
   margin: 0;
   padding: 0;
   display: flex;
@@ -1103,7 +1170,7 @@ h1 {
 }
 
 .share-bar-legend {
-  list-style: none;
+  list-style-type: "";
   margin: 0.75rem 0 0;
   padding: 0;
   display: flex;
@@ -1290,11 +1357,11 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 1.25rem;
-  list-style: none;
+  list-style-type: "";
   padding: 0;
   margin: 0 0 1.5rem;
   font-size: 0.9rem;
-  color: #6b7480;
+  color: #9aa4b1;
 }
 
 .ops-step-current {
@@ -1319,7 +1386,7 @@ h1 {
 
 /* Same card box and hover affordance as .traveler-card. */
 .ops-card-grid {
-  list-style: none;
+  list-style-type: "";
   padding: 0;
   margin: 0 0 1.5rem;
   display: grid;
@@ -1451,6 +1518,9 @@ h1 {
 }
 
 .ops-table-wrap {
+  /* Contains the .visually-hidden text in its cells, so it scrolls with the
+     table instead of widening the page. */
+  position: relative;
   overflow-x: auto;
 }
 
@@ -1514,4 +1584,22 @@ h1 {
 
 .ops-footer {
   margin-top: 3rem;
+}
+
+/* Field borders at 3:1 or better, so the edges of a control can be seen.
+   Cards and table rules keep the fainter #3a3f47: they aren't controls. */
+.search-form input,
+.search-form select,
+.destinations-view-select,
+.rec-sys-type-filter select,
+.trip-order-filter select,
+.rec-sys-entropy-filter select,
+.rec-sys-entropy-filter input[type="number"],
+.ops-controls input,
+.ops-controls select {
+  border-color: #7d8794;
+}
+
+.ops-table tbody th {
+  font-weight: 400;
 }
