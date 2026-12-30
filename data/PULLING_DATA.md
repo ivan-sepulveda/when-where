@@ -55,39 +55,26 @@ Tries Kaggle via `kagglehub` first (needs Kaggle API credentials — see
 CSV on GitHub if that fails for any reason, no credentials needed.
 
 ```
-python scripts/multiple/fetch_unesco_world_heritage_sites.py
-python scripts/multiple/fetch_unesco_world_heritage_sites.py --force-download   # re-download even if cached
+python scripts/multiple/fetch_world_heritage_sites.py
+python scripts/multiple/fetch_world_heritage_sites.py --force-download   # re-query even if cached
 ```
 
-Downloads UNESCO's World Heritage List export (~24MB — full
-multi-language text and media metadata per site) and writes a much
-smaller `data/processed/multiple/unesco_world_heritage_sites.json`:
-English-only name/description, inscription details (date, criteria,
-danger-list status, area), region/country, English-only primary
-image/video credit, and coordinates flattened to top-level `lat`/`lng`
-(to match `tourist_cities.json`'s naming, for an easy join later).
-Drops the 5 non-English name/description variants, the long
-`justification_en` inscription essay, non-English media captions, and a
-few bookkeeping fields (`uuid`, `id_no`, `images_urls`, `videos_urls`).
-Raw export is cached at `data/raw/unesco/whc001.json` — re-run with
-`--force-download` to refresh it (UNESCO adds new inscriptions roughly
-annually). See `data/README.md` for the full kept/dropped field list and
-size-reduction numbers.
+Reads the World Heritage List from Wikidata (CC0) and writes
+`data/processed/multiple/world_heritage_sites.json`: name, inscription
+year, criteria, category, countries and every location of each site. The
+query results are cached in `data/raw/wikidata_world_heritage/` — re-run
+with `--force-download` to refresh them (new sites are inscribed roughly
+annually). See `data/README.md` for the corrections made by hand.
 
 ```
-python scripts/multiple/build_unesco_sites_by_country.py
+python scripts/multiple/build_world_heritage_by_country.py
 ```
 
-Regroups the site list above into `data/processed/multiple/unesco_by_country.json`
-— `{ "US": [sites...], "VN": [sites...], "MX": [sites...], ... }` keyed
-by the ISO alpha-2 codes already present in the source data. A
-transboundary site (spans multiple countries) is listed once under EVERY
-country it spans, not just one — see each site's `transboundary` field.
-The one site with no country code at all (Old City of Jerusalem, whose
-sovereignty is disputed) is collected separately under
-`unassigned_sites` rather than dropped. Run
-`fetch_unesco_world_heritage_sites.py` first — this script reads its
-output rather than hitting the network itself.
+Regroups the site list above into
+`data/processed/multiple/world_heritage_by_country.json`, keyed by ISO
+alpha-2 code. A site that spans several countries is listed under every
+one. The Old City of Jerusalem, whose sovereignty is disputed, is under
+`unassigned_sites`. Run `fetch_world_heritage_sites.py` first.
 
 ```
 python scripts/europe/fetch_eurostat_dataset.py

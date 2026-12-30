@@ -1,8 +1,8 @@
 """
 Builds data/processed/UNESCO_SCORE_BY_COUNTRY.csv: a simple, transparent,
 log-scaled 0-10 "UNESCO World Heritage density" score per country, derived
-from processed/multiple/unesco_by_country.json (see
-scripts/multiple/build_unesco_sites_by_country.py). Stays at scripts/ root
+from processed/multiple/world_heritage_by_country.json (see
+scripts/multiple/build_world_heritage_by_country.py). Stays at scripts/ root
 (and writes to processed/ root) since it isn't a geography-scoped fetch --
 same reasoning as compute_monthly_scores.py and
 compute_peak_tourism_indicator.py.
@@ -46,7 +46,7 @@ it near zero).
 Every country in data/reference/country_aliases.json (241 countries,
 the same canonical list scripts like build_country_aliases.py already
 use) gets a row, including the ~70% with zero UNESCO sites -- a country
-absent from unesco_by_country.json is a real "no sites" data point for
+absent from world_heritage_by_country.json is a real "no sites" data point for
 this scoring model, not a country to silently drop.
 
 Known iso2 gaps in country_aliases.json, patched here rather than in
@@ -89,12 +89,12 @@ ISO2_OVERRIDES = {
 REFERENCE_DIR = Path(__file__).resolve().parent.parent / "reference"
 PROCESSED_DIR = Path(__file__).resolve().parent.parent / "processed"
 COUNTRY_ALIASES_PATH = REFERENCE_DIR / "country_aliases.json"
-UNESCO_BY_COUNTRY_PATH = PROCESSED_DIR / "multiple" / "unesco_by_country.json"
+UNESCO_BY_COUNTRY_PATH = PROCESSED_DIR / "multiple" / "world_heritage_by_country.json"
 OUTPUT_PATH = PROCESSED_DIR / "UNESCO_SCORE_BY_COUNTRY.csv"
 
 ATTRIBUTION = (
     "Derived from UNESCO World Heritage Centre Open Data via "
-    "fetch_unesco_world_heritage_sites.py / build_unesco_sites_by_country.py -- "
+    "fetch_world_heritage_sites.py / build_world_heritage_by_country.py -- "
     "see data/README.md"
 )
 
@@ -124,8 +124,8 @@ def load_country_names() -> dict[str, str]:
 def load_site_counts() -> dict[str, int]:
     if not UNESCO_BY_COUNTRY_PATH.exists():
         raise FileNotFoundError(
-            f"{UNESCO_BY_COUNTRY_PATH} not found -- run build_unesco_sites_by_country.py first "
-            f"(which itself needs fetch_unesco_world_heritage_sites.py's output)."
+            f"{UNESCO_BY_COUNTRY_PATH} not found -- run build_world_heritage_by_country.py first "
+            f"(which itself needs fetch_world_heritage_sites.py's output)."
         )
     with open(UNESCO_BY_COUNTRY_PATH, encoding="utf-8") as f:
         data = json.load(f)

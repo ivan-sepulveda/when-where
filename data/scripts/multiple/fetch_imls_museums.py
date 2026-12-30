@@ -42,8 +42,8 @@ permission. Citation of this source is required." -- see
 https://www.imls.gov/sites/default/files/museum_data_file_documentation_and_users_guide.pdf
 The Kaggle listing is a mirror of that federal release; the ATTRIBUTION string
 below is written into the output as a reminder that citation, not permission,
-is what's required here. Contrast with UNESCO's unresolved license and OSM's
-share-alike ODbL (see data/README.md).
+is what's required here. Contrast with OSM's share-alike ODbL
+(see data/README.md).
 
 SCHEMA IS UNCONFIRMED FIRST-HAND. This sandbox can't reach Kaggle
 (api.kaggle.com is blocked), same situation fetch_traveler_trips.py was

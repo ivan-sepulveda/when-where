@@ -49,7 +49,7 @@ Written as both a CSV (data/processed/OVERARCHING_TRIP_SCORE_BY_COUNTRY.csv,
 one row per country, matching every other *_SCORE_BY_COUNTRY.csv in this
 project) and a JSON (…json, an object keyed by iso2 `COUNTRY` code, plus
 the source/generated/counts metadata this project's other JSON outputs
-carry -- see unesco_by_country.json, monthly_scores_<year>_by_city.json).
+carry -- see world_heritage_by_country.json, monthly_scores_<year>_by_city.json).
 Same rows, same blank-vs-zero handling either way (a missing PRICE_SCORE
 is `null` in the JSON, matching the CSV's blank cell); JSON is there for
 anything downstream (e.g. the frontend) that wants this data as-is
@@ -152,7 +152,7 @@ def write_csv(rows: list[dict]) -> Path:
 def write_json(rows: list[dict]) -> Path:
     """Same data as write_csv, reshaped into this project's usual JSON
     convention: an object keyed by iso2 code plus source/generated/count
-    metadata (see unesco_by_country.json, monthly_scores_*.json). Blank
+    metadata (see world_heritage_by_country.json, monthly_scores_*.json). Blank
     CSV cells (PRICE_SCORE missing, or OVERARCHING_SCORE with zero inputs)
     become JSON `null`, not the string "" the CSV uses."""
 

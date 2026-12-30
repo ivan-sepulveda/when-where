@@ -345,7 +345,66 @@ prometheus,Puerto Vallarta|Mexico,4,13.8755,2018-07-18,2024-07-18,2018,2024
 prometheus,San Francisco|United States,4,13.8755,2018-10-04,2024-10-04,2018,2024
 prometheus,San Jose del Cabo|Mexico,5,15.3341,2017-03-07,2025-03-07,2017,2025
 prometheus,Seattle|United States,4,13.8755,2018-03-11,2024-03-11,2018,2024
-nick-adams,Traverse City|United States,25,27.0648,2021-06-18,2025-12-22,2021,2025
+aouda,Barcelona|Spain,5,15.3341,2021-03-03,2025-03-05,2021,2025
+aouda,Dublin|Ireland,5,15.3341,2021-04-28,2025-04-30,2021,2025
+aouda,Lisbon|Portugal,5,15.3341,2021-01-13,2025-01-08,2021,2025
+aouda,Orlando|United States,5,15.3341,2021-08-25,2025-08-27,2021,2025
+aouda,Rome|Italy,5,15.3341,2021-09-08,2025-09-10,2021,2025
+captain-nemo,Cancun|Mexico,5,15.3341,2021-07-14,2025-07-09,2021,2025
+captain-nemo,Charleston|United States,5,15.3341,2021-08-25,2025-08-27,2021,2025
+captain-nemo,Lisbon|Portugal,5,15.3341,2021-04-28,2025-04-30,2021,2025
+captain-nemo,Madrid|Spain,5,15.3341,2021-01-13,2025-01-08,2021,2025
+captain-nemo,San Juan|Puerto Rico,5,15.3341,2021-06-09,2025-06-11,2021,2025
+helena-glenarvan,Amsterdam|Netherlands,5,15.3341,2021-04-28,2025-04-30,2021,2025
+helena-glenarvan,Dublin|Ireland,5,15.3341,2021-03-03,2025-03-05,2021,2025
+helena-glenarvan,London|United Kingdom,5,15.3341,2021-09-08,2025-09-10,2021,2025
+helena-glenarvan,Orlando|United States,5,15.3341,2021-08-25,2025-08-27,2021,2025
+helena-glenarvan,Paris|France,5,15.3341,2021-01-13,2025-01-08,2021,2025
+impey-barbicane,Cancun|Mexico,5,15.3341,2021-07-14,2025-07-09,2021,2025
+impey-barbicane,London|United Kingdom,5,15.3341,2021-01-13,2025-01-08,2021,2025
+impey-barbicane,Mexico City|Mexico,5,15.3341,2021-06-09,2025-06-11,2021,2025
+impey-barbicane,Rome|Italy,5,15.3341,2021-04-28,2025-04-30,2021,2025
+impey-barbicane,San Juan|Puerto Rico,5,15.3341,2021-08-25,2025-08-27,2021,2025
+jean-passepartout,Amsterdam|Netherlands,5,15.3341,2021-04-28,2025-04-30,2021,2025
+jean-passepartout,Madrid|Spain,5,15.3341,2021-03-03,2025-03-05,2021,2025
+jean-passepartout,Paris|France,5,15.3341,2021-01-13,2025-01-08,2021,2025
+jean-passepartout,San Juan|Puerto Rico,5,15.3341,2021-08-25,2025-08-27,2021,2025
+jean-passepartout,Vienna|Austria,5,15.3341,2021-05-26,2025-05-28,2021,2025
+mary-grant,Barcelona|Spain,5,15.3341,2021-01-13,2025-01-08,2021,2025
+mary-grant,Cancun|Mexico,5,15.3341,2021-06-09,2025-06-11,2021,2025
+mary-grant,Lisbon|Portugal,5,15.3341,2021-03-03,2025-03-05,2021,2025
+mary-grant,Orlando|United States,5,15.3341,2021-08-25,2025-08-27,2021,2025
+mary-grant,San Juan|Puerto Rico,5,15.3341,2021-07-14,2025-07-09,2021,2025
+michel-ardan,Amsterdam|Netherlands,5,15.3341,2021-04-28,2025-04-30,2021,2025
+michel-ardan,Cancun|Mexico,5,15.3341,2021-08-25,2025-08-27,2021,2025
+michel-ardan,London|United Kingdom,5,15.3341,2021-09-08,2025-09-10,2021,2025
+michel-ardan,Madrid|Spain,5,15.3341,2021-03-03,2025-03-05,2021,2025
+michel-ardan,Paris|France,5,15.3341,2021-01-13,2025-01-08,2021,2025
+nadia-fedor,Cancun|Mexico,5,15.3341,2021-07-14,2025-07-09,2021,2025
+nadia-fedor,Keflavik|Iceland,5,15.3341,2021-04-28,2025-04-30,2021,2025
+nadia-fedor,London|United Kingdom,5,15.3341,2021-01-13,2025-01-08,2021,2025
+nadia-fedor,Mexico City|Mexico,5,15.3341,2021-06-09,2025-06-11,2021,2025
+nadia-fedor,Orlando|United States,5,15.3341,2021-08-25,2025-08-27,2021,2025
+ned-land,Barcelona|Spain,5,15.3341,2021-04-28,2025-04-30,2021,2025
+ned-land,Cancun|Mexico,5,15.3341,2021-08-25,2025-08-27,2021,2025
+ned-land,Lisbon|Portugal,5,15.3341,2021-05-26,2025-05-28,2021,2025
+ned-land,Paris|France,5,15.3341,2021-01-13,2025-01-08,2021,2025
+ned-land,Tokyo|Japan,5,15.3341,2021-03-03,2025-03-05,2021,2025
+otto-lidenbrock,Amsterdam|Netherlands,5,15.3341,2021-04-28,2025-04-30,2021,2025
+otto-lidenbrock,Cancun|Mexico,5,15.3341,2021-07-14,2025-07-09,2021,2025
+otto-lidenbrock,Copenhagen|Denmark,5,15.3341,2021-01-13,2025-01-08,2021,2025
+otto-lidenbrock,London|United Kingdom,5,15.3341,2021-03-03,2025-03-05,2021,2025
+otto-lidenbrock,Rome|Italy,5,15.3341,2021-09-08,2025-09-10,2021,2025
+phileas-fogg,Athens|Greece,5,15.3341,2021-09-08,2025-09-10,2021,2025
+phileas-fogg,London|United Kingdom,5,15.3341,2021-01-13,2025-01-08,2021,2025
+phileas-fogg,Orlando|United States,5,15.3341,2021-08-25,2025-08-27,2021,2025
+phileas-fogg,Paris|France,5,15.3341,2021-04-28,2025-04-30,2021,2025
+phileas-fogg,Rome|Italy,5,15.3341,2021-03-03,2025-03-05,2021,2025
+pierre-aronnax,Cancun|Mexico,5,15.3341,2021-07-14,2025-07-09,2021,2025
+pierre-aronnax,Copenhagen|Denmark,5,15.3341,2021-01-13,2025-01-08,2021,2025
+pierre-aronnax,Keflavik|Iceland,5,15.3341,2021-03-03,2025-03-05,2021,2025
+pierre-aronnax,Madrid|Spain,5,15.3341,2021-05-26,2025-05-28,2021,2025
+pierre-aronnax,Orlando|United States,5,15.3341,2021-08-25,2025-08-27,2021,2025
 artemis,Atlanta|United States,4,13.8755,2018-07-15,2024-07-15,2018,2024
 artemis,Cancun|Mexico,4,13.8755,2018-03-07,2024-03-07,2018,2024
 artemis,Guadalajara|Mexico,4,13.8755,2019-03-11,2025-03-11,2019,2025
@@ -413,6 +472,25 @@ dionysus,Chicago|United States,4,13.8755,2019-06-15,2025-06-15,2019,2025
 dionysus,Denver|United States,3,12.0904,2020-09-04,2024-09-04,2020,2024
 dionysus,London|United Kingdom,4,13.8755,2019-01-07,2025-01-07,2019,2025
 dionysus,Los Angeles|United States,3,12.0904,2020-01-11,2024-01-11,2020,2024
+luis-miguel,Anaheim|United States,1,6.5452,2023-09-20,2023-09-20,2023,2023
+luis-miguel,Austin|United States,1,6.5452,2023-11-05,2023-11-05,2023,2023
+luis-miguel,Boston|United States,1,6.5452,2023-10-18,2023-10-18,2023,2023
+luis-miguel,Chicago|United States,1,6.5452,2023-10-04,2023-10-04,2023,2023
+luis-miguel,Dallas|United States,1,6.5452,2023-10-29,2023-10-29,2023,2023
+luis-miguel,Houston|United States,1,6.5452,2023-11-02,2023-11-02,2023,2023
+luis-miguel,Indianapolis|United States,1,6.5452,2023-10-06,2023-10-06,2023,2023
+luis-miguel,Las Vegas|United States,1,6.5452,2023-09-15,2023-09-15,2023,2023
+luis-miguel,Los Angeles|United States,2,9.7889,2023-09-24,2023-09-27,2023,2023
+luis-miguel,McAllen|United States,1,6.5452,2023-10-28,2023-10-28,2023,2023
+luis-miguel,Miami|United States,1,6.5452,2023-10-11,2023-10-11,2023,2023
+luis-miguel,New York|United States,2,9.7889,2023-10-08,2023-10-22,2023,2023
+luis-miguel,Newark|United States,1,6.5452,2023-10-21,2023-10-21,2023,2023
+luis-miguel,Oklahoma City|United States,1,6.5452,2023-10-26,2023-10-26,2023,2023
+luis-miguel,Palm Springs|United States,1,6.5452,2023-09-30,2023-09-30,2023,2023
+luis-miguel,Phoenix|United States,1,6.5452,2023-09-23,2023-09-23,2023,2023
+luis-miguel,San Antonio|United States,1,6.5452,2023-11-04,2023-11-04,2023,2023
+luis-miguel,San Diego|United States,1,6.5452,2023-09-21,2023-09-21,2023,2023
+luis-miguel,"Washington, D.C.|United States",1,6.5452,2023-10-20,2023-10-20,2023,2023
 mrs-meyers,Cancun|Mexico,7,17.6355,2019-03-09,2025-03-08,2019,2025
 mrs-meyers,Orlando|United States,7,17.6355,2019-06-08,2025-06-14,2019,2025
 mrs-meyers,Phoenix|United States,7,17.6355,2019-10-12,2025-10-11,2019,2025
@@ -426,25 +504,9 @@ richard-feynman,Madrid|Spain,7,17.6355,2019-06-08,2025-06-14,2019,2025
 richard-feynman,New Orleans|United States,7,17.6355,2019-04-13,2025-04-12,2019,2025
 richard-feynman,Pittsburgh|United States,7,17.6355,2019-10-12,2025-10-11,2019,2025
 albert-einstein,London|United Kingdom,20,25.3562,2016-03-12,2025-09-13,2016,2025
-bill-gorton,Buffalo|United States,5,15.3341,2021-10-08,2025-10-10,2021,2025
-bill-gorton,Detroit|United States,5,15.3341,2021-06-18,2025-06-13,2021,2025
-bill-gorton,Minneapolis|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-brett-ashley,Charleston|United States,5,15.3341,2021-05-28,2025-05-23,2021,2025
-brett-ashley,Miami|United States,5,15.3341,2021-05-07,2025-05-09,2021,2025
-brett-ashley,Savannah|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-catherine-barkley,Anchorage|United States,5,15.3341,2021-06-18,2025-06-18,2021,2025
-catherine-barkley,Portland|United States,5,15.3341,2021-05-07,2025-05-09,2021,2025
-catherine-barkley,Spokane|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
 dr-valentini,Cancun|Mexico,20,25.3562,2016-02-13,2025-09-13,2016,2025
 dr-varella,Tampa|United States,20,25.3562,2016-05-30,2025-12-22,2016,2025
-frederic-henry,Bozeman|United States,10,20.1832,2021-05-28,2025-08-29,2021,2025
-frederic-henry,Washington|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-helen-ferguson,Nashville|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-helen-ferguson,Traverse City|United States,10,20.1832,2021-05-07,2025-08-29,2021,2025
 isaac-newton,Denver|United States,20,25.3562,2016-11-22,2025-12-22,2016,2025
-jake-barnes,Chicago|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-jake-barnes,Denver|United States,5,15.3341,2021-05-28,2025-05-23,2021,2025
-jake-barnes,New Orleans|United States,5,15.3341,2021-07-02,2025-07-02,2021,2025
 joaquin-sorolla,Barcelona|Spain,1,6.5452,2018-08-11,2018-08-11,2018,2018
 joaquin-sorolla,Houston|United States,10,20.1832,2016-12-21,2025-12-21,2016,2025
 joaquin-sorolla,Lisbon|Portugal,1,6.5452,2019-08-10,2019-08-10,2019,2019
@@ -456,29 +518,8 @@ joaquin-sorolla,Paris|France,1,6.5452,2016-08-13,2016-08-13,2016,2016
 joaquin-sorolla,Porto|Portugal,1,6.5452,2024-08-10,2024-08-10,2024,2024
 joaquin-sorolla,Rome|Italy,1,6.5452,2017-08-12,2017-08-12,2017,2017
 joaquin-sorolla,Venice|Italy,1,6.5452,2023-08-12,2023-08-12,2023,2023
-krebs,Chicago|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-krebs,Dallas-Fort Worth|United States,5,15.3341,2021-05-28,2025-05-23,2021,2025
-krebs,Denver|United States,5,15.3341,2021-06-18,2025-06-18,2021,2025
 louis-pasteur,West Palm Beach|United States,20,25.3562,2016-02-14,2025-12-23,2016,2025
-manuel-garcia,El Paso|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-manuel-garcia,Las Vegas|United States,5,15.3341,2021-05-28,2025-05-23,2021,2025
-manuel-garcia,San Diego|United States,5,15.3341,2021-07-02,2025-07-02,2021,2025
-mike-campbell,Charlotte|United States,5,15.3341,2021-09-03,2025-08-29,2021,2025
-mike-campbell,Miami|United States,5,15.3341,2021-10-08,2025-10-10,2021,2025
-mike-campbell,Richmond|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
 mr-turner,Kahului|United States,20,25.3562,2016-07-02,2025-12-22,2016,2025
-ole-andreson,Milwaukee|United States,5,15.3341,2021-06-18,2025-06-18,2021,2025
-ole-andreson,Minneapolis|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-ole-andreson,St. Louis|United States,5,15.3341,2021-10-08,2025-10-10,2021,2025
-pedro-romero,Denver|United States,5,15.3341,2021-07-02,2025-07-02,2021,2025
-pedro-romero,Miami|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-pedro-romero,Phoenix|United States,5,15.3341,2021-06-18,2025-06-18,2021,2025
-rinaldi,Boston|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-rinaldi,Pittsburgh|United States,5,15.3341,2021-06-18,2025-06-13,2021,2025
-rinaldi,Raleigh-durham|United States,5,15.3341,2021-10-08,2025-10-10,2021,2025
-robert-cohn,Boston|United States,5,15.3341,2021-07-02,2025-07-02,2021,2025
-robert-cohn,Chicago|United States,10,20.1832,2021-11-24,2025-12-22,2021,2025
-robert-cohn,Portland|United States,5,15.3341,2021-09-03,2025-08-29,2021,2025
 william-campbell,Tokyo|Japan,20,25.3562,2016-04-09,2025-10-11,2016,2025
 joe-garner,Guadalajara|Mexico,18,24.5555,2017-03-11,2025-09-13,2017,2025
 john-collins,Palm Springs|United States,18,24.5555,2017-02-14,2025-11-25,2017,2025
@@ -513,6 +554,23 @@ conan-o-brien,Seoul|South Korea,1,6.5452,2016-04-09,2016-04-09,2016,2016
 conan-o-brien,Tel Aviv|Israel,1,6.5452,2017-09-19,2017-09-19,2017,2017
 conan-o-brien,Tokyo|Japan,1,6.5452,2018-11-28,2018-11-28,2018,2018
 conan-o-brien,Vienna|Austria,1,6.5452,2025-05-22,2025-05-22,2025,2025
+maria-zardoya,Atlanta|United States,1,6.5452,2024-07-30,2024-07-30,2024,2024
+maria-zardoya,Boston|United States,1,6.5452,2024-08-11,2024-08-11,2024,2024
+maria-zardoya,Chicago|United States,1,6.5452,2024-08-13,2024-08-13,2024,2024
+maria-zardoya,Dallas|United States,1,6.5452,2024-07-22,2024-07-22,2024,2024
+maria-zardoya,Denver|United States,1,6.5452,2024-08-15,2024-08-15,2024,2024
+maria-zardoya,Houston|United States,1,6.5452,2024-07-24,2024-07-24,2024,2024
+maria-zardoya,Las Vegas|United States,1,6.5452,2024-07-19,2024-07-19,2024,2024
+maria-zardoya,Miami|United States,1,6.5452,2024-07-27,2024-07-27,2024,2024
+maria-zardoya,New York|United States,1,6.5452,2024-08-08,2024-08-08,2024,2024
+maria-zardoya,Oakland|United States,1,6.5452,2024-07-16,2024-07-16,2024,2024
+maria-zardoya,Orlando|United States,1,6.5452,2024-07-26,2024-07-26,2024,2024
+maria-zardoya,Philadelphia|United States,1,6.5452,2024-08-03,2024-08-03,2024,2024
+maria-zardoya,Phoenix|United States,1,6.5452,2024-07-20,2024-07-20,2024,2024
+maria-zardoya,Salt Lake City|United States,1,6.5452,2024-08-16,2024-08-16,2024,2024
+maria-zardoya,San Diego|United States,1,6.5452,2024-08-18,2024-08-18,2024,2024
+maria-zardoya,Toronto|Canada,1,6.5452,2024-08-06,2024-08-06,2024,2024
+maria-zardoya,"Washington, D.C.|United States",1,6.5452,2024-08-02,2024-08-02,2024,2024
 claude-monet,Cleveland|United States,16,23.6657,2018-11-10,2025-12-20,2018,2025
 count-greffi,Montego Bay|Jamaica,16,23.6657,2018-01-13,2025-08-09,2018,2025
 duke-ellington,Portland|United States,16,23.6657,2018-06-09,2025-12-20,2018,2025
@@ -568,12 +626,19 @@ john-coltrane,Providenciales|Turks and Caicos,1,6.5452,2024-01-13,2024-01-13,202
 john-coltrane,Puerto Vallarta|Mexico,2,9.7889,2022-01-08,2025-03-08,2022,2025
 john-coltrane,Punta Cana|Dominican Republic,2,9.7889,2021-02-13,2025-01-11,2021,2025
 john-coltrane,San Jose del Cabo|Mexico,2,9.7889,2021-03-13,2025-02-08,2021,2025
+nick-adams,Traverse City|United States,15,23.1807,2021-06-18,2025-10-10,2021,2025
 thelonious-monk,Auckland|New Zealand,4,13.8755,2019-10-12,2025-10-11,2019,2025
 thelonious-monk,Brisbane|Australia,3,12.0904,2020-10-10,2024-10-12,2020,2024
 thelonious-monk,Melbourne|Australia,3,12.0904,2020-02-08,2024-02-10,2020,2024
 thelonious-monk,Sydney|Australia,4,13.8755,2019-02-09,2025-02-08,2019,2025
 jackson-pollock,Toronto|Canada,12,21.5196,2025-01-06,2025-12-01,2025,2025
 bill-evans,Amsterdam|Netherlands,10,20.1832,2016-04-09,2025-04-12,2016,2025
+bill-gorton,Buffalo|United States,5,15.3341,2021-10-08,2025-10-10,2021,2025
+bill-gorton,Detroit|United States,5,15.3341,2021-06-18,2025-06-13,2021,2025
+brett-ashley,Charleston|United States,5,15.3341,2021-05-28,2025-05-23,2021,2025
+brett-ashley,Miami|United States,5,15.3341,2021-05-07,2025-05-09,2021,2025
+catherine-barkley,Anchorage|United States,5,15.3341,2021-06-18,2025-06-18,2021,2025
+catherine-barkley,Portland|United States,5,15.3341,2021-05-07,2025-05-09,2021,2025
 edward-hopper,Hong Kong|Hong Kong,2,9.7889,2017-10-14,2023-10-14,2017,2023
 edward-hopper,Osaka|Japan,1,6.5452,2022-10-08,2022-10-08,2022,2022
 edward-hopper,Seoul|South Korea,1,6.5452,2018-10-13,2018-10-13,2018,2018
@@ -581,19 +646,54 @@ edward-hopper,Shanghai|China,1,6.5452,2024-10-12,2024-10-12,2024,2024
 edward-hopper,Singapore|Singapore,1,6.5452,2021-10-09,2021-10-09,2021,2021
 edward-hopper,Taipei|Taiwan,1,6.5452,2019-10-12,2019-10-12,2019,2019
 edward-hopper,Tokyo|Japan,3,12.0904,2016-10-08,2025-10-11,2016,2025
+frederic-henry,Bozeman|United States,10,20.1832,2021-05-28,2025-08-29,2021,2025
+helen-ferguson,Traverse City|United States,10,20.1832,2021-05-07,2025-08-29,2021,2025
+jake-barnes,Denver|United States,5,15.3341,2021-05-28,2025-05-23,2021,2025
+jake-barnes,New Orleans|United States,5,15.3341,2021-07-02,2025-07-02,2021,2025
+krebs,Dallas-Fort Worth|United States,5,15.3341,2021-05-28,2025-05-23,2021,2025
+krebs,Denver|United States,5,15.3341,2021-06-18,2025-06-18,2021,2025
+manuel-garcia,Las Vegas|United States,5,15.3341,2021-05-28,2025-05-23,2021,2025
+manuel-garcia,San Diego|United States,5,15.3341,2021-07-02,2025-07-02,2021,2025
+mike-campbell,Charlotte|United States,5,15.3341,2021-09-03,2025-08-29,2021,2025
+mike-campbell,Miami|United States,5,15.3341,2021-10-08,2025-10-10,2021,2025
 niels-bohr,Lisbon|Portugal,10,20.1832,2016-06-11,2025-06-14,2016,2025
+ole-andreson,Milwaukee|United States,5,15.3341,2021-06-18,2025-06-18,2021,2025
+ole-andreson,St. Louis|United States,5,15.3341,2021-10-08,2025-10-10,2021,2025
+pedro-romero,Denver|United States,5,15.3341,2021-07-02,2025-07-02,2021,2025
+pedro-romero,Phoenix|United States,5,15.3341,2021-06-18,2025-06-18,2021,2025
+rinaldi,Pittsburgh|United States,5,15.3341,2021-06-18,2025-06-13,2021,2025
+rinaldi,Raleigh-durham|United States,5,15.3341,2021-10-08,2025-10-10,2021,2025
+robert-cohn,Boston|United States,5,15.3341,2021-07-02,2025-07-02,2021,2025
+robert-cohn,Portland|United States,5,15.3341,2021-09-03,2025-08-29,2021,2025
 solly-freedman,Sydney|Australia,10,20.1832,2016-02-13,2025-02-08,2016,2025
 alfred-d-orsay,Pittsburgh|United States,8,18.5778,2018-12-20,2025-12-20,2018,2025
 charlie-parker,Detroit|United States,8,18.5778,2018-12-20,2025-12-20,2018,2025
 ettore-moretti,Jacksn Hole|United States,3,12.0904,2024-01-06,2026-01-03,2024,2026
 ettore-moretti,Salt Lake City|United States,3,12.0904,2024-03-09,2026-03-07,2024,2026
 frances-clyne,Jacksn Hole|United States,6,16.5673,2024-02-03,2026-03-21,2024,2026
+george-babbitt,Atlanta|United States,1,6.5452,2023-04-10,2023-04-10,2023,2023
+george-babbitt,Boston|United States,1,6.5452,2023-06-12,2023-06-12,2023,2023
+george-babbitt,Chicago|United States,1,6.5452,2023-03-13,2023-03-13,2023,2023
+george-babbitt,Denver|United States,1,6.5452,2023-05-01,2023-05-01,2023,2023
+george-babbitt,Las Vegas|United States,1,6.5452,2023-07-10,2023-07-10,2023,2023
+george-babbitt,Orlando|United States,1,6.5452,2023-08-07,2023-08-07,2023,2023
 harvey-stone,Salt Lake City|United States,6,16.5673,2024-02-24,2026-03-28,2024,2026
+lucile-mckelvey,Atlanta|United States,1,6.5452,2023-04-10,2023-04-10,2023,2023
+lucile-mckelvey,Boston|United States,1,6.5452,2023-06-12,2023-06-12,2023,2023
+lucile-mckelvey,Chicago|United States,1,6.5452,2023-03-13,2023-03-13,2023,2023
+lucile-mckelvey,Denver|United States,1,6.5452,2023-05-01,2023-05-01,2023,2023
+lucile-mckelvey,Las Vegas|United States,1,6.5452,2023-07-10,2023-07-10,2023,2023
+lucile-mckelvey,Orlando|United States,1,6.5452,2023-08-07,2023-08-07,2023,2023
 ralph-simmons,Salt Lake City|United States,6,16.5673,2024-01-20,2026-03-14,2024,2026
+vergil-gunch,Atlanta|United States,1,6.5452,2023-04-10,2023-04-10,2023,2023
+vergil-gunch,Boston|United States,1,6.5452,2023-06-12,2023-06-12,2023,2023
+vergil-gunch,Chicago|United States,1,6.5452,2023-03-13,2023-03-13,2023,2023
+vergil-gunch,Denver|United States,1,6.5452,2023-05-01,2023-05-01,2023,2023
+vergil-gunch,Las Vegas|United States,1,6.5452,2023-07-10,2023-07-10,2023,2023
+vergil-gunch,Orlando|United States,1,6.5452,2023-08-07,2023-08-07,2023,2023
 abel-magwitch,Lisbon|Portugal,3,12.0904,2021-08-12,2025-08-13,2021,2025
 abel-magwitch,Porto|Portugal,2,9.7889,2022-08-14,2024-08-16,2022,2024
 alfred-polly,Pittsburgh|United States,5,15.3341,2021-12-22,2025-12-22,2021,2025
-arthur-bedford,Buffalo|United States,5,15.3341,2021-12-22,2025-12-22,2021,2025
 arthur-kipps,Raleigh-durham|United States,5,15.3341,2021-12-22,2025-12-22,2021,2025
 bill-sikes,Belfast|United Kingdom,1,6.5452,2025-06-27,2025-06-27,2025,2025
 bill-sikes,Dublin|Ireland,1,6.5452,2021-06-26,2021-06-26,2021,2021
@@ -606,7 +706,6 @@ charley-bates,Milano|Italy,1,6.5452,2024-07-22,2024-07-22,2024,2024
 charley-bates,Paris|France,1,6.5452,2025-07-19,2025-07-19,2025,2025
 charley-bates,Rome|Italy,1,6.5452,2023-07-15,2023-07-15,2023,2023
 count-mippipopolous,Toronto|Canada,5,15.3341,2021-10-08,2025-10-10,2021,2025
-edward-prendick,Boston|United States,5,15.3341,2021-12-22,2025-12-22,2021,2025
 edwin-leeford,Amsterdam|Netherlands,1,6.5452,2021-07-25,2021-07-25,2021,2021
 edwin-leeford,Berlin|Germany,1,6.5452,2024-07-29,2024-07-29,2024,2024
 edwin-leeford,Brussels|Belgium,1,6.5452,2022-07-27,2022-07-27,2022,2022
@@ -638,7 +737,6 @@ joe-gargery,Dublin|Ireland,1,6.5452,2024-06-12,2024-06-12,2024,2024
 joe-gargery,Edinburgh|United Kingdom,1,6.5452,2023-06-05,2023-06-05,2023,2023
 joe-gargery,London|United Kingdom,1,6.5452,2025-06-09,2025-06-09,2025,2025
 joe-gargery,Manchester|United Kingdom,1,6.5452,2021-06-08,2021-06-08,2021,2021
-joseph-cavor,Minneapolis|United States,5,15.3341,2021-12-22,2025-12-22,2021,2025
 manuel-orquito,Toronto|Canada,5,15.3341,2021-10-08,2025-10-10,2021,2025
 miriam-polly,Pittsburgh|United States,5,15.3341,2021-12-22,2025-12-22,2021,2025
 miss-havisham,Geneva|Switzerland,1,6.5452,2025-07-07,2025-07-07,2025,2025
@@ -672,13 +770,15 @@ toby-crackit,Lisbon|Portugal,1,6.5452,2021-08-02,2021-08-02,2021,2021
 toby-crackit,Madrid|Spain,1,6.5452,2023-07-30,2023-07-30,2023,2023
 toby-crackit,Milano|Italy,1,6.5452,2025-08-03,2025-08-03,2025,2025
 toby-crackit,Rome|Italy,1,6.5452,2024-08-06,2024-08-06,2024,2024
-william-moreau,Charleston|United States,5,15.3341,2021-12-22,2025-12-22,2021,2025
 pablo-picasso,Chicago|United States,1,6.5452,2023-08-12,2023-08-12,2023,2023
 pablo-picasso,New York|United States,1,6.5452,2021-08-14,2021-08-14,2021,2021
 pablo-picasso,San Francisco|United States,1,6.5452,2024-08-10,2024-08-10,2024,2024
 pablo-picasso,"Washington, D.C.|United States",1,6.5452,2022-08-13,2022-08-13,2022,2022
 charley-wyman,Denver|United States,1,6.5452,2025-02-15,2025-02-15,2025,2025
 charley-wyman,Vail|United States,2,9.7889,2024-02-17,2026-02-14,2024,2026
+chum-frink,Atlanta|United States,1,6.5452,2023-04-10,2023-04-10,2023,2023
+chum-frink,Chicago|United States,1,6.5452,2023-03-13,2023-03-13,2023,2023
+chum-frink,Las Vegas|United States,1,6.5452,2023-07-10,2023-07-10,2023,2023
 david-chang,Casablanca|Morocco,1,6.5452,2019-10-23,2019-10-23,2019,2019
 david-chang,Los Angeles|United States,1,6.5452,2019-10-23,2019-10-23,2019,2019
 david-chang,Vancouver|Canada,1,6.5452,2019-10-23,2019-10-23,2019,2019
@@ -692,6 +792,12 @@ ernest-hemingway,Paris|France,1,6.5452,2021-06-15,2021-06-15,2021,2021
 liz-coates,Aspen|United States,2,9.7889,2024-03-02,2026-02-28,2024,2026
 liz-coates,Montrose CO|United States,1,6.5452,2025-03-01,2025-03-01,2025,2025
 mrs-smith,Denver|United States,3,12.0904,2024-01-27,2026-01-24,2024,2026
+tanis-judique,Atlanta|United States,1,6.5452,2023-04-10,2023-04-10,2023,2023
+tanis-judique,Chicago|United States,1,6.5452,2023-03-13,2023-03-13,2023,2023
+tanis-judique,Las Vegas|United States,1,6.5452,2023-07-10,2023-07-10,2023,2023
+zilla-riesling,Atlanta|United States,1,6.5452,2023-04-10,2023-04-10,2023,2023
+zilla-riesling,Chicago|United States,1,6.5452,2023-03-13,2023-03-13,2023,2023
+zilla-riesling,Las Vegas|United States,1,6.5452,2023-07-10,2023-07-10,2023,2023
 toni-morrison,Tokyo|Japan,1,6.5452,2022-02-05,2022-02-05,2022,2022
 robertson-davies,Paris|France,1,6.5452,2022-03-15,2022-03-15,2022,2022
 yun-dong-ju,Hawaii|United States,1,6.5452,2023-08-01,2023-08-01,2023,2023

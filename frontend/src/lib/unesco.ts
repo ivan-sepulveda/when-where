@@ -1,7 +1,7 @@
 // UNESCO World Heritage Site counts by country, from
 // data/processed/UNESCO_SCORE_BY_COUNTRY.csv (see compute_unesco_score.py).
 // Note SITE_COUNT can double-count transboundary sites across every
-// country they span -- see data/processed/multiple/unesco_by_country.json's
+// country they span -- see data/processed/multiple/world_heritage_by_country.json's
 // own note -- so country totals don't sum to the global site count.
 import { loadCountryCountCsv } from "./countryStatsCsv";
 
