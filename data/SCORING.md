@@ -35,7 +35,7 @@ how Eurostat's partial-year coverage is handled.
 python scripts/compute_unesco_score.py
 ```
 
-Turns `data/processed/multiple/unesco_by_country.json` into
+Turns `data/processed/multiple/world_heritage_by_country.json` into
 `data/processed/UNESCO_SCORE_BY_COUNTRY.csv`: a **log-scaled** 0–10
 score against the single highest country (Italy, 62 sites, as of this
 writing) — `score = log(SITE_COUNT+1) / log(MAX_SITE_COUNT+1) * 10`,
@@ -104,8 +104,8 @@ Horyu-ji pull it up); Paris has 434 Michelin restaurants within 5 km.
 Distance is the same haversine formula as
 `distance_calculator.calculate_distance()`, reimplemented in vectorized
 numpy for speed (~63M point-pairs, runs in ~6s) rather than looping over
-that function. 29 of 1,273 UNESCO sites have no coordinates in the
-source and are excluded (tracked in the output's
+that function. All 1,273 World Heritage sites have coordinates (any that
+didn't would be excluded and counted in the output's
 `unesco_sites_missing_coordinates_excluded`); all 19,399 Michelin rows
 have coordinates. Worth noting Michelin's own guide coverage is
 geographically lopsided (Europe/East Asia-heavy), so a 0 there reflects
@@ -200,7 +200,7 @@ but this script is the flat, unweighted baseline underneath that.
 Written as both `data/processed/OVERARCHING_TRIP_SCORE_BY_COUNTRY.csv`
 (one row per country) and `...json` (an object keyed by ISO2 code, plus
 `source`/`generated`/count metadata matching this project's other JSON
-outputs, e.g. `unesco_by_country.json`) — same data either way, with a
+outputs, e.g. `world_heritage_by_country.json`) — same data either way, with a
 missing `PRICE_SCORE` as a blank CSV cell / JSON `null` respectively. The
 JSON exists for anything downstream (the frontend, eventually) that wants
 this data without a CSV parser.

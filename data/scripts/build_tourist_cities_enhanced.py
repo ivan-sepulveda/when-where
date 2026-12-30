@@ -37,11 +37,11 @@ only the implementation differs, for speed.
 
 Sources:
   - Cities: data/reference/tourist_cities.json.
-  - UNESCO: data/processed/multiple/unesco_world_heritage_sites.json --
-    29 of 1,273 sites have no coordinates in the source (see that file's
-    own `sites_missing_coordinates`) and are excluded from every city's
-    radius calculation (can't compute a distance to nowhere); the count
-    excluded is reported in this script's output and console summary.
+  - UNESCO: data/processed/multiple/world_heritage_sites.json --
+    any site with no coordinates (see that file's own
+    `sites_missing_coordinates`) is excluded from every city's radius
+    calculation (can't compute a distance to nowhere); the count excluded
+    is reported in this script's output and console summary.
   - Michelin: data/processed/multiple/michelin_restaurants.csv -- all
     19,399 rows have coordinates, none excluded.
 
@@ -122,7 +122,6 @@ Usage:
 
 import csv
 import json
-import re
 import math
 import time
 from datetime import datetime, timezone
@@ -156,7 +155,7 @@ PROCESSED_DIR = Path(__file__).resolve().parent.parent / "processed"
 MULTIPLE_DIR = PROCESSED_DIR / "multiple"
 
 TOURIST_CITIES_PATH = REFERENCE_DIR / "tourist_cities.json"
-UNESCO_SITES_PATH = MULTIPLE_DIR / "unesco_world_heritage_sites.json"
+UNESCO_SITES_PATH = MULTIPLE_DIR / "world_heritage_sites.json"
 MICHELIN_CSV_PATH = MULTIPLE_DIR / "michelin_restaurants.csv"
 AIRPORTS_JSON_PATH = REFERENCE_DIR / "airports.json"
 AIRLINE_ROUTES_CSV_PATH = MULTIPLE_DIR / "airline_routes.csv"
@@ -173,75 +172,31 @@ def load_cities() -> list[dict]:
         return json.load(f)["cities"]
 
 
-# One component of a multi-part World Heritage site, inside the API's
-# `components_list` string:
-#     {name: Cite Fruges, ref: 1321rev-003, latitude: 44.79, longitude: -0.64}, {...}
-# Not JSON (unquoted keys and values), so it's read with a regex rather
-# than json.loads. A component name can itself contain commas, hence the
-# non-greedy name group anchored on the following ", ref:".
-UNESCO_COMPONENT_RE = re.compile(
-    r"\{name:\s*(?P<name>.*?),\s*ref:\s*(?P<ref>[^,]*?),"
-    r"\s*latitude:\s*(?P<lat>-?[\d.]+),\s*longitude:\s*(?P<lng>-?[\d.]+)\s*\}"
-)
-
-
-def unesco_component_points(components_list) -> list[tuple[float, float]]:
-    """Every component's own (lat, lng) for one site, or [] if it has none.
-
-    A WORLD HERITAGE SITE IS NOT ONE POINT. 484 of the 1,273 sites are
-    made of several physically separate components, and the API's
-    site-level lat/lng is a single representative point that can be
-    thousands of km from most of them. "The Architectural Work of Le
-    Corbusier" spans 7 countries and 17 components; its site-level point
-    is in Switzerland, so scoring against that point alone made its Tokyo
-    component (the National Museum of Western Art, 4km from the city
-    centre) invisible, and Tokyo scored 0.0 for UNESCO. Same class of
-    error for Chandigarh, La Plata, Antwerp and every other city whose
-    only nearby site is one part of a scattered inscription.
-    """
-    if not isinstance(components_list, str):
-        return []
-    return [
-        (float(m.group("lat")), float(m.group("lng")))
-        for m in UNESCO_COMPONENT_RE.finditer(components_list)
-    ]
-
-
 def load_unesco_sites() -> tuple[list[dict], int]:
     """Returns (sites_with_coordinates, sites_missing_coordinates_count).
-    Each returned site is {name, category, points}, where `points` is
-    EVERY location that site occupies -- its components where it has
-    them, else its single site-level point.
+    Each returned site is {name, category, points}, where `points` is EVERY
+    location that site occupies.
 
-    Distances are later reduced to the NEAREST point per site (see
-    build_enhanced_cities), so a site is still counted once no matter how
-    many components it has: these counts are "how many World Heritage
-    sites are near this city", not how many pieces of them.
-
-    Reading components also rescues sites that have NO site-level
-    coordinates at all -- 28 of the 29 previously dropped as
-    "missing coordinates" do carry component coordinates, among them
-    Japan's Ancient Capitals of Asuka and Fujiwara, the D-Day Landing
-    Beaches and Finland's Aalto Works. `missing` now counts only sites
-    with neither.
+    A WORLD HERITAGE SITE IS NOT ONE POINT. "The Architectural Work of Le
+    Corbusier" has 17 components in 7 countries; scoring against a single
+    point in Switzerland would hide its Tokyo component, 4km from the city
+    centre. Distances are later reduced to the NEAREST point per site (see
+    build_enhanced_cities), so a site is still counted once: these counts are
+    "how many World Heritage sites are near this city", not how many pieces.
     """
     if not UNESCO_SITES_PATH.exists():
         raise FileNotFoundError(
-            f"{UNESCO_SITES_PATH} not found -- run fetch_unesco_world_heritage_sites.py first."
+            f"{UNESCO_SITES_PATH} not found -- run fetch_world_heritage_sites.py first."
         )
     with open(UNESCO_SITES_PATH, encoding="utf-8") as f:
         data = json.load(f)
 
-    sites, missing = [], 0
-    for s in data["sites"]:
-        points = unesco_component_points(s.get("components_list"))
-        if not points:
-            if s.get("lat") is None or s.get("lng") is None:
-                missing += 1
-                continue
-            points = [(s["lat"], s["lng"])]
-        sites.append({"name": s.get("name_en"), "category": s.get("category"), "points": points})
-    return sites, missing
+    sites = [
+        {"name": s["name_en"], "category": s["category"], "points": [tuple(p) for p in s["points"]]}
+        for s in data["sites"]
+        if s["points"]
+    ]
+    return sites, len(data["sites"]) - len(sites)
 
 
 def load_michelin_restaurants() -> tuple[list[dict], int]:
@@ -480,7 +435,7 @@ def nearby_airports(distances_km: np.ndarray, airports: list[dict]) -> dict:
 def build_enhanced_cities(
     cities: list[dict], unesco_sites: list[dict], michelin_restaurants: list[dict], airports: list[dict]
 ) -> list[dict]:
-    # A site can occupy several points (see unesco_component_points), so the
+    # A site can occupy several points (each site's `points`), so the
     # distance arrays are built over POINTS, and each site's group of points
     # is reduced to its nearest one per city below. `unesco_group_starts` is
     # the offset of each site's first point -- the points are laid out
@@ -533,7 +488,7 @@ def main():
     dataset = {
         "source": (
             "Derived from data/reference/tourist_cities.json (cities), "
-            "data/processed/multiple/unesco_world_heritage_sites.json (UNESCO sites), "
+            "data/processed/multiple/world_heritage_sites.json (UNESCO sites), "
             "data/processed/multiple/michelin_restaurants.csv (Michelin restaurants), and "
             "data/reference/airports.json + data/processed/multiple/airline_routes.csv (airports), and "
             "data/processed/PRICE_LEVEL_SCORE_BY_COUNTRY.csv (price_score, inherited per city by iso2) "
@@ -558,7 +513,7 @@ def main():
             "distance_calculator.calculate_distance. A UNESCO site made of several "
             "components is measured to its NEAREST component and still counted once, so "
             "unesco counts are distinct sites, not pieces of them (see "
-            "unesco_component_points in this script). unesco_score/michelin_score are "
+            "load_unesco_sites in this script). unesco_score/michelin_score are "
             "log(count+1)/log(max_count+1)*10 off each city's within_score_radius_km count, "
             "normalized against the highest count any city has at that same radius (see "
             "unesco_score_max_count_used/michelin_score_max_count_used below for this run's "

@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-05",
+ "generated": "2026-12-30",
  "strategy": "hybrid: switching + reciprocal rank fusion",
  "top_n": 3,
  "month": null,
@@ -86,7 +86,7 @@
      "source": "hybrid",
      "best_month": "january",
      "why": [
-      "Closest to their Guadalajara trips",
+      "Closest to their Buenos Aires trips",
       "February weather like the places they go",
       "Travelers who went to Buenos Aires, Havana and Houston went here too"
      ]
@@ -117,7 +117,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -131,7 +131,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -145,7 +145,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -229,7 +229,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.0106,
+     "score": 0.0105,
      "source": "hybrid",
      "best_month": "november",
      "why": [
@@ -243,7 +243,7 @@
      "destination_city": "Bilbao",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.01,
+     "score": 0.0101,
      "source": "hybrid",
      "best_month": "august",
      "why": [
@@ -264,7 +264,7 @@
      "destination_city": "San Diego",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.9517,
+     "score": 0.952,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -278,7 +278,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8863,
+     "score": 0.8874,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -292,7 +292,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8604,
+     "score": 0.8606,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -313,7 +313,7 @@
      "destination_city": "San Francisco",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.9587,
+     "score": 0.9596,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -327,7 +327,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7302,
+     "score": 0.7294,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -341,7 +341,7 @@
      "destination_city": "Lisbon",
      "destination_country": "Portugal",
      "region": "Southern Europe",
-     "score": 0.7291,
+     "score": 0.7283,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -376,7 +376,7 @@
      "destination_city": "Puerto Vallarta",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.0147,
+     "score": 0.0146,
      "source": "hybrid",
      "best_month": null,
      "why": [
@@ -411,7 +411,7 @@
      "destination_city": "Honolulu",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.939,
+     "score": 0.9391,
      "source": "content",
      "best_month": null,
      "why": [
@@ -425,7 +425,7 @@
      "destination_city": "Casablanca",
      "destination_country": "Morocco",
      "region": "Northern Africa",
-     "score": 0.8174,
+     "score": 0.8175,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -439,7 +439,7 @@
      "destination_city": "Havana",
      "destination_country": "Cuba",
      "region": "Caribbean",
-     "score": 0.8148,
+     "score": 0.815,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -537,7 +537,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.013,
+     "score": 0.0129,
      "source": "hybrid",
      "best_month": "april",
      "why": [
@@ -635,7 +635,7 @@
      "destination_city": "Jerusalem",
      "destination_country": "Israel",
      "region": "Western Asia",
-     "score": 0.0103,
+     "score": 0.0102,
      "source": "hybrid",
      "best_month": "june",
      "why": [
@@ -768,7 +768,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.8772,
+     "score": 0.8812,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -782,7 +782,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.8533,
+     "score": 0.8532,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -1342,7 +1342,7 @@
      "destination_city": "Mexico City",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.8278,
+     "score": 0.8263,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -1356,27 +1356,27 @@
      "destination_city": "Milan",
      "destination_country": "Italy",
      "region": "Southern Europe",
-     "score": 0.7942,
+     "score": 0.792,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Newark trips",
       "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
+      "In Southern Europe, where 1 of their 4 destinations are"
      ]
     },
     {
-     "destination_key": "New York City|United States",
-     "destination_city": "New York City",
-     "destination_country": "United States",
-     "region": "Northern America",
-     "score": 0.7716,
+     "destination_key": "Tokyo|Japan",
+     "destination_city": "Tokyo",
+     "destination_country": "Japan",
+     "region": "Eastern Asia",
+     "score": 0.7706,
      "source": "content",
-     "best_month": "august",
+     "best_month": "february",
      "why": [
-      "Closest to their Kailua-Kona trips",
+      "Closest to their Newark trips",
       "The Michelin coverage they travel for",
-      "In Northern America, where 1 of their 4 destinations are"
+      "Somewhere well travelled"
      ]
     }
    ]
@@ -2630,7 +2630,7 @@
      "destination_city": "Guadalajara",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.0113,
+     "score": 0.0116,
      "source": "hybrid",
      "best_month": "november",
      "why": [
@@ -2806,7 +2806,7 @@
      "destination_city": "Los Angeles",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.9794,
+     "score": 0.9799,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -2820,7 +2820,7 @@
      "destination_city": "Athens",
      "destination_country": "Greece",
      "region": "Southern Europe",
-     "score": 0.756,
+     "score": 0.7571,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -2834,7 +2834,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7487,
+     "score": 0.7498,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -2887,7 +2887,7 @@
      "source": "hybrid",
      "best_month": "november",
      "why": [
-      "Closest to their Mexico City trips",
+      "Closest to their Monterrey trips",
       "In Central America, where 3 of their 6 destinations are",
       "Travelers who went to Cancun, Mexico City and Monterrey went here too"
      ]
@@ -3149,7 +3149,7 @@
      "destination_city": "Dublin",
      "destination_country": "Ireland",
      "region": "Northern Europe",
-     "score": 0.9667,
+     "score": 0.9671,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -3163,7 +3163,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -3177,7 +3177,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -3198,7 +3198,7 @@
      "destination_city": "San Jose del Cabo",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.9716,
+     "score": 0.9793,
      "source": "content",
      "best_month": null,
      "why": [
@@ -3212,7 +3212,7 @@
      "destination_city": "San Juan",
      "destination_country": "Puerto Rico",
      "region": "Caribbean",
-     "score": 0.8087,
+     "score": 0.8093,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -3275,7 +3275,7 @@
      "destination_city": "Athens",
      "destination_country": "Greece",
      "region": "Southern Europe",
-     "score": 0.7389,
+     "score": 0.7399,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -3310,7 +3310,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7054,
+     "score": 0.7037,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -3324,7 +3324,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6972,
+     "score": 0.699,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -3377,7 +3377,7 @@
      "source": "hybrid",
      "best_month": "august",
      "why": [
-      "Closest to their Milan trips",
+      "Closest to their Naples trips",
       "The Michelin coverage they travel for",
       "Travelers who went to Porto, Venice and Nice went here too"
      ]
@@ -3480,7 +3480,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -3494,7 +3494,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -3504,17 +3504,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -3525,17 +3525,17 @@
    "personalised": true,
    "recommendations": [
     {
-     "destination_key": "Mexico City|Mexico",
-     "destination_city": "Mexico City",
+     "destination_key": "Monterrey|Mexico",
+     "destination_city": "Monterrey",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.9715,
+     "score": 0.9685,
      "source": "content",
-     "best_month": "april",
+     "best_month": "march",
      "why": [
       "Closest to their Guadalajara trips",
       "In Central America, the only region they have travelled to",
-      "Somewhere well travelled"
+      "February weather like the places they go"
      ]
     },
     {
@@ -3543,7 +3543,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.8394,
+     "score": 0.8389,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -3557,7 +3557,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8376,
+     "score": 0.8303,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -3666,13 +3666,13 @@
    "personalised": true,
    "recommendations": [
     {
-     "destination_key": "Puerto Vallarta|Mexico",
-     "destination_city": "Puerto Vallarta",
+     "destination_key": "Cancun|Mexico",
+     "destination_city": "Cancun",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.9848,
+     "score": 0.9793,
      "source": "content",
-     "best_month": null,
+     "best_month": "april",
      "why": [
       "Closest to their San Jose del Cabo trips",
       "The kind of beach trip they take",
@@ -3680,13 +3680,13 @@
      ]
     },
     {
-     "destination_key": "Athens|Greece",
-     "destination_city": "Athens",
-     "destination_country": "Greece",
-     "region": "Southern Europe",
-     "score": 0.7573,
+     "destination_key": "Sao Paulo|Brazil",
+     "destination_city": "Sao Paulo",
+     "destination_country": "Brazil",
+     "region": "South America",
+     "score": 0.7578,
      "source": "content",
-     "best_month": "june",
+     "best_month": "may",
      "why": [
       "Closest to their San Jose del Cabo trips",
       "The kind of beach trip they take",
@@ -3694,13 +3694,13 @@
      ]
     },
     {
-     "destination_key": "Sao Paulo|Brazil",
-     "destination_city": "Sao Paulo",
-     "destination_country": "Brazil",
-     "region": "South America",
-     "score": 0.7518,
+     "destination_key": "Athens|Greece",
+     "destination_city": "Athens",
+     "destination_country": "Greece",
+     "region": "Southern Europe",
+     "score": 0.737,
      "source": "content",
-     "best_month": "may",
+     "best_month": "june",
      "why": [
       "Closest to their San Jose del Cabo trips",
       "The kind of beach trip they take",
@@ -3719,7 +3719,7 @@
      "destination_city": "Los Angeles",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.9794,
+     "score": 0.9799,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -3733,7 +3733,7 @@
      "destination_city": "Athens",
      "destination_country": "Greece",
      "region": "Southern Europe",
-     "score": 0.756,
+     "score": 0.7571,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -3747,7 +3747,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7487,
+     "score": 0.7498,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -3929,7 +3929,7 @@
      "destination_city": "Kyiv",
      "destination_country": "Ukraine",
      "region": "Eastern Europe",
-     "score": 0.5162,
+     "score": 0.517,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -3943,7 +3943,7 @@
      "destination_city": "Tashkent",
      "destination_country": "Uzbekistan",
      "region": "Central Asia",
-     "score": 0.5126,
+     "score": 0.5132,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -4035,7 +4035,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.6205,
+     "score": 0.6215,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -4070,7 +4070,7 @@
      "destination_city": "Lisbon",
      "destination_country": "Portugal",
      "region": "Southern Europe",
-     "score": 0.6627,
+     "score": 0.6643,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -4084,7 +4084,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.6386,
+     "score": 0.6395,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -4105,7 +4105,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.9579,
+     "score": 0.9585,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -4119,7 +4119,7 @@
      "destination_city": "Madrid",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.8655,
+     "score": 0.8658,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -4133,7 +4133,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8645,
+     "score": 0.8643,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -4217,7 +4217,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.6982,
+     "score": 0.6987,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -4227,17 +4227,17 @@
      ]
     },
     {
-     "destination_key": "Tokyo|Japan",
-     "destination_city": "Tokyo",
-     "destination_country": "Japan",
-     "region": "Eastern Asia",
-     "score": 0.6669,
+     "destination_key": "Guadalajara|Mexico",
+     "destination_city": "Guadalajara",
+     "destination_country": "Mexico",
+     "region": "Central America",
+     "score": 0.6693,
      "source": "content",
-     "best_month": "february",
+     "best_month": "november",
      "why": [
       "Closest to their New Orleans trips",
-      "The Michelin coverage they travel for",
-      "Somewhere well travelled"
+      "Somewhere well travelled",
+      "February weather like the places they go"
      ]
     }
    ]
@@ -4266,7 +4266,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.0152,
+     "score": 0.0151,
      "source": "hybrid",
      "best_month": "january",
      "why": [
@@ -4462,7 +4462,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.0154,
+     "score": 0.0153,
      "source": "hybrid",
      "best_month": "april",
      "why": [
@@ -4540,7 +4540,7 @@
      "destination_city": "Casablanca",
      "destination_country": "Morocco",
      "region": "Northern Africa",
-     "score": 0.8743,
+     "score": 0.8747,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -4554,7 +4554,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8553,
+     "score": 0.8516,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -4603,7 +4603,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.6301,
+     "score": 0.6287,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -4617,7 +4617,7 @@
      "destination_city": "Madrid",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6231,
+     "score": 0.6251,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -4638,7 +4638,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -4652,7 +4652,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8765,
+     "score": 0.8757,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -4666,7 +4666,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8557,
+     "score": 0.8569,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -4701,7 +4701,7 @@
      "destination_city": "Tashkent",
      "destination_country": "Uzbekistan",
      "region": "Central Asia",
-     "score": 0.5594,
+     "score": 0.5601,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -4715,7 +4715,7 @@
      "destination_city": "Antananarivo",
      "destination_country": "Madagascar",
      "region": "Eastern Africa",
-     "score": 0.557,
+     "score": 0.5576,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -4764,7 +4764,7 @@
      "destination_city": "Athens",
      "destination_country": "Greece",
      "region": "Southern Europe",
-     "score": 0.7315,
+     "score": 0.7325,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -4799,7 +4799,7 @@
      "destination_city": "Johannesburg",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.6353,
+     "score": 0.6372,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -4834,7 +4834,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.0158,
+     "score": 0.0157,
      "source": "hybrid",
      "best_month": "january",
      "why": [
@@ -4848,7 +4848,7 @@
      "destination_city": "Bilbao",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.0142,
+     "score": 0.0146,
      "source": "hybrid",
      "best_month": "august",
      "why": [
@@ -4983,7 +4983,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.7018,
+     "score": 0.7024,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -4993,13 +4993,13 @@
      ]
     },
     {
-     "destination_key": "Paris|France",
-     "destination_city": "Paris",
-     "destination_country": "France",
-     "region": "Western Europe",
-     "score": 0.6869,
+     "destination_key": "Madrid|Spain",
+     "destination_city": "Madrid",
+     "destination_country": "Spain",
+     "region": "Southern Europe",
+     "score": 0.6888,
      "source": "content",
-     "best_month": "august",
+     "best_month": "july",
      "why": [
       "Closest to their Denver trips",
       "The Michelin coverage they travel for",
@@ -5032,7 +5032,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.693,
+     "score": 0.6935,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -5046,7 +5046,7 @@
      "destination_city": "Budapest",
      "destination_country": "Hungary",
      "region": "Eastern Europe",
-     "score": 0.6814,
+     "score": 0.682,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -5095,7 +5095,7 @@
      "destination_city": "Dakar",
      "destination_country": "Senegal",
      "region": "Western Africa",
-     "score": 0.0081,
+     "score": 0.0082,
      "source": "hybrid",
      "best_month": "june",
      "why": [
@@ -5130,7 +5130,7 @@
      "destination_city": "Athens",
      "destination_country": "Greece",
      "region": "Southern Europe",
-     "score": 0.6983,
+     "score": 0.6993,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -5165,7 +5165,7 @@
      "destination_city": "Rome",
      "destination_country": "Italy",
      "region": "Southern Europe",
-     "score": 0.9787,
+     "score": 0.979,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -5179,7 +5179,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8797,
+     "score": 0.8794,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -5193,13 +5193,13 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.8582,
+     "score": 0.8587,
      "source": "content",
      "best_month": "november",
      "why": [
       "Closest to their Lisbon trips",
       "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
+      "Flights in their range"
      ]
     }
    ]
@@ -5228,7 +5228,7 @@
      "destination_city": "Johannesburg",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.6302,
+     "score": 0.6306,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -5242,7 +5242,7 @@
      "destination_city": "Tashkent",
      "destination_country": "Uzbekistan",
      "region": "Central Asia",
-     "score": 0.6272,
+     "score": 0.627,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -5263,7 +5263,7 @@
      "destination_city": "Las Vegas",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.9759,
+     "score": 0.976,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -5277,7 +5277,7 @@
      "destination_city": "Guadalajara",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.7188,
+     "score": 0.7215,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5326,7 +5326,7 @@
      "destination_city": "Tashkent",
      "destination_country": "Uzbekistan",
      "region": "Central Asia",
-     "score": 0.5472,
+     "score": 0.5479,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -5340,7 +5340,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.5425,
+     "score": 0.5433,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5375,7 +5375,7 @@
      "destination_city": "Lisbon",
      "destination_country": "Portugal",
      "region": "Southern Europe",
-     "score": 0.647,
+     "score": 0.6487,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -5389,7 +5389,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.6239,
+     "score": 0.6248,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -5410,7 +5410,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -5424,7 +5424,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -5438,7 +5438,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5473,7 +5473,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.543,
+     "score": 0.5439,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5487,7 +5487,7 @@
      "destination_city": "Tashkent",
      "destination_country": "Uzbekistan",
      "region": "Central Asia",
-     "score": 0.5345,
+     "score": 0.5351,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -5522,7 +5522,7 @@
      "destination_city": "Tashkent",
      "destination_country": "Uzbekistan",
      "region": "Central Asia",
-     "score": 0.5799,
+     "score": 0.5806,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -5536,7 +5536,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.573,
+     "score": 0.5739,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5571,7 +5571,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.6837,
+     "score": 0.6848,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5712,7 +5712,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.6865,
+     "score": 0.6876,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5810,7 +5810,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.6865,
+     "score": 0.6876,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5957,7 +5957,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.543,
+     "score": 0.5439,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -5971,7 +5971,7 @@
      "destination_city": "Tashkent",
      "destination_country": "Uzbekistan",
      "region": "Central Asia",
-     "score": 0.5345,
+     "score": 0.5351,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -6147,7 +6147,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.6301,
+     "score": 0.6287,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -6161,7 +6161,7 @@
      "destination_city": "Madrid",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6231,
+     "score": 0.6251,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -6206,17 +6206,17 @@
      ]
     },
     {
-     "destination_key": "Copenhagen|Denmark",
-     "destination_city": "Copenhagen",
-     "destination_country": "Denmark",
+     "destination_key": "London|United Kingdom",
+     "destination_city": "London",
+     "destination_country": "United Kingdom",
      "region": "Northern Europe",
      "score": 0.014,
      "source": "hybrid",
-     "best_month": "august",
+     "best_month": "april",
      "why": [
       "Closest to their Amsterdam trips",
       "The Michelin coverage they travel for",
-      "Travelers who went to Berlin, Amsterdam and Brussels went here too"
+      "Travelers who went to Amsterdam, Berlin and Frankfurt went here too"
      ]
     }
    ]
@@ -6392,7 +6392,7 @@
      "destination_city": "Lisbon",
      "destination_country": "Portugal",
      "region": "Southern Europe",
-     "score": 0.6627,
+     "score": 0.6643,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -6406,7 +6406,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.6386,
+     "score": 0.6395,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -6455,7 +6455,7 @@
      "destination_city": "Lisbon",
      "destination_country": "Portugal",
      "region": "Southern Europe",
-     "score": 0.6191,
+     "score": 0.6207,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -6557,7 +6557,7 @@
      "source": "hybrid",
      "best_month": "may",
      "why": [
-      "Closest to their Birmingham trips",
+      "Closest to their Edinburgh trips",
       "In Northern Europe, the only region they have travelled to",
       "Travelers who went to Edinburgh, Dublin and Manchester went here too"
      ]
@@ -6588,7 +6588,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.6301,
+     "score": 0.6287,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -6602,7 +6602,7 @@
      "destination_city": "Madrid",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6231,
+     "score": 0.6251,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -6637,7 +6637,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.543,
+     "score": 0.5439,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -6651,7 +6651,7 @@
      "destination_city": "Tashkent",
      "destination_country": "Uzbekistan",
      "region": "Central Asia",
-     "score": 0.5345,
+     "score": 0.5351,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -6735,7 +6735,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.6982,
+     "score": 0.6987,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -6745,17 +6745,17 @@
      ]
     },
     {
-     "destination_key": "Tokyo|Japan",
-     "destination_city": "Tokyo",
-     "destination_country": "Japan",
-     "region": "Eastern Asia",
-     "score": 0.6669,
+     "destination_key": "Guadalajara|Mexico",
+     "destination_city": "Guadalajara",
+     "destination_country": "Mexico",
+     "region": "Central America",
+     "score": 0.6693,
      "source": "content",
-     "best_month": "february",
+     "best_month": "november",
      "why": [
       "Closest to their New Orleans trips",
-      "The Michelin coverage they travel for",
-      "Somewhere well travelled"
+      "Somewhere well travelled",
+      "February weather like the places they go"
      ]
     }
    ]
@@ -6833,7 +6833,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.6301,
+     "score": 0.6287,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -6847,7 +6847,7 @@
      "destination_city": "Madrid",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6231,
+     "score": 0.6251,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -7127,7 +7127,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.6936,
+     "score": 0.6941,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -7141,7 +7141,7 @@
      "destination_city": "Budapest",
      "destination_country": "Hungary",
      "region": "Eastern Europe",
-     "score": 0.6826,
+     "score": 0.6833,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -7211,7 +7211,7 @@
      "destination_city": "San Diego",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.9731,
+     "score": 0.9732,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -7225,7 +7225,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8075,
+     "score": 0.8081,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -7239,7 +7239,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.8013,
+     "score": 0.8025,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -7260,7 +7260,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -7274,7 +7274,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -7288,7 +7288,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -7366,7 +7366,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7054,
+     "score": 0.7037,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -7380,7 +7380,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6972,
+     "score": 0.699,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -7507,7 +7507,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7054,
+     "score": 0.7037,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -7521,7 +7521,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6972,
+     "score": 0.699,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -7640,7 +7640,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -7654,7 +7654,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -7664,17 +7664,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -7689,7 +7689,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -7703,7 +7703,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -7717,7 +7717,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -7738,7 +7738,7 @@
      "destination_city": "Los Angeles",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.925,
+     "score": 0.9276,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -7752,7 +7752,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9096,
+     "score": 0.9095,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -7766,7 +7766,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8647,
+     "score": 0.8639,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -7787,7 +7787,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9359,
+     "score": 0.9356,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -7801,7 +7801,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.869,
+     "score": 0.8681,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -7815,7 +7815,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.8617,
+     "score": 0.8612,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -7836,7 +7836,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -7850,7 +7850,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -7864,7 +7864,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -7885,7 +7885,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -7899,7 +7899,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -7913,7 +7913,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -7934,7 +7934,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -7948,7 +7948,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -7958,17 +7958,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -7997,7 +7997,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8657,
+     "score": 0.8651,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8011,7 +8011,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8564,
+     "score": 0.856,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -8032,7 +8032,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -8046,7 +8046,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -8060,7 +8060,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8081,7 +8081,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -8095,7 +8095,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8109,7 +8109,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -8130,7 +8130,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -8144,7 +8144,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -8154,17 +8154,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -8193,7 +8193,7 @@
      "destination_city": "Accra",
      "destination_country": "Ghana",
      "region": "Western Africa",
-     "score": 0.8317,
+     "score": 0.8313,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -8207,7 +8207,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8158,
+     "score": 0.8138,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8228,7 +8228,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -8242,7 +8242,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8256,7 +8256,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -8277,7 +8277,7 @@
      "destination_city": "San Jose del Cabo",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.9716,
+     "score": 0.9793,
      "source": "content",
      "best_month": null,
      "why": [
@@ -8291,7 +8291,7 @@
      "destination_city": "San Juan",
      "destination_country": "Puerto Rico",
      "region": "Caribbean",
-     "score": 0.8087,
+     "score": 0.8093,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -8326,7 +8326,7 @@
      "destination_city": "Rome",
      "destination_country": "Italy",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -8340,7 +8340,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8641,
+     "score": 0.8637,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -8354,7 +8354,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8375,7 +8375,7 @@
      "destination_city": "Dublin",
      "destination_country": "Ireland",
      "region": "Northern Europe",
-     "score": 0.9667,
+     "score": 0.9671,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -8389,7 +8389,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -8403,7 +8403,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8424,7 +8424,7 @@
      "destination_city": "Rome",
      "destination_country": "Italy",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -8438,7 +8438,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8641,
+     "score": 0.8637,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -8452,7 +8452,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8473,7 +8473,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -8487,7 +8487,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8501,7 +8501,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -8522,7 +8522,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -8536,7 +8536,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8550,7 +8550,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -8571,7 +8571,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -8585,7 +8585,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -8595,17 +8595,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -8620,7 +8620,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -8634,7 +8634,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8648,7 +8648,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -8669,7 +8669,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -8683,7 +8683,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8697,7 +8697,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -8718,7 +8718,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -8732,7 +8732,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -8742,17 +8742,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -8767,7 +8767,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -8781,7 +8781,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8795,7 +8795,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -8816,7 +8816,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -8830,7 +8830,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -8844,7 +8844,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -8861,25 +8861,11 @@
    "personalised": true,
    "recommendations": [
     {
-     "destination_key": "Windhoek|Namibia",
-     "destination_city": "Windhoek",
-     "destination_country": "Namibia",
-     "region": "Southern Africa",
-     "score": 0.9287,
-     "source": "content",
-     "best_month": "may",
-     "why": [
-      "Closest to their Cape Town trips",
-      "Off the beaten track, the way they travel",
-      "In Southern Africa, the only region they have travelled to"
-     ]
-    },
-    {
      "destination_key": "Cairo|Egypt",
      "destination_city": "Cairo",
      "destination_country": "Egypt",
      "region": "Northern Africa",
-     "score": 0.9273,
+     "score": 0.9263,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -8889,16 +8875,30 @@
      ]
     },
     {
-     "destination_key": "Accra|Ghana",
-     "destination_city": "Accra",
-     "destination_country": "Ghana",
-     "region": "Western Africa",
-     "score": 0.9198,
+     "destination_key": "Windhoek|Namibia",
+     "destination_city": "Windhoek",
+     "destination_country": "Namibia",
+     "region": "Southern Africa",
+     "score": 0.9222,
      "source": "content",
-     "best_month": "january",
+     "best_month": "may",
      "why": [
       "Closest to their Cape Town trips",
       "Off the beaten track, the way they travel",
+      "In Southern Africa, the only region they have travelled to"
+     ]
+    },
+    {
+     "destination_key": "Delhi|India",
+     "destination_city": "Delhi",
+     "destination_country": "India",
+     "region": "Southern Asia",
+     "score": 0.9182,
+     "source": "content",
+     "best_month": "november",
+     "why": [
+      "Closest to their Cape Town trips",
+      "December weather like the places they go",
       "February weather like the places they go"
      ]
     }
@@ -8914,7 +8914,7 @@
      "destination_city": "Dublin",
      "destination_country": "Ireland",
      "region": "Northern Europe",
-     "score": 0.9667,
+     "score": 0.9671,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -8928,7 +8928,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -8942,7 +8942,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -8963,7 +8963,7 @@
      "destination_city": "Rome",
      "destination_country": "Italy",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -8977,7 +8977,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8641,
+     "score": 0.8637,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -8991,7 +8991,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -9012,7 +9012,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -9022,31 +9022,31 @@
      ]
     },
     {
-     "destination_key": "Rio de Janeiro|Brazil",
-     "destination_city": "Rio de Janeiro",
-     "destination_country": "Brazil",
-     "region": "South America",
-     "score": 0.8623,
-     "source": "content",
-     "best_month": "february",
-     "why": [
-      "Closest to their Rome trips",
-      "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
-     ]
-    },
-    {
      "destination_key": "Nice|France",
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8616,
+     "score": 0.8619,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rome trips",
       "The Michelin coverage they travel for",
       "The kind of beach trip they take"
+     ]
+    },
+    {
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
+     "region": "South America",
+     "score": 0.8614,
+     "source": "content",
+     "best_month": "february",
+     "why": [
+      "Closest to their Rome trips",
+      "The Michelin coverage they travel for",
+      "As much UNESCO heritage as the places they choose"
      ]
     }
    ]
@@ -9075,7 +9075,7 @@
      "destination_city": "Prague",
      "destination_country": "Czech Republic",
      "region": "Eastern Europe",
-     "score": 0.6826,
+     "score": 0.6842,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -9124,7 +9124,7 @@
      "destination_city": "Istanbul",
      "destination_country": "Turkey",
      "region": "Western Asia",
-     "score": 0.6256,
+     "score": 0.6262,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -9138,7 +9138,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6235,
+     "score": 0.6251,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -9159,7 +9159,7 @@
      "destination_city": "Riyadh",
      "destination_country": "Saudi Arabia",
      "region": "Western Asia",
-     "score": 0.9565,
+     "score": 0.9573,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -9187,7 +9187,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.8613,
+     "score": 0.862,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -9208,7 +9208,7 @@
      "destination_city": "Cairo",
      "destination_country": "Egypt",
      "region": "Northern Africa",
-     "score": 0.979,
+     "score": 0.9792,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -9222,7 +9222,7 @@
      "destination_city": "Windhoek",
      "destination_country": "Namibia",
      "region": "Southern Africa",
-     "score": 0.9322,
+     "score": 0.933,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -9236,7 +9236,7 @@
      "destination_city": "Dakar",
      "destination_country": "Senegal",
      "region": "Western Africa",
-     "score": 0.9285,
+     "score": 0.9283,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -9257,7 +9257,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.9579,
+     "score": 0.9585,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -9271,7 +9271,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8782,
+     "score": 0.8779,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -9281,17 +9281,17 @@
      ]
     },
     {
-     "destination_key": "Rome|Italy",
-     "destination_city": "Rome",
-     "destination_country": "Italy",
+     "destination_key": "Barcelona|Spain",
+     "destination_city": "Barcelona",
+     "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rio de Janeiro trips",
       "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
+      "Somewhere many travelers go"
      ]
     }
    ]
@@ -9306,7 +9306,7 @@
      "destination_city": "San Jose del Cabo",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.9716,
+     "score": 0.9793,
      "source": "content",
      "best_month": null,
      "why": [
@@ -9320,7 +9320,7 @@
      "destination_city": "San Juan",
      "destination_country": "Puerto Rico",
      "region": "Caribbean",
-     "score": 0.8087,
+     "score": 0.8093,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -9412,7 +9412,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8821,
+     "score": 0.8818,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -9426,7 +9426,7 @@
      "destination_city": "Sao Paulo",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8696,
+     "score": 0.8709,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -9447,7 +9447,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -9457,31 +9457,31 @@
      ]
     },
     {
-     "destination_key": "Rio de Janeiro|Brazil",
-     "destination_city": "Rio de Janeiro",
-     "destination_country": "Brazil",
-     "region": "South America",
-     "score": 0.8623,
-     "source": "content",
-     "best_month": "february",
-     "why": [
-      "Closest to their Rome trips",
-      "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
-     ]
-    },
-    {
      "destination_key": "Nice|France",
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8616,
+     "score": 0.8619,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rome trips",
       "The Michelin coverage they travel for",
       "The kind of beach trip they take"
+     ]
+    },
+    {
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
+     "region": "South America",
+     "score": 0.8614,
+     "source": "content",
+     "best_month": "february",
+     "why": [
+      "Closest to their Rome trips",
+      "The Michelin coverage they travel for",
+      "As much UNESCO heritage as the places they choose"
      ]
     }
    ]
@@ -9496,7 +9496,7 @@
      "destination_city": "Frankfurt",
      "destination_country": "Germany",
      "region": "Western Europe",
-     "score": 0.9705,
+     "score": 0.9702,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -9510,7 +9510,7 @@
      "destination_city": "Prague",
      "destination_country": "Czech Republic",
      "region": "Eastern Europe",
-     "score": 0.8668,
+     "score": 0.8673,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -9524,13 +9524,13 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.834,
+     "score": 0.8317,
      "source": "content",
      "best_month": "november",
      "why": [
       "Closest to their Berlin trips",
       "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
+      "Flights in their range"
      ]
     }
    ]
@@ -9545,7 +9545,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -9559,7 +9559,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -9569,17 +9569,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -9594,7 +9594,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -9608,7 +9608,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -9622,7 +9622,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -9643,7 +9643,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -9657,7 +9657,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -9671,7 +9671,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -9692,7 +9692,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -9706,7 +9706,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -9720,7 +9720,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -9741,7 +9741,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -9751,31 +9751,31 @@
      ]
     },
     {
-     "destination_key": "Rio de Janeiro|Brazil",
-     "destination_city": "Rio de Janeiro",
-     "destination_country": "Brazil",
-     "region": "South America",
-     "score": 0.8623,
-     "source": "content",
-     "best_month": "february",
-     "why": [
-      "Closest to their Rome trips",
-      "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
-     ]
-    },
-    {
      "destination_key": "Nice|France",
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8616,
+     "score": 0.8619,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rome trips",
       "The Michelin coverage they travel for",
       "The kind of beach trip they take"
+     ]
+    },
+    {
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
+     "region": "South America",
+     "score": 0.8614,
+     "source": "content",
+     "best_month": "february",
+     "why": [
+      "Closest to their Rome trips",
+      "The Michelin coverage they travel for",
+      "As much UNESCO heritage as the places they choose"
      ]
     }
    ]
@@ -9790,7 +9790,7 @@
      "destination_city": "Manchester",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.9755,
+     "score": 0.9829,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -9804,7 +9804,7 @@
      "destination_city": "Prague",
      "destination_country": "Czech Republic",
      "region": "Eastern Europe",
-     "score": 0.8198,
+     "score": 0.8199,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -9818,7 +9818,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.8195,
+     "score": 0.8179,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -9839,7 +9839,7 @@
      "destination_city": "Dublin",
      "destination_country": "Ireland",
      "region": "Northern Europe",
-     "score": 0.9667,
+     "score": 0.9671,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -9853,7 +9853,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -9867,7 +9867,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -9888,7 +9888,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -9902,7 +9902,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -9916,7 +9916,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -9951,7 +9951,7 @@
      "destination_city": "Prague",
      "destination_country": "Czech Republic",
      "region": "Eastern Europe",
-     "score": 0.6826,
+     "score": 0.6842,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -9986,7 +9986,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -10000,7 +10000,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10010,17 +10010,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -10035,7 +10035,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -10049,7 +10049,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10063,7 +10063,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10084,7 +10084,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -10094,31 +10094,31 @@
      ]
     },
     {
-     "destination_key": "Rio de Janeiro|Brazil",
-     "destination_city": "Rio de Janeiro",
-     "destination_country": "Brazil",
-     "region": "South America",
-     "score": 0.8623,
-     "source": "content",
-     "best_month": "february",
-     "why": [
-      "Closest to their Rome trips",
-      "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
-     ]
-    },
-    {
      "destination_key": "Nice|France",
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8616,
+     "score": 0.8619,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rome trips",
       "The Michelin coverage they travel for",
       "The kind of beach trip they take"
+     ]
+    },
+    {
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
+     "region": "South America",
+     "score": 0.8614,
+     "source": "content",
+     "best_month": "february",
+     "why": [
+      "Closest to their Rome trips",
+      "The Michelin coverage they travel for",
+      "As much UNESCO heritage as the places they choose"
      ]
     }
    ]
@@ -10133,7 +10133,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -10147,7 +10147,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -10161,7 +10161,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10182,7 +10182,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -10196,7 +10196,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10210,7 +10210,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10231,7 +10231,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -10245,7 +10245,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10259,7 +10259,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10280,7 +10280,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.9579,
+     "score": 0.9585,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -10294,7 +10294,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8782,
+     "score": 0.8779,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -10304,17 +10304,17 @@
      ]
     },
     {
-     "destination_key": "Rome|Italy",
-     "destination_city": "Rome",
-     "destination_country": "Italy",
+     "destination_key": "Barcelona|Spain",
+     "destination_city": "Barcelona",
+     "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rio de Janeiro trips",
       "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
+      "Somewhere many travelers go"
      ]
     }
    ]
@@ -10329,7 +10329,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -10343,7 +10343,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10357,7 +10357,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -10402,17 +10402,17 @@
      ]
     },
     {
-     "destination_key": "Buenos Aires|Argentina",
-     "destination_city": "Buenos Aires",
-     "destination_country": "Argentina",
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.7792,
+     "score": 0.7799,
      "source": "content",
-     "best_month": "january",
+     "best_month": "february",
      "why": [
       "Closest to their Bangkok trips",
       "The Michelin coverage they travel for",
-      "January weather like the places they go"
+      "February weather like the places they go"
      ]
     }
    ]
@@ -10441,7 +10441,7 @@
      "destination_city": "Istanbul",
      "destination_country": "Turkey",
      "region": "Western Asia",
-     "score": 0.6256,
+     "score": 0.6262,
      "source": "content",
      "best_month": "july",
      "why": [
@@ -10455,7 +10455,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.6235,
+     "score": 0.6251,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -10476,7 +10476,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10490,7 +10490,7 @@
      "destination_city": "Brussels",
      "destination_country": "Belgium",
      "region": "Western Europe",
-     "score": 0.8743,
+     "score": 0.8703,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -10504,7 +10504,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8634,
+     "score": 0.8631,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10525,7 +10525,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -10539,7 +10539,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10549,17 +10549,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -10574,7 +10574,7 @@
      "destination_city": "Rome",
      "destination_country": "Italy",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -10588,7 +10588,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8641,
+     "score": 0.8637,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -10602,7 +10602,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10623,7 +10623,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -10637,7 +10637,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8765,
+     "score": 0.8757,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10651,7 +10651,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8557,
+     "score": 0.8569,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10672,7 +10672,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -10686,7 +10686,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8765,
+     "score": 0.8757,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10700,7 +10700,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8557,
+     "score": 0.8569,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10745,17 +10745,17 @@
      ]
     },
     {
-     "destination_key": "Buenos Aires|Argentina",
-     "destination_city": "Buenos Aires",
-     "destination_country": "Argentina",
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.7792,
+     "score": 0.7799,
      "source": "content",
-     "best_month": "january",
+     "best_month": "february",
      "why": [
       "Closest to their Bangkok trips",
       "The Michelin coverage they travel for",
-      "January weather like the places they go"
+      "February weather like the places they go"
      ]
     }
    ]
@@ -10794,17 +10794,17 @@
      ]
     },
     {
-     "destination_key": "Buenos Aires|Argentina",
-     "destination_city": "Buenos Aires",
-     "destination_country": "Argentina",
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.7792,
+     "score": 0.7799,
      "source": "content",
-     "best_month": "january",
+     "best_month": "february",
      "why": [
       "Closest to their Bangkok trips",
       "The Michelin coverage they travel for",
-      "January weather like the places they go"
+      "February weather like the places they go"
      ]
     }
    ]
@@ -10819,7 +10819,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -10833,7 +10833,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -10847,7 +10847,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10882,7 +10882,7 @@
      "destination_city": "San Juan",
      "destination_country": "Puerto Rico",
      "region": "Caribbean",
-     "score": 0.576,
+     "score": 0.5768,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -10917,7 +10917,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -10931,7 +10931,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -10945,7 +10945,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -10966,7 +10966,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.9579,
+     "score": 0.9585,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -10980,7 +10980,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8782,
+     "score": 0.8779,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -10990,17 +10990,17 @@
      ]
     },
     {
-     "destination_key": "Rome|Italy",
-     "destination_city": "Rome",
-     "destination_country": "Italy",
+     "destination_key": "Barcelona|Spain",
+     "destination_city": "Barcelona",
+     "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rio de Janeiro trips",
       "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
+      "Somewhere many travelers go"
      ]
     }
    ]
@@ -11015,7 +11015,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -11025,31 +11025,31 @@
      ]
     },
     {
-     "destination_key": "Rio de Janeiro|Brazil",
-     "destination_city": "Rio de Janeiro",
-     "destination_country": "Brazil",
-     "region": "South America",
-     "score": 0.8623,
-     "source": "content",
-     "best_month": "february",
-     "why": [
-      "Closest to their Rome trips",
-      "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
-     ]
-    },
-    {
      "destination_key": "Nice|France",
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8616,
+     "score": 0.8619,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rome trips",
       "The Michelin coverage they travel for",
       "The kind of beach trip they take"
+     ]
+    },
+    {
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
+     "region": "South America",
+     "score": 0.8614,
+     "source": "content",
+     "best_month": "february",
+     "why": [
+      "Closest to their Rome trips",
+      "The Michelin coverage they travel for",
+      "As much UNESCO heritage as the places they choose"
      ]
     }
    ]
@@ -11060,25 +11060,11 @@
    "personalised": true,
    "recommendations": [
     {
-     "destination_key": "Windhoek|Namibia",
-     "destination_city": "Windhoek",
-     "destination_country": "Namibia",
-     "region": "Southern Africa",
-     "score": 0.9287,
-     "source": "content",
-     "best_month": "may",
-     "why": [
-      "Closest to their Cape Town trips",
-      "Off the beaten track, the way they travel",
-      "In Southern Africa, the only region they have travelled to"
-     ]
-    },
-    {
      "destination_key": "Cairo|Egypt",
      "destination_city": "Cairo",
      "destination_country": "Egypt",
      "region": "Northern Africa",
-     "score": 0.9273,
+     "score": 0.9263,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -11088,16 +11074,30 @@
      ]
     },
     {
-     "destination_key": "Accra|Ghana",
-     "destination_city": "Accra",
-     "destination_country": "Ghana",
-     "region": "Western Africa",
-     "score": 0.9198,
+     "destination_key": "Windhoek|Namibia",
+     "destination_city": "Windhoek",
+     "destination_country": "Namibia",
+     "region": "Southern Africa",
+     "score": 0.9222,
      "source": "content",
-     "best_month": "january",
+     "best_month": "may",
      "why": [
       "Closest to their Cape Town trips",
       "Off the beaten track, the way they travel",
+      "In Southern Africa, the only region they have travelled to"
+     ]
+    },
+    {
+     "destination_key": "Delhi|India",
+     "destination_city": "Delhi",
+     "destination_country": "India",
+     "region": "Southern Asia",
+     "score": 0.9182,
+     "source": "content",
+     "best_month": "november",
+     "why": [
+      "Closest to their Cape Town trips",
+      "December weather like the places they go",
       "February weather like the places they go"
      ]
     }
@@ -11113,7 +11113,7 @@
      "destination_city": "San Jose del Cabo",
      "destination_country": "Mexico",
      "region": "Central America",
-     "score": 0.9716,
+     "score": 0.9793,
      "source": "content",
      "best_month": null,
      "why": [
@@ -11127,7 +11127,7 @@
      "destination_city": "San Juan",
      "destination_country": "Puerto Rico",
      "region": "Caribbean",
-     "score": 0.8087,
+     "score": 0.8093,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -11162,7 +11162,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.9579,
+     "score": 0.9585,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -11176,7 +11176,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8782,
+     "score": 0.8779,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -11186,17 +11186,17 @@
      ]
     },
     {
-     "destination_key": "Rome|Italy",
-     "destination_city": "Rome",
-     "destination_country": "Italy",
+     "destination_key": "Barcelona|Spain",
+     "destination_city": "Barcelona",
+     "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rio de Janeiro trips",
       "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
+      "Somewhere many travelers go"
      ]
     }
    ]
@@ -11207,25 +11207,11 @@
    "personalised": true,
    "recommendations": [
     {
-     "destination_key": "Windhoek|Namibia",
-     "destination_city": "Windhoek",
-     "destination_country": "Namibia",
-     "region": "Southern Africa",
-     "score": 0.9287,
-     "source": "content",
-     "best_month": "may",
-     "why": [
-      "Closest to their Cape Town trips",
-      "Off the beaten track, the way they travel",
-      "In Southern Africa, the only region they have travelled to"
-     ]
-    },
-    {
      "destination_key": "Cairo|Egypt",
      "destination_city": "Cairo",
      "destination_country": "Egypt",
      "region": "Northern Africa",
-     "score": 0.9273,
+     "score": 0.9263,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -11235,16 +11221,30 @@
      ]
     },
     {
-     "destination_key": "Accra|Ghana",
-     "destination_city": "Accra",
-     "destination_country": "Ghana",
-     "region": "Western Africa",
-     "score": 0.9198,
+     "destination_key": "Windhoek|Namibia",
+     "destination_city": "Windhoek",
+     "destination_country": "Namibia",
+     "region": "Southern Africa",
+     "score": 0.9222,
      "source": "content",
-     "best_month": "january",
+     "best_month": "may",
      "why": [
       "Closest to their Cape Town trips",
       "Off the beaten track, the way they travel",
+      "In Southern Africa, the only region they have travelled to"
+     ]
+    },
+    {
+     "destination_key": "Delhi|India",
+     "destination_city": "Delhi",
+     "destination_country": "India",
+     "region": "Southern Asia",
+     "score": 0.9182,
+     "source": "content",
+     "best_month": "november",
+     "why": [
+      "Closest to their Cape Town trips",
+      "December weather like the places they go",
       "February weather like the places they go"
      ]
     }
@@ -11274,7 +11274,7 @@
      "destination_city": "Prague",
      "destination_country": "Czech Republic",
      "region": "Eastern Europe",
-     "score": 0.6826,
+     "score": 0.6842,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -11309,7 +11309,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -11323,7 +11323,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -11337,7 +11337,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -11358,7 +11358,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -11372,7 +11372,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -11386,7 +11386,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -11407,7 +11407,7 @@
      "destination_city": "San Francisco",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.9831,
+     "score": 0.9835,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -11421,7 +11421,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.7851,
+     "score": 0.7854,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -11435,7 +11435,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.7756,
+     "score": 0.7754,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -11456,7 +11456,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -11470,7 +11470,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -11484,7 +11484,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -11501,25 +11501,11 @@
    "personalised": true,
    "recommendations": [
     {
-     "destination_key": "Windhoek|Namibia",
-     "destination_city": "Windhoek",
-     "destination_country": "Namibia",
-     "region": "Southern Africa",
-     "score": 0.9287,
-     "source": "content",
-     "best_month": "may",
-     "why": [
-      "Closest to their Cape Town trips",
-      "Off the beaten track, the way they travel",
-      "In Southern Africa, the only region they have travelled to"
-     ]
-    },
-    {
      "destination_key": "Cairo|Egypt",
      "destination_city": "Cairo",
      "destination_country": "Egypt",
      "region": "Northern Africa",
-     "score": 0.9273,
+     "score": 0.9263,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -11529,16 +11515,30 @@
      ]
     },
     {
-     "destination_key": "Accra|Ghana",
-     "destination_city": "Accra",
-     "destination_country": "Ghana",
-     "region": "Western Africa",
-     "score": 0.9198,
+     "destination_key": "Windhoek|Namibia",
+     "destination_city": "Windhoek",
+     "destination_country": "Namibia",
+     "region": "Southern Africa",
+     "score": 0.9222,
      "source": "content",
-     "best_month": "january",
+     "best_month": "may",
      "why": [
       "Closest to their Cape Town trips",
       "Off the beaten track, the way they travel",
+      "In Southern Africa, the only region they have travelled to"
+     ]
+    },
+    {
+     "destination_key": "Delhi|India",
+     "destination_city": "Delhi",
+     "destination_country": "India",
+     "region": "Southern Asia",
+     "score": 0.9182,
+     "source": "content",
+     "best_month": "november",
+     "why": [
+      "Closest to their Cape Town trips",
+      "December weather like the places they go",
       "February weather like the places they go"
      ]
     }
@@ -11554,7 +11554,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -11568,7 +11568,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -11582,7 +11582,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -11603,7 +11603,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -11617,7 +11617,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -11631,7 +11631,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -11652,7 +11652,7 @@
      "destination_city": "Riyadh",
      "destination_country": "Saudi Arabia",
      "region": "Western Asia",
-     "score": 0.9565,
+     "score": 0.9573,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -11680,7 +11680,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.8613,
+     "score": 0.862,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -11725,17 +11725,17 @@
      ]
     },
     {
-     "destination_key": "Buenos Aires|Argentina",
-     "destination_city": "Buenos Aires",
-     "destination_country": "Argentina",
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.7792,
+     "score": 0.7799,
      "source": "content",
-     "best_month": "january",
+     "best_month": "february",
      "why": [
       "Closest to their Bangkok trips",
       "The Michelin coverage they travel for",
-      "January weather like the places they go"
+      "February weather like the places they go"
      ]
     }
    ]
@@ -11774,17 +11774,17 @@
      ]
     },
     {
-     "destination_key": "Buenos Aires|Argentina",
-     "destination_city": "Buenos Aires",
-     "destination_country": "Argentina",
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.7792,
+     "score": 0.7799,
      "source": "content",
-     "best_month": "january",
+     "best_month": "february",
      "why": [
       "Closest to their Bangkok trips",
       "The Michelin coverage they travel for",
-      "January weather like the places they go"
+      "February weather like the places they go"
      ]
     }
    ]
@@ -11823,17 +11823,17 @@
      ]
     },
     {
-     "destination_key": "Buenos Aires|Argentina",
-     "destination_city": "Buenos Aires",
-     "destination_country": "Argentina",
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.7792,
+     "score": 0.7799,
      "source": "content",
-     "best_month": "january",
+     "best_month": "february",
      "why": [
       "Closest to their Bangkok trips",
       "The Michelin coverage they travel for",
-      "January weather like the places they go"
+      "February weather like the places they go"
      ]
     }
    ]
@@ -11848,7 +11848,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -11862,7 +11862,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -11876,7 +11876,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -11897,7 +11897,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -11911,7 +11911,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -11925,7 +11925,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -11946,7 +11946,7 @@
      "destination_city": "Dublin",
      "destination_country": "Ireland",
      "region": "Northern Europe",
-     "score": 0.9667,
+     "score": 0.9671,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -11960,7 +11960,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -11974,7 +11974,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -11995,7 +11995,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12009,7 +12009,7 @@
      "destination_city": "Brussels",
      "destination_country": "Belgium",
      "region": "Western Europe",
-     "score": 0.8743,
+     "score": 0.8703,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -12023,7 +12023,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8634,
+     "score": 0.8631,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -12044,7 +12044,7 @@
      "destination_city": "Dublin",
      "destination_country": "Ireland",
      "region": "Northern Europe",
-     "score": 0.9667,
+     "score": 0.9671,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -12058,7 +12058,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -12072,7 +12072,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12093,7 +12093,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -12107,7 +12107,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12121,7 +12121,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -12142,7 +12142,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -12156,7 +12156,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12170,7 +12170,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -12191,7 +12191,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -12205,7 +12205,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -12219,7 +12219,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12264,17 +12264,17 @@
      ]
     },
     {
-     "destination_key": "Buenos Aires|Argentina",
-     "destination_city": "Buenos Aires",
-     "destination_country": "Argentina",
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.7792,
+     "score": 0.7799,
      "source": "content",
-     "best_month": "january",
+     "best_month": "february",
      "why": [
       "Closest to their Bangkok trips",
       "The Michelin coverage they travel for",
-      "January weather like the places they go"
+      "February weather like the places they go"
      ]
     }
    ]
@@ -12289,7 +12289,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -12303,7 +12303,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8765,
+     "score": 0.8757,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -12317,7 +12317,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8557,
+     "score": 0.8569,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12338,7 +12338,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.9579,
+     "score": 0.9585,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -12352,7 +12352,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8782,
+     "score": 0.8779,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -12362,17 +12362,17 @@
      ]
     },
     {
-     "destination_key": "Rome|Italy",
-     "destination_city": "Rome",
-     "destination_country": "Italy",
+     "destination_key": "Barcelona|Spain",
+     "destination_city": "Barcelona",
+     "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rio de Janeiro trips",
       "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
+      "Somewhere many travelers go"
      ]
     }
    ]
@@ -12411,17 +12411,17 @@
      ]
     },
     {
-     "destination_key": "Buenos Aires|Argentina",
-     "destination_city": "Buenos Aires",
-     "destination_country": "Argentina",
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.7792,
+     "score": 0.7799,
      "source": "content",
-     "best_month": "january",
+     "best_month": "february",
      "why": [
       "Closest to their Bangkok trips",
       "The Michelin coverage they travel for",
-      "January weather like the places they go"
+      "February weather like the places they go"
      ]
     }
    ]
@@ -12436,7 +12436,7 @@
      "destination_city": "Dublin",
      "destination_country": "Ireland",
      "region": "Northern Europe",
-     "score": 0.9667,
+     "score": 0.9671,
      "source": "content",
      "best_month": "may",
      "why": [
@@ -12450,7 +12450,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -12464,7 +12464,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12485,7 +12485,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -12499,7 +12499,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12513,7 +12513,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -12534,7 +12534,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -12548,7 +12548,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -12562,7 +12562,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -12583,7 +12583,7 @@
      "destination_city": "Amsterdam",
      "destination_country": "Netherlands",
      "region": "Western Europe",
-     "score": 0.9789,
+     "score": 0.9796,
      "source": "content",
      "best_month": "march",
      "why": [
@@ -12597,7 +12597,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8796,
+     "score": 0.8789,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -12611,7 +12611,7 @@
      "destination_city": "Tokyo",
      "destination_country": "Japan",
      "region": "Eastern Asia",
-     "score": 0.8583,
+     "score": 0.8562,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12632,7 +12632,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -12646,7 +12646,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -12656,17 +12656,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -12681,7 +12681,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -12695,7 +12695,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12709,7 +12709,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -12730,7 +12730,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -12744,7 +12744,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -12754,17 +12754,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -12779,7 +12779,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.9309,
+     "score": 0.931,
      "source": "content",
      "best_month": "december",
      "why": [
@@ -12793,7 +12793,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.8344,
+     "score": 0.8341,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12807,7 +12807,7 @@
      "destination_city": "Lima",
      "destination_country": "Peru",
      "region": "South America",
-     "score": 0.8302,
+     "score": 0.8296,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -12828,7 +12828,7 @@
      "destination_city": "Seoul",
      "destination_country": "South Korea",
      "region": "Eastern Asia",
-     "score": 0.9221,
+     "score": 0.9276,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -12842,7 +12842,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.8717,
+     "score": 0.8721,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -12852,17 +12852,17 @@
      ]
     },
     {
-     "destination_key": "Madrid|Spain",
-     "destination_city": "Madrid",
-     "destination_country": "Spain",
-     "region": "Southern Europe",
-     "score": 0.8658,
+     "destination_key": "Auckland|New Zealand",
+     "destination_city": "Auckland",
+     "destination_country": "New Zealand",
+     "region": "Australia and New Zealand",
+     "score": 0.8662,
      "source": "content",
-     "best_month": "july",
+     "best_month": "march",
      "why": [
       "Closest to their Tokyo trips",
       "The Michelin coverage they travel for",
-      "Somewhere many travelers go"
+      "Flights in their range"
      ]
     }
    ]
@@ -12877,7 +12877,7 @@
      "destination_city": "Rome",
      "destination_country": "Italy",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -12891,7 +12891,7 @@
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8641,
+     "score": 0.8637,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -12905,7 +12905,7 @@
      "destination_city": "Rio de Janeiro",
      "destination_country": "Brazil",
      "region": "South America",
-     "score": 0.8623,
+     "score": 0.8615,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -12926,7 +12926,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -12936,31 +12936,31 @@
      ]
     },
     {
-     "destination_key": "Rio de Janeiro|Brazil",
-     "destination_city": "Rio de Janeiro",
-     "destination_country": "Brazil",
-     "region": "South America",
-     "score": 0.8623,
-     "source": "content",
-     "best_month": "february",
-     "why": [
-      "Closest to their Rome trips",
-      "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
-     ]
-    },
-    {
      "destination_key": "Nice|France",
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8616,
+     "score": 0.8619,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rome trips",
       "The Michelin coverage they travel for",
       "The kind of beach trip they take"
+     ]
+    },
+    {
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
+     "region": "South America",
+     "score": 0.8614,
+     "source": "content",
+     "best_month": "february",
+     "why": [
+      "Closest to their Rome trips",
+      "The Michelin coverage they travel for",
+      "As much UNESCO heritage as the places they choose"
      ]
     }
    ]
@@ -12975,7 +12975,7 @@
      "destination_city": "Barcelona",
      "destination_country": "Spain",
      "region": "Southern Europe",
-     "score": 0.9888,
+     "score": 0.9892,
      "source": "content",
      "best_month": "june",
      "why": [
@@ -12985,31 +12985,31 @@
      ]
     },
     {
-     "destination_key": "Rio de Janeiro|Brazil",
-     "destination_city": "Rio de Janeiro",
-     "destination_country": "Brazil",
-     "region": "South America",
-     "score": 0.8623,
-     "source": "content",
-     "best_month": "february",
-     "why": [
-      "Closest to their Rome trips",
-      "The Michelin coverage they travel for",
-      "As much UNESCO heritage as the places they choose"
-     ]
-    },
-    {
      "destination_key": "Nice|France",
      "destination_city": "Nice",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.8616,
+     "score": 0.8619,
      "source": "content",
      "best_month": "june",
      "why": [
       "Closest to their Rome trips",
       "The Michelin coverage they travel for",
       "The kind of beach trip they take"
+     ]
+    },
+    {
+     "destination_key": "Rio de Janeiro|Brazil",
+     "destination_city": "Rio de Janeiro",
+     "destination_country": "Brazil",
+     "region": "South America",
+     "score": 0.8614,
+     "source": "content",
+     "best_month": "february",
+     "why": [
+      "Closest to their Rome trips",
+      "The Michelin coverage they travel for",
+      "As much UNESCO heritage as the places they choose"
      ]
     }
    ]
@@ -13024,7 +13024,7 @@
      "destination_city": "Riyadh",
      "destination_country": "Saudi Arabia",
      "region": "Western Asia",
-     "score": 0.9565,
+     "score": 0.9573,
      "source": "content",
      "best_month": "november",
      "why": [
@@ -13052,7 +13052,7 @@
      "destination_city": "Buenos Aires",
      "destination_country": "Argentina",
      "region": "South America",
-     "score": 0.8613,
+     "score": 0.862,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -13073,7 +13073,7 @@
      "destination_city": "Washington",
      "destination_country": "United States",
      "region": "Northern America",
-     "score": 0.979,
+     "score": 0.9804,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -13087,7 +13087,7 @@
      "destination_city": "Paris",
      "destination_country": "France",
      "region": "Western Europe",
-     "score": 0.7175,
+     "score": 0.716,
      "source": "content",
      "best_month": "august",
      "why": [
@@ -13101,7 +13101,7 @@
      "destination_city": "London",
      "destination_country": "United Kingdom",
      "region": "Northern Europe",
-     "score": 0.7142,
+     "score": 0.7132,
      "source": "content",
      "best_month": "april",
      "why": [
@@ -13122,7 +13122,7 @@
      "destination_city": "Phnom Penh",
      "destination_country": "Cambodia",
      "region": "South-eastern Asia",
-     "score": 0.8776,
+     "score": 0.8773,
      "source": "content",
      "best_month": "january",
      "why": [
@@ -13136,7 +13136,7 @@
      "destination_city": "Cape Town",
      "destination_country": "South Africa",
      "region": "Southern Africa",
-     "score": 0.7854,
+     "score": 0.7838,
      "source": "content",
      "best_month": "february",
      "why": [
@@ -13150,7 +13150,7 @@
      "destination_city": "Sydney",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.7684,
+     "score": 0.7678,
      "source": "content",
      "best_month": "september",
      "why": [
@@ -13185,7 +13185,7 @@
      "destination_city": "Melbourne",
      "destination_country": "Australia",
      "region": "Australia and New Zealand",
-     "score": 0.8637,
+     "score": 0.8645,
      "source": "content",
      "best_month": "december",
      "why": [

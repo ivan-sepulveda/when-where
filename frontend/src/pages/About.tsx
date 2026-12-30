@@ -68,8 +68,8 @@ export default function About() {
           Files.
         </li>
         <li>
-          World Heritage sites from{" "}
-          <Ext href="https://whc.unesco.org">UNESCO World Heritage Centre</Ext>.
+          World Heritage sites from <Ext href="https://www.wikidata.org">Wikidata</Ext>, released
+          under <Ext href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</Ext>.
         </li>
         <li>
           World regions from the{" "}

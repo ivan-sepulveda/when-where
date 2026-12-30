@@ -59,9 +59,7 @@ Caveats worth knowing before trusting this number:
     produced/derivative databases in addition to attribution. This script's
     output (a per-country count) is arguably a "produced work" under ODbL's
     definitions rather than the database itself, but this hasn't been
-    legally confirmed -- flag before this goes beyond personal/internal use,
-    same posture as this project already takes with UNESCO's unresolved
-    license (see data/README.md).
+    legally confirmed -- flag before this goes beyond personal/internal use.
 
 Rate limiting: overpass-api.de's public instance allows 2 concurrent query
 slots (confirmed live via GET /api/status) and asks for reasonable, polite

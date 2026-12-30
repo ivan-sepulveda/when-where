@@ -588,195 +588,65 @@ boundary between force 9 (Strong Gale) and force 10 (Storm), i.e.
   kagglehub-fails→fallback logic, `--force-fallback`, and the raw/ copy
   behavior were also verified end-to-end with both paths mocked.
 
-### UNESCO World Heritage Sites (`scripts/multiple/fetch_unesco_world_heritage_sites.py`)
+### World Heritage Sites (`scripts/multiple/fetch_world_heritage_sites.py`)
 
-- **Source:** [UNESCO World Heritage Centre Open Data](https://data.unesco.org/pages/home/)
-  — `whc001`, the full World Heritage List export
-  (`GET data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json`),
-  one JSON record per inscribed site (1223+ sites as of this writing).
-- **License — unresolved, more restrictive than every other source in this
-  file, do not treat as CC BY:** the `whc001` dataset page on
-  data.unesco.org links its "Terms and Conditions of Use" to
-  [whc.unesco.org/en/syndication](https://whc.unesco.org/en/syndication),
-  which states "any republication, online or in any other form, of any
-  UNESCO/WHC data requires prior written authorization," that syndicated
-  content may not be modified beyond typeface/linebreaks, that it "may
-  not be sold, licensed, or otherwise assigned," and that unlisted
-  sections "may not be 'scraped' or otherwise syndicated in any manner."
-  This is a genuinely different posture from this project's other
-  sources (SimpleMaps, Eurostat, World Bank — all explicit CC BY).
-  data.unesco.org's own generic "terms-and-conditions" link resolves to
-  UNESCO's org-wide Access to Information Policy, which doesn't clarify
-  a specific reuse license for this dataset either. **Not a lawyer, not
-  legal advice** — before using this data beyond personal/internal
-  research use (e.g. before shipping it in a public product or
-  redistributing the processed file), get an explicit answer from
-  UNESCO/WHC (contact info on the syndication page) rather than relying
-  on this note.
-- **What it is:** every UNESCO World Heritage Site — name, short
-  description, category (`Cultural`/`Natural`/`Mixed`), inscription year
-  and criteria, in-danger-list status, area, country/countries,
-  transboundary flag, and coordinates. The raw export is ~24MB because
-  every record duplicates its name/description in 6 languages and
-  carries a full multi-paragraph inscription "justification" essay plus
-  a pile of image/video URLs and per-language captions — none of which
-  this project needs.
-- **Why it's here:** a culture/sightseeing-suitability signal for the
-  scoring model, per the project's TODO — e.g. a "food and culture
-  traveler" profile (see the project's example traveler profiles) can
-  weight destinations near more/more-significant heritage sites more
-  heavily, the same role Michelin restaurant data plays for food.
-- **Field reduction (`KEEP_FIELDS` at the top of the script):** kept —
-  `name_en`, `short_description_en`, `date_inscribed`, `secondary_dates`,
-  `danger` (currently on the in-danger list), `date_end` (year removed
-  from the danger list, if applicable), `danger_list` (raw danger-list
-  history string), `area_hectares`, `cultural_criteria`,
-  `natural_criteria`, `criteria_txt`, `category`, `category_id`,
-  `states_names`, `iso_codes`, `region`, `region_code`, `transboundary`,
-  `main_image_url`/`main_image_author`/`main_image_copyright`/
-  `main_image_caption_en`, `main_video_url`/`main_video_author`/
-  `main_video_caption_en`, `components_list`, `components_count`, plus
-  `lat`/`lng` (see next point). Dropped — `name_fr/es/ru/ar/zh` and
-  `short_description_fr/es/ru/ar/zh` (non-English localizations),
-  `description_en` (duplicates `short_description_en` in every record
-  checked), `justification_en` (the single biggest field per record — a
-  multi-paragraph inscription essay, not needed for scoring),
-  `main_image_caption_fr/es/ru/ar/zh` and
-  `main_video_caption_fr/es/ru/ar/zh` (non-English captions),
-  `images_urls`, `videos_urls`, `uuid`, `id_no`. These choices were
-  confirmed with the user before building the script — the initial ask
-  only named a subset of fields to drop (image captions, `images_urls`,
-  `uuid`, `id_no`, and, surprisingly, `coordinates`), so two points were
-  checked explicitly: whether to actually drop coordinates (project
-  answer: no — every other dataset here joins on `lat`/`lng`, so
-  dropping them would prevent joining a heritage site to a nearby city
-  later) and whether to also trim the *un*-mentioned but much larger
-  text fields (`justification_en`, the 5 non-English name/description
-  variants — project answer: yes, English-only, since those are what
-  actually drives the 24MB raw size).
-- **Coordinates handling:** the raw `coordinates` field is a nested
-  `{"lon": ..., "lat": ...}` object — flattened to top-level `lat`/`lng`
-  keys (`lng`, not the source's `lon`) to match the naming used
-  elsewhere in this project (`reference/tourist_cities.json`,
-  `weather_normals_<year>_by_city.json`), so a future join doesn't need
-  a rename step first. A handful of sites (mostly older/transboundary
-  entries) have no coordinates at all — `lat`/`lng` are `null` for those
-  rather than the record being dropped; `sites_missing_coordinates` in
-  the output's top-level metadata reports the count.
+- **Source:** [Wikidata](https://www.wikidata.org) — items with a World
+  Heritage Site ID (property `P757`), read through the
+  [query service](https://query.wikidata.org).
+- **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+  No permission or credit is required; the site credits Wikidata anyway.
+- **Why not UNESCO's own export:** this project used it until 2026-12-30.
+  UNESCO [asks for written permission](https://whc.unesco.org/en/syndication)
+  before its data is republished. Don't copy values from that export back in;
+  fix gaps on Wikidata, or in the script's documented tables.
+- **What it is:** every site on the World Heritage List — ID, English name,
+  inscription year, criteria, category (`Cultural`/`Natural`/`Mixed`, worked
+  out from the criteria), countries, and every location it occupies
+  (`points`, a list of `[lat, lng]`). Descriptions, photos, areas and
+  danger-list status are not included; nothing used them.
+- **Corrections by hand:** a few Wikidata entries have a wrong or missing
+  location, country or category. The tables at the top of the script list
+  each one with its reason.
+- **Known gaps:** some sites made of many places have fewer locations on
+  Wikidata than in reality, so a nearby city can miss one. The inscription
+  year is missing or differs from the official one for about 40 sites; it is
+  only used for sorting.
 - **Output:**
-  - `raw/unesco/whc001.json` — untouched download, cached (skipped on
-    rerun unless `--force-download` — UNESCO adds new inscriptions
-    roughly annually, so an occasional refresh is enough).
-  - `processed/multiple/unesco_world_heritage_sites.json`:
-    ```json
-    {
-      "source": "UNESCO World Heritage Centre Open Data (whc001) -- https://data.unesco.org/pages/home/",
-      "source_query_url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json/?lang=en&timezone=America%2FMexico_City",
-      "generated": "2026-07-27",
-      "total_sites": 1223,
-      "sites_missing_coordinates": 0,
-      "kept_fields": ["name_en", "short_description_en", "...", "lat", "lng"],
-      "dropped_fields": ["description_en", "id_no", "images_urls", "justification_en", "main_image_caption_fr", "...", "uuid", "videos_urls"],
-      "coordinates_note": "coordinates was flattened into lat/lng, not dropped -- see kept_fields",
-      "sites": [
-        {
-          "name_en": "Old Walled City of Shibam",
-          "short_description_en": "Surrounded by a fortified wall, ...",
-          "date_inscribed": "1982",
-          "category": "Cultural",
-          "states_names": ["Yemen"],
-          "iso_codes": "YE",
-          "region": "Arab States",
-          "lat": 15.92694,
-          "lng": 48.62667,
-          "...": "..."
-        }
-      ]
-    }
-    ```
+  - `raw/wikidata_world_heritage/*.csv` — query results, cached (skipped on
+    rerun unless `--force-download`; new sites are inscribed about once a
+    year).
+  - `processed/multiple/world_heritage_sites.json`
 - **Run:**
   ```
-  python scripts/multiple/fetch_unesco_world_heritage_sites.py
-  python scripts/multiple/fetch_unesco_world_heritage_sites.py --force-download
+  python scripts/multiple/fetch_world_heritage_sites.py
+  python scripts/multiple/fetch_world_heritage_sites.py --force-download
   ```
-- **Verified for real:** run end-to-end against the live 24MB export
-  (1273 sites, 29 missing coordinates) — 24.0 MB raw shrank to 3.0 MB
-  processed (13% of original). `dropped_fields` in the real output lists
-  26 keys: `description_en`, `id_no`, `images_urls`,
-  `justification_en`, `main_image_caption_ar/es/fr/ru/zh`,
-  `main_video_caption_ar/es/fr/ru/zh`, `name_ar/es/fr/ru/zh`,
-  `short_description_ar/es/fr/ru/zh`, `uuid`, `videos_urls` — computed
-  from the actual raw record keys (union across all 1273 records) rather
-  than hand-maintained, so it stays accurate if UNESCO adds/removes a
-  field later. Before this, field keep/drop, the `coordinates` →
-  `lat`/`lng` flattening, and the missing-coordinates case were also
-  checked offline against a fixture built from the exact sample record
-  the user provided (Old Walled City of Shibam, Yemen) plus a synthetic
-  record with `coordinates: null`.
+- **Checked 2026-12-30** against the list used before: the same 1,273 sites,
+  with the same countries, so country scores did not change. Of 3,069
+  cities, about 150 have one or two more or fewer sites within 50 km.
 
-### UNESCO World Heritage Sites by country (`scripts/multiple/build_unesco_sites_by_country.py`)
+### World Heritage Sites by country (`scripts/multiple/build_world_heritage_by_country.py`)
 
-- **What it does:** regroups the flat site list from
-  `unesco_world_heritage_sites.json` above into `{ iso2_code: [sites] }`
-  — reads the local processed file, no network call of its own (run
-  `fetch_unesco_world_heritage_sites.py` first).
-- **Country codes:** uses the ISO alpha-2 codes already present in each
-  site's `iso_codes` field directly — no name-matching/aliasing step
-  needed, unlike sources that only give a country *name* (which is what
-  `reference/country_aliases.json` exists for). A transboundary site
-  (comma-separated `iso_codes`, e.g. `"FR, BE"` — ~4% of the list, 51
-  sites) is listed once under **every** country it spans, not just the
-  first — each site record keeps its own `transboundary` field so this
-  is easy to tell apart from a single-country site downstream.
-- **One unassigned site:** *Old City of Jerusalem and its Walls* has no
-  `iso_codes` at all in the source (its sovereignty is disputed; UNESCO
-  lists it under `states_names: ["Jerusalem (Site proposed by Jordan)"]`
-  with no ISO code attached) — collected under top-level
-  `unassigned_sites` rather than silently dropped or force-assigned to a
-  country.
-- **Per-site fields dropped in this step (on top of what
-  `fetch_unesco_world_heritage_sites.py` already dropped):**
-  `states_names`/`iso_codes` (redundant once grouped by country) and
-  `region`/`region_code` (UNESCO's admin region, e.g. "Arab States",
-  isn't specific to any one of a transboundary site's several countries
-  — a reader grouping by country almost certainly wants their own
-  country→region mapping instead).
-- **Output:** `processed/multiple/unesco_by_country.json`:
-  ```json
-  {
-    "source": "Derived from unesco_world_heritage_sites.json -- see that file's own `source`/`source_query_url`.",
-    "generated": "2026-07-28",
-    "total_countries": 173,
-    "total_sites": 1273,
-    "total_site_country_pairs": 1378,
-    "note": "total_site_country_pairs > total_sites because transboundary sites ...",
-    "unassigned_sites": [{"name_en": "Old City of Jerusalem and its Walls", "states_names": ["..."], "reason": "..."}],
-    "sites_by_country": {
-      "MX": [{"name_en": "Historic Centre of Mexico City and Xochimilco", "date_inscribed": "1987", "lat": 19.4326, "lng": -99.1332, "...": "..."}],
-      "US": ["..."],
-      "VN": ["..."]
-    }
-  }
-  ```
-  Each country's sites are sorted by inscription year (oldest first),
-  then name.
+- **What it does:** regroups `world_heritage_sites.json` into
+  `{ iso2_code: [sites] }`. No network call; run
+  `fetch_world_heritage_sites.py` first.
+- **Transboundary sites** are listed once under **every** country they span,
+  so `total_site_country_pairs` (1378) is higher than `total_sites` (1273).
+  Each record keeps its `transboundary` field.
+- **One unassigned site:** *Old City of Jerusalem and its Walls*, whose
+  sovereignty is disputed, is under `unassigned_sites` rather than dropped or
+  assigned to a country.
+- **Output:** `processed/multiple/world_heritage_by_country.json`. Each
+  country's sites are sorted by inscription year, then name.
 - **Run:**
   ```
-  python scripts/multiple/build_unesco_sites_by_country.py
+  python scripts/multiple/build_world_heritage_by_country.py
   ```
-- **Verified for real:** run against the live processed file — 173
-  countries, 1273 sites, 1378 site-country pairs (51 transboundary
-  sites accounting for the 105-pair gap over 1273), 1 unassigned. Spot
-  checked: US (27 sites, oldest Mesa Verde National Park 1978), VN (9
-  sites, oldest Complex of Hué Monuments 1993), MX (36 sites, oldest
-  Historic Centre of Mexico City and Xochimilco 1987); confirmed a
-  transboundary site (Belfries of Belgium and France) appears under both
-  `BE` and `FR` with identical content.
 
 ### UNESCO score (`scripts/compute_unesco_score.py`)
 
 - **What it does:** turns the per-country site counts in
-  `unesco_by_country.json` into a simple, transparent 0–10 score per
+  `world_heritage_by_country.json` into a simple, transparent 0–10 score per
   country. Current formula (`score_for_site_count()`):
   ```
   SITE_COUNT == 0  -> 0
@@ -851,7 +721,7 @@ boundary between force 9 (Strong Gale) and force 10 (Storm), i.e.
   ```
   python scripts/compute_unesco_score.py
   ```
-- **Verified for real:** run against the live `unesco_by_country.json` —
+- **Verified for real:** run against the live `world_heritage_by_country.json` —
   242 countries, 173 with at least one site, 69 at exactly 0.0, max
   Italy (62 sites) → 10.0 by construction. Mexico (36 sites) → **8.72**,
   Vietnam (9) → **5.56**, Namibia (2) → **2.65** — all matching the v2→v3
@@ -1051,7 +921,7 @@ boundary between force 9 (Strong Gale) and force 10 (Storm), i.e.
   the same data reshaped into this project's usual JSON convention: a
   top-level `source`/`generated`/`total_countries`/
   `full_data_countries`/`partial_data_countries`/`no_data_countries`
-  metadata block (matching `unesco_by_country.json`,
+  metadata block (matching `world_heritage_by_country.json`,
   `monthly_scores_<year>_by_city.json`), plus a `countries` object keyed
   by ISO2 code, each value `{country_name, unesco_score, michelin_score,
   price_score, scores_averaged, overarching_score}`. Blank CSV cells
@@ -2156,8 +2026,7 @@ boundary between force 9 (Strong Gale) and force 10 (Storm), i.e.
   states: "Unless specifically noted, all information contained herein is
   in the public domain and may be used and reprinted without special
   permission. Citation of this source is required." Citation, not
-  permission — contrast with UNESCO's unresolved license and OSM's
-  share-alike ODbL.
+  permission — contrast with OSM's share-alike ODbL.
 - **Schema is unconfirmed first-hand** (this sandbox can't reach Kaggle).
   Two header conventions exist for this data — the raw IMLS release uses
   short uppercase codes (`COMMONNAME`, `DISCIPLINE`, `LATITUDE`,

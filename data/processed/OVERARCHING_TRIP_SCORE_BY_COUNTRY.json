@@ -1,6 +1,6 @@
 {
   "source": "Derived from UNESCO_SCORE_BY_COUNTRY.csv, MICHELIN_SCORE_BY_COUNTRY.csv, and PRICE_LEVEL_SCORE_BY_COUNTRY.csv via build_overarching_trip_scores.py -- see data/SCORING.md",
-  "generated": "2026-07-29",
+  "generated": "2026-12-30",
   "total_countries": 242,
   "full_data_countries": 183,
   "partial_data_countries": 59,

@@ -9,23 +9,23 @@
   "item_unit": "destination (city, country)",
   "interaction_signal": "implicit -- visits, no ratings exist in this dataset",
   "confidence_alpha": 8.0,
-  "travelers": 263,
-  "destinations": 222,
-  "destinations_matched": 181,
+  "travelers": 279,
+  "destinations": 224,
+  "destinations_matched": 183,
   "destinations_unmatched": 41,
-  "destinations_with_weather": 163,
-  "interactions": 810,
-  "trips_counted": 2864,
-  "trips_total": 2879,
+  "destinations_with_weather": 165,
+  "interactions": 916,
+  "trips_counted": 3069,
+  "trips_total": 3084,
   "layover_trips_excluded": 4,
   "trips_without_city": 11,
   "travelers_without_countable_trips": 8,
-  "travelers_with_one_destination": 160,
-  "matrix_density": 0.0143,
+  "travelers_with_one_destination": 158,
+  "matrix_density": 0.0151,
   "item_feature_count": 45,
   "user_feature_count": 48,
-  "item_cells_imputed": 998,
-  "user_cells_imputed": 737,
+  "item_cells_imputed": 1002,
+  "user_cells_imputed": 749,
   "cold_start_users": [
     "abel-magwitch",
     "agatha-christie",
@@ -38,16 +38,18 @@
     "ana-maria-matute",
     "andre-brink",
     "annie-m-g-schmidt",
-    "arthur-bedford",
     "arthur-kipps",
     "arthur-yap",
     "ba-jin",
     "bill-evans",
+    "bill-gorton",
     "bing-xin",
+    "brett-ashley",
     "carlos-drummond-de-andrade",
     "carmen-laforet",
     "carmen-martin-gaite",
     "carol-shields",
+    "catherine-barkley",
     "charley-wyman",
     "charlie-parker",
     "charlotte-bronte",
@@ -66,7 +68,6 @@
     "edgar-allan-poe",
     "edgar-degas",
     "edith-wharton",
-    "edward-prendick",
     "eileen-chang",
     "elizabeth-jolley",
     "ella-fitzgerald",
@@ -101,6 +102,7 @@
     "isaac-newton",
     "jack-london",
     "jackson-pollock",
+    "jake-barnes",
     "james-baldwin",
     "jane-austen",
     "jim-gilmore",
@@ -111,12 +113,12 @@
     "john-collins",
     "john-steinbeck",
     "jorge-amado",
-    "joseph-cavor",
     "kamala-das",
     "kang-kyeong-ae",
     "kenzaburo-oe",
     "kim-dong-ni",
     "kim-myeong-sun",
+    "krebs",
     "kurt-vonnegut",
     "l-m-montgomery",
     "lao-she",
@@ -127,6 +129,7 @@
     "lu-xun",
     "machado-de-assis",
     "mahasweta-devi",
+    "manuel-garcia",
     "manuel-orquito",
     "margaret-laurence",
     "maria-zambrano",
@@ -136,6 +139,7 @@
     "mavis-gallant",
     "maya-angelou",
     "miguel-de-cervantes",
+    "mike-campbell",
     "miles-franklin",
     "miriam-polly",
     "miss-van-campen",
@@ -156,16 +160,20 @@
     "niels-bohr",
     "nikos-kazantzakis",
     "no-cheon-myeong",
+    "ole-andreson",
     "oriana-fallaci",
     "ousha-bint-khalifa-al-suwaidi",
     "park-kyong-ni",
     "park-wan-suh",
     "patrick-white",
     "pearl-s-buck",
+    "pedro-romero",
     "pierre-auguste-renoir",
     "pramoedya-ananta-toer",
     "rabindranath-tagore",
     "ralph-simmons",
+    "rinaldi",
+    "robert-cohn",
     "robert-frost",
     "robert-louis-stevenson",
     "robertson-davies",
@@ -189,7 +197,6 @@
     "william-campbell",
     "william-faulkner",
     "william-golding",
-    "william-moreau",
     "william-shakespeare",
     "xiao-hong",
     "xuan-quynh",
@@ -198,11 +205,11 @@
     "yi-sang",
     "yun-dong-ju"
   ],
-  "evaluable_users": 85,
+  "evaluable_users": 94,
   "strategy": "leave-last-out by first_visit date",
   "min_distinct_destinations_for_holdout": 3,
-  "train_interactions": 725,
-  "test_interactions": 85,
+  "train_interactions": 822,
+  "test_interactions": 94,
   "train": [
     {
       "traveler_id": "abel-magwitch",
@@ -1785,6 +1792,46 @@
       "last_visit": "2018-09-23"
     },
     {
+      "traveler_id": "aouda",
+      "destination_key": "Lisbon|Portugal",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "aouda",
+      "destination_key": "Barcelona|Spain",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "aouda",
+      "destination_key": "Dublin|Ireland",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "aouda",
+      "destination_key": "Orlando|United States",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-08-25",
+      "last_visit": "2025-08-27"
+    },
+    {
       "traveler_id": "aphrodite",
       "destination_key": "San Jose del Cabo|Mexico",
       "visits": 5,
@@ -1985,16 +2032,6 @@
       "last_visit": "2025-07-18"
     },
     {
-      "traveler_id": "arthur-bedford",
-      "destination_key": "Buffalo|United States",
-      "visits": 5,
-      "confidence": 15.3341,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-12-22",
-      "last_visit": "2025-12-22"
-    },
-    {
       "traveler_id": "arthur-kipps",
       "destination_key": "Raleigh-durham|United States",
       "visits": 5,
@@ -2136,16 +2173,6 @@
     },
     {
       "traveler_id": "bill-gorton",
-      "destination_key": "Detroit|United States",
-      "visits": 5,
-      "confidence": 15.3341,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-06-18",
-      "last_visit": "2025-06-13"
-    },
-    {
-      "traveler_id": "bill-gorton",
       "destination_key": "Buffalo|United States",
       "visits": 5,
       "confidence": 15.3341,
@@ -2153,6 +2180,16 @@
       "last_year": 2025,
       "first_visit": "2021-10-08",
       "last_visit": "2025-10-10"
+    },
+    {
+      "traveler_id": "bill-gorton",
+      "destination_key": "Detroit|United States",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-06-18",
+      "last_visit": "2025-06-13"
     },
     {
       "traveler_id": "bill-sikes",
@@ -2206,6 +2243,16 @@
     },
     {
       "traveler_id": "brett-ashley",
+      "destination_key": "Charleston|United States",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-05-28",
+      "last_visit": "2025-05-23"
+    },
+    {
+      "traveler_id": "brett-ashley",
       "destination_key": "Miami|United States",
       "visits": 5,
       "confidence": 15.3341,
@@ -2215,14 +2262,44 @@
       "last_visit": "2025-05-09"
     },
     {
-      "traveler_id": "brett-ashley",
-      "destination_key": "Charleston|United States",
+      "traveler_id": "captain-nemo",
+      "destination_key": "Madrid|Spain",
       "visits": 5,
       "confidence": 15.3341,
       "first_year": 2021,
       "last_year": 2025,
-      "first_visit": "2021-05-28",
-      "last_visit": "2025-05-23"
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "captain-nemo",
+      "destination_key": "Lisbon|Portugal",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "captain-nemo",
+      "destination_key": "San Juan|Puerto Rico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-06-09",
+      "last_visit": "2025-06-11"
+    },
+    {
+      "traveler_id": "captain-nemo",
+      "destination_key": "Cancun|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-07-14",
+      "last_visit": "2025-07-09"
     },
     {
       "traveler_id": "carlos-drummond-de-andrade",
@@ -2266,16 +2343,6 @@
     },
     {
       "traveler_id": "catherine-barkley",
-      "destination_key": "Portland|United States",
-      "visits": 5,
-      "confidence": 15.3341,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-05-07",
-      "last_visit": "2025-05-09"
-    },
-    {
-      "traveler_id": "catherine-barkley",
       "destination_key": "Anchorage|United States",
       "visits": 5,
       "confidence": 15.3341,
@@ -2283,6 +2350,16 @@
       "last_year": 2025,
       "first_visit": "2021-06-18",
       "last_visit": "2025-06-18"
+    },
+    {
+      "traveler_id": "catherine-barkley",
+      "destination_key": "Portland|United States",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-05-07",
+      "last_visit": "2025-05-09"
     },
     {
       "traveler_id": "charles-darwin",
@@ -2463,6 +2540,26 @@
       "last_year": 2024,
       "first_visit": "2024-05-10",
       "last_visit": "2024-05-10"
+    },
+    {
+      "traveler_id": "chum-frink",
+      "destination_key": "Chicago|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-03-13",
+      "last_visit": "2023-03-13"
+    },
+    {
+      "traveler_id": "chum-frink",
+      "destination_key": "Atlanta|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-04-10",
+      "last_visit": "2023-04-10"
     },
     {
       "traveler_id": "circe",
@@ -3355,16 +3452,6 @@
       "last_visit": "2022-10-08"
     },
     {
-      "traveler_id": "edward-prendick",
-      "destination_key": "Boston|United States",
-      "visits": 5,
-      "confidence": 15.3341,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-12-22",
-      "last_visit": "2025-12-22"
-    },
-    {
       "traveler_id": "edwin-leeford",
       "destination_key": "Amsterdam|Netherlands",
       "visits": 1,
@@ -3625,16 +3712,6 @@
       "last_visit": "2025-08-29"
     },
     {
-      "traveler_id": "frederic-henry",
-      "destination_key": "Washington|United States",
-      "visits": 10,
-      "confidence": 20.1832,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-11-24",
-      "last_visit": "2025-12-22"
-    },
-    {
       "traveler_id": "gabrielle-roy",
       "destination_key": "Bali|Indonesia",
       "visits": 1,
@@ -3653,6 +3730,56 @@
       "last_year": 2025,
       "first_visit": "2018-05-28",
       "last_visit": "2025-12-22"
+    },
+    {
+      "traveler_id": "george-babbitt",
+      "destination_key": "Chicago|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-03-13",
+      "last_visit": "2023-03-13"
+    },
+    {
+      "traveler_id": "george-babbitt",
+      "destination_key": "Atlanta|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-04-10",
+      "last_visit": "2023-04-10"
+    },
+    {
+      "traveler_id": "george-babbitt",
+      "destination_key": "Denver|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-05-01",
+      "last_visit": "2023-05-01"
+    },
+    {
+      "traveler_id": "george-babbitt",
+      "destination_key": "Boston|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-06-12",
+      "last_visit": "2023-06-12"
+    },
+    {
+      "traveler_id": "george-babbitt",
+      "destination_key": "Las Vegas|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-07-10",
+      "last_visit": "2023-07-10"
     },
     {
       "traveler_id": "george-eliot",
@@ -3996,16 +4123,6 @@
     },
     {
       "traveler_id": "helen-ferguson",
-      "destination_key": "Nashville|United States",
-      "visits": 10,
-      "confidence": 20.1832,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-11-24",
-      "last_visit": "2025-12-22"
-    },
-    {
-      "traveler_id": "helen-ferguson",
       "destination_key": "Traverse City|United States",
       "visits": 10,
       "confidence": 20.1832,
@@ -4023,6 +4140,46 @@
       "last_year": 2025,
       "first_visit": "2021-12-22",
       "last_visit": "2025-12-22"
+    },
+    {
+      "traveler_id": "helena-glenarvan",
+      "destination_key": "Paris|France",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "helena-glenarvan",
+      "destination_key": "Dublin|Ireland",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "helena-glenarvan",
+      "destination_key": "Amsterdam|Netherlands",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "helena-glenarvan",
+      "destination_key": "Orlando|United States",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-08-25",
+      "last_visit": "2025-08-27"
     },
     {
       "traveler_id": "hella-haasse",
@@ -4285,6 +4442,46 @@
       "last_visit": "2024-07-18"
     },
     {
+      "traveler_id": "impey-barbicane",
+      "destination_key": "London|United Kingdom",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "impey-barbicane",
+      "destination_key": "Rome|Italy",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "impey-barbicane",
+      "destination_key": "Mexico City|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-06-09",
+      "last_visit": "2025-06-11"
+    },
+    {
+      "traveler_id": "impey-barbicane",
+      "destination_key": "Cancun|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-07-14",
+      "last_visit": "2025-07-09"
+    },
+    {
       "traveler_id": "isaac-newton",
       "destination_key": "Denver|United States",
       "visits": 20,
@@ -4423,6 +4620,46 @@
       "last_year": 2023,
       "first_visit": "2023-01-07",
       "last_visit": "2023-01-07"
+    },
+    {
+      "traveler_id": "jean-passepartout",
+      "destination_key": "Paris|France",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "jean-passepartout",
+      "destination_key": "Madrid|Spain",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "jean-passepartout",
+      "destination_key": "Amsterdam|Netherlands",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "jean-passepartout",
+      "destination_key": "Vienna|Austria",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-05-26",
+      "last_visit": "2025-05-28"
     },
     {
       "traveler_id": "jim-gilmore",
@@ -4745,16 +4982,6 @@
       "last_visit": "2023-08-01"
     },
     {
-      "traveler_id": "joseph-cavor",
-      "destination_key": "Minneapolis|United States",
-      "visits": 5,
-      "confidence": 15.3341,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-12-22",
-      "last_visit": "2025-12-22"
-    },
-    {
       "traveler_id": "kamala-das",
       "destination_key": "Bangkok|Thailand",
       "visits": 1,
@@ -5015,6 +5242,236 @@
       "last_visit": "2023-08-15"
     },
     {
+      "traveler_id": "lucile-mckelvey",
+      "destination_key": "Chicago|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-03-13",
+      "last_visit": "2023-03-13"
+    },
+    {
+      "traveler_id": "lucile-mckelvey",
+      "destination_key": "Atlanta|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-04-10",
+      "last_visit": "2023-04-10"
+    },
+    {
+      "traveler_id": "lucile-mckelvey",
+      "destination_key": "Denver|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-05-01",
+      "last_visit": "2023-05-01"
+    },
+    {
+      "traveler_id": "lucile-mckelvey",
+      "destination_key": "Boston|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-06-12",
+      "last_visit": "2023-06-12"
+    },
+    {
+      "traveler_id": "lucile-mckelvey",
+      "destination_key": "Las Vegas|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-07-10",
+      "last_visit": "2023-07-10"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Las Vegas|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-09-15",
+      "last_visit": "2023-09-15"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Anaheim|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-09-20",
+      "last_visit": "2023-09-20"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "San Diego|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-09-21",
+      "last_visit": "2023-09-21"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Phoenix|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-09-23",
+      "last_visit": "2023-09-23"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Los Angeles|United States",
+      "visits": 2,
+      "confidence": 9.7889,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-09-24",
+      "last_visit": "2023-09-27"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Palm Springs|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-09-30",
+      "last_visit": "2023-09-30"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Chicago|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-04",
+      "last_visit": "2023-10-04"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Indianapolis|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-06",
+      "last_visit": "2023-10-06"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "New York|United States",
+      "visits": 2,
+      "confidence": 9.7889,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-08",
+      "last_visit": "2023-10-22"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Miami|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-11",
+      "last_visit": "2023-10-11"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Boston|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-18",
+      "last_visit": "2023-10-18"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Washington, D.C.|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-20",
+      "last_visit": "2023-10-20"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Newark|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-21",
+      "last_visit": "2023-10-21"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Oklahoma City|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-26",
+      "last_visit": "2023-10-26"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "McAllen|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-28",
+      "last_visit": "2023-10-28"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Dallas|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-10-29",
+      "last_visit": "2023-10-29"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Houston|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-11-02",
+      "last_visit": "2023-11-02"
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "San Antonio|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-11-04",
+      "last_visit": "2023-11-04"
+    },
+    {
       "traveler_id": "machado-de-assis",
       "destination_key": "Rio de Janeiro|Brazil",
       "visits": 1,
@@ -5085,6 +5542,166 @@
       "last_visit": "2023-09-15"
     },
     {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Oakland|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-07-16",
+      "last_visit": "2024-07-16"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Las Vegas|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-07-19",
+      "last_visit": "2024-07-19"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Phoenix|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-07-20",
+      "last_visit": "2024-07-20"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Dallas|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-07-22",
+      "last_visit": "2024-07-22"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Houston|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-07-24",
+      "last_visit": "2024-07-24"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Orlando|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-07-26",
+      "last_visit": "2024-07-26"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Miami|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-07-27",
+      "last_visit": "2024-07-27"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Atlanta|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-07-30",
+      "last_visit": "2024-07-30"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Washington, D.C.|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-08-02",
+      "last_visit": "2024-08-02"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Philadelphia|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-08-03",
+      "last_visit": "2024-08-03"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Toronto|Canada",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-08-06",
+      "last_visit": "2024-08-06"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "New York|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-08-08",
+      "last_visit": "2024-08-08"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Boston|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-08-11",
+      "last_visit": "2024-08-11"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Chicago|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-08-13",
+      "last_visit": "2024-08-13"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Denver|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-08-15",
+      "last_visit": "2024-08-15"
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "Salt Lake City|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2024,
+      "last_year": 2024,
+      "first_visit": "2024-08-16",
+      "last_visit": "2024-08-16"
+    },
+    {
       "traveler_id": "marie-curie",
       "destination_key": "Buenos Aires|Argentina",
       "visits": 16,
@@ -5103,6 +5720,46 @@
       "last_year": 2023,
       "first_visit": "2023-10-10",
       "last_visit": "2023-10-10"
+    },
+    {
+      "traveler_id": "mary-grant",
+      "destination_key": "Barcelona|Spain",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "mary-grant",
+      "destination_key": "Lisbon|Portugal",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "mary-grant",
+      "destination_key": "Cancun|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-06-09",
+      "last_visit": "2025-06-11"
+    },
+    {
+      "traveler_id": "mary-grant",
+      "destination_key": "San Juan|Puerto Rico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-07-14",
+      "last_visit": "2025-07-09"
     },
     {
       "traveler_id": "mary-shelley",
@@ -5183,6 +5840,46 @@
       "last_year": 2025,
       "first_visit": "2021-01-18",
       "last_visit": "2025-08-18"
+    },
+    {
+      "traveler_id": "michel-ardan",
+      "destination_key": "Paris|France",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "michel-ardan",
+      "destination_key": "Madrid|Spain",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "michel-ardan",
+      "destination_key": "Amsterdam|Netherlands",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "michel-ardan",
+      "destination_key": "Cancun|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-08-25",
+      "last_visit": "2025-08-27"
     },
     {
       "traveler_id": "miguel-de-cervantes",
@@ -5685,6 +6382,46 @@
       "last_visit": "2024-07-22"
     },
     {
+      "traveler_id": "nadia-fedor",
+      "destination_key": "London|United Kingdom",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "nadia-fedor",
+      "destination_key": "Keflavik|Iceland",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "nadia-fedor",
+      "destination_key": "Mexico City|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-06-09",
+      "last_visit": "2025-06-11"
+    },
+    {
+      "traveler_id": "nadia-fedor",
+      "destination_key": "Cancun|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-07-14",
+      "last_visit": "2025-07-09"
+    },
+    {
       "traveler_id": "nancy-sikes",
       "destination_key": "Nice|France",
       "visits": 1,
@@ -5785,6 +6522,46 @@
       "last_visit": "2024-07-15"
     },
     {
+      "traveler_id": "ned-land",
+      "destination_key": "Paris|France",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "ned-land",
+      "destination_key": "Tokyo|Japan",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "ned-land",
+      "destination_key": "Barcelona|Spain",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "ned-land",
+      "destination_key": "Lisbon|Portugal",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-05-26",
+      "last_visit": "2025-05-28"
+    },
+    {
       "traveler_id": "nguyen-du",
       "destination_key": "Bangkok|Thailand",
       "visits": 1,
@@ -5807,12 +6584,12 @@
     {
       "traveler_id": "nick-adams",
       "destination_key": "Traverse City|United States",
-      "visits": 25,
-      "confidence": 27.0648,
+      "visits": 15,
+      "confidence": 23.1807,
       "first_year": 2021,
       "last_year": 2025,
       "first_visit": "2021-06-18",
-      "last_visit": "2025-12-22"
+      "last_visit": "2025-10-10"
     },
     {
       "traveler_id": "nieh-hualing",
@@ -6055,6 +6832,46 @@
       "last_visit": "2024-07-18"
     },
     {
+      "traveler_id": "otto-lidenbrock",
+      "destination_key": "Copenhagen|Denmark",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "otto-lidenbrock",
+      "destination_key": "London|United Kingdom",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "otto-lidenbrock",
+      "destination_key": "Amsterdam|Netherlands",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "otto-lidenbrock",
+      "destination_key": "Cancun|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-07-14",
+      "last_visit": "2025-07-09"
+    },
+    {
       "traveler_id": "ousha-bint-khalifa-al-suwaidi",
       "destination_key": "Dubai|United Arab Emirates",
       "visits": 1,
@@ -6186,16 +7003,6 @@
     },
     {
       "traveler_id": "pedro-romero",
-      "destination_key": "Phoenix|United States",
-      "visits": 5,
-      "confidence": 15.3341,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-06-18",
-      "last_visit": "2025-06-18"
-    },
-    {
-      "traveler_id": "pedro-romero",
       "destination_key": "Denver|United States",
       "visits": 5,
       "confidence": 15.3341,
@@ -6203,6 +7010,16 @@
       "last_year": 2025,
       "first_visit": "2021-07-02",
       "last_visit": "2025-07-02"
+    },
+    {
+      "traveler_id": "pedro-romero",
+      "destination_key": "Phoenix|United States",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-06-18",
+      "last_visit": "2025-06-18"
     },
     {
       "traveler_id": "persephone",
@@ -6303,6 +7120,86 @@
       "last_year": 2025,
       "first_visit": "2019-07-18",
       "last_visit": "2025-07-18"
+    },
+    {
+      "traveler_id": "phileas-fogg",
+      "destination_key": "London|United Kingdom",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "phileas-fogg",
+      "destination_key": "Rome|Italy",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "phileas-fogg",
+      "destination_key": "Paris|France",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-04-28",
+      "last_visit": "2025-04-30"
+    },
+    {
+      "traveler_id": "phileas-fogg",
+      "destination_key": "Orlando|United States",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-08-25",
+      "last_visit": "2025-08-27"
+    },
+    {
+      "traveler_id": "pierre-aronnax",
+      "destination_key": "Copenhagen|Denmark",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-01-13",
+      "last_visit": "2025-01-08"
+    },
+    {
+      "traveler_id": "pierre-aronnax",
+      "destination_key": "Keflavik|Iceland",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-03-03",
+      "last_visit": "2025-03-05"
+    },
+    {
+      "traveler_id": "pierre-aronnax",
+      "destination_key": "Madrid|Spain",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-05-26",
+      "last_visit": "2025-05-28"
+    },
+    {
+      "traveler_id": "pierre-aronnax",
+      "destination_key": "Cancun|Mexico",
+      "visits": 5,
+      "confidence": 15.3341,
+      "first_year": 2021,
+      "last_year": 2025,
+      "first_visit": "2021-07-14",
+      "last_visit": "2025-07-09"
     },
     {
       "traveler_id": "pierre-auguste-renoir",
@@ -7085,6 +7982,26 @@
       "last_visit": "2024-03-10"
     },
     {
+      "traveler_id": "tanis-judique",
+      "destination_key": "Chicago|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-03-13",
+      "last_visit": "2023-03-13"
+    },
+    {
+      "traveler_id": "tanis-judique",
+      "destination_key": "Atlanta|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-04-10",
+      "last_visit": "2023-04-10"
+    },
+    {
       "traveler_id": "thelonious-monk",
       "destination_key": "Sydney|Australia",
       "visits": 4,
@@ -7225,6 +8142,56 @@
       "last_visit": "2022-02-05"
     },
     {
+      "traveler_id": "vergil-gunch",
+      "destination_key": "Chicago|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-03-13",
+      "last_visit": "2023-03-13"
+    },
+    {
+      "traveler_id": "vergil-gunch",
+      "destination_key": "Atlanta|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-04-10",
+      "last_visit": "2023-04-10"
+    },
+    {
+      "traveler_id": "vergil-gunch",
+      "destination_key": "Denver|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-05-01",
+      "last_visit": "2023-05-01"
+    },
+    {
+      "traveler_id": "vergil-gunch",
+      "destination_key": "Boston|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-06-12",
+      "last_visit": "2023-06-12"
+    },
+    {
+      "traveler_id": "vergil-gunch",
+      "destination_key": "Las Vegas|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-07-10",
+      "last_visit": "2023-07-10"
+    },
+    {
       "traveler_id": "virginia-woolf",
       "destination_key": "London|United Kingdom",
       "visits": 1,
@@ -7303,16 +8270,6 @@
       "last_year": 2023,
       "first_visit": "2023-03-05",
       "last_visit": "2023-03-05"
-    },
-    {
-      "traveler_id": "william-moreau",
-      "destination_key": "Charleston|United States",
-      "visits": 5,
-      "confidence": 15.3341,
-      "first_year": 2021,
-      "last_year": 2025,
-      "first_visit": "2021-12-22",
-      "last_visit": "2025-12-22"
     },
     {
       "traveler_id": "william-shakespeare",
@@ -7453,6 +8410,26 @@
       "last_year": 2025,
       "first_visit": "2017-08-18",
       "last_visit": "2025-08-18"
+    },
+    {
+      "traveler_id": "zilla-riesling",
+      "destination_key": "Chicago|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-03-13",
+      "last_visit": "2023-03-13"
+    },
+    {
+      "traveler_id": "zilla-riesling",
+      "destination_key": "Atlanta|United States",
+      "visits": 1,
+      "confidence": 6.5452,
+      "first_year": 2023,
+      "last_year": 2023,
+      "first_visit": "2023-04-10",
+      "last_visit": "2023-04-10"
     }
   ],
   "test": [
@@ -7473,6 +8450,12 @@
       "destination_key": "Denpasar|Indonesia",
       "first_visit": "2018-10-07",
       "visits": 1
+    },
+    {
+      "traveler_id": "aouda",
+      "destination_key": "Rome|Italy",
+      "first_visit": "2021-09-08",
+      "visits": 5
     },
     {
       "traveler_id": "aphrodite",
@@ -7511,28 +8494,16 @@
       "visits": 4
     },
     {
-      "traveler_id": "bill-gorton",
-      "destination_key": "Minneapolis|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
-    },
-    {
       "traveler_id": "bill-sikes",
       "destination_key": "Belfast|United Kingdom",
       "first_visit": "2025-06-27",
       "visits": 1
     },
     {
-      "traveler_id": "brett-ashley",
-      "destination_key": "Savannah|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
-    },
-    {
-      "traveler_id": "catherine-barkley",
-      "destination_key": "Spokane|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
+      "traveler_id": "captain-nemo",
+      "destination_key": "Charleston|United States",
+      "first_visit": "2021-08-25",
+      "visits": 5
     },
     {
       "traveler_id": "charles-darwin",
@@ -7551,6 +8522,12 @@
       "destination_key": "Dallas|United States",
       "first_visit": "2017-05-04",
       "visits": 6
+    },
+    {
+      "traveler_id": "chum-frink",
+      "destination_key": "Las Vegas|United States",
+      "first_visit": "2023-07-10",
+      "visits": 1
     },
     {
       "traveler_id": "circe",
@@ -7631,6 +8608,12 @@
       "visits": 1
     },
     {
+      "traveler_id": "george-babbitt",
+      "destination_key": "Orlando|United States",
+      "first_visit": "2023-08-07",
+      "visits": 1
+    },
+    {
       "traveler_id": "georgia-o-keeffe",
       "destination_key": "Merida|Mexico",
       "first_visit": "2025-01-11",
@@ -7653,6 +8636,12 @@
       "destination_key": "Rome|Italy",
       "first_visit": "2025-07-11",
       "visits": 1
+    },
+    {
+      "traveler_id": "helena-glenarvan",
+      "destination_key": "London|United Kingdom",
+      "first_visit": "2021-09-08",
+      "visits": 5
     },
     {
       "traveler_id": "hera",
@@ -7679,6 +8668,12 @@
       "visits": 2
     },
     {
+      "traveler_id": "impey-barbicane",
+      "destination_key": "San Juan|Puerto Rico",
+      "first_visit": "2021-08-25",
+      "visits": 5
+    },
+    {
       "traveler_id": "jack-brennan",
       "destination_key": "Toronto|Canada",
       "first_visit": "2017-11-11",
@@ -7691,10 +8686,10 @@
       "visits": 1
     },
     {
-      "traveler_id": "jake-barnes",
-      "destination_key": "Chicago|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
+      "traveler_id": "jean-passepartout",
+      "destination_key": "San Juan|Puerto Rico",
+      "first_visit": "2021-08-25",
+      "visits": 5
     },
     {
       "traveler_id": "joaquin-sorolla",
@@ -7721,22 +8716,34 @@
       "visits": 4
     },
     {
-      "traveler_id": "krebs",
-      "destination_key": "Chicago|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
-    },
-    {
       "traveler_id": "lord-rymel",
       "destination_key": "Washington|United States",
       "first_visit": "2026-08-15",
       "visits": 1
     },
     {
-      "traveler_id": "manuel-garcia",
-      "destination_key": "El Paso|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
+      "traveler_id": "lucile-mckelvey",
+      "destination_key": "Orlando|United States",
+      "first_visit": "2023-08-07",
+      "visits": 1
+    },
+    {
+      "traveler_id": "luis-miguel",
+      "destination_key": "Austin|United States",
+      "first_visit": "2023-11-05",
+      "visits": 1
+    },
+    {
+      "traveler_id": "maria-zardoya",
+      "destination_key": "San Diego|United States",
+      "first_visit": "2024-08-18",
+      "visits": 1
+    },
+    {
+      "traveler_id": "mary-grant",
+      "destination_key": "Orlando|United States",
+      "first_visit": "2021-08-25",
+      "visits": 5
     },
     {
       "traveler_id": "medusa",
@@ -7745,10 +8752,10 @@
       "visits": 4
     },
     {
-      "traveler_id": "mike-campbell",
-      "destination_key": "Richmond|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
+      "traveler_id": "michel-ardan",
+      "destination_key": "London|United Kingdom",
+      "first_visit": "2021-09-08",
+      "visits": 5
     },
     {
       "traveler_id": "miles-davis",
@@ -7805,6 +8812,12 @@
       "visits": 9
     },
     {
+      "traveler_id": "nadia-fedor",
+      "destination_key": "Orlando|United States",
+      "first_visit": "2021-08-25",
+      "visits": 5
+    },
+    {
       "traveler_id": "nancy-sikes",
       "destination_key": "Madrid|Spain",
       "first_visit": "2025-08-09",
@@ -7815,6 +8828,12 @@
       "destination_key": "San Francisco|United States",
       "first_visit": "2020-10-04",
       "visits": 3
+    },
+    {
+      "traveler_id": "ned-land",
+      "destination_key": "Cancun|Mexico",
+      "first_visit": "2021-08-25",
+      "visits": 5
     },
     {
       "traveler_id": "nikola-tesla",
@@ -7829,12 +8848,6 @@
       "visits": 5
     },
     {
-      "traveler_id": "ole-andreson",
-      "destination_key": "Minneapolis|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
-    },
-    {
       "traveler_id": "oliver-twist",
       "destination_key": "Amsterdam|Netherlands",
       "first_visit": "2025-06-13",
@@ -7845,6 +8858,12 @@
       "destination_key": "Dallas|United States",
       "first_visit": "2018-11-04",
       "visits": 4
+    },
+    {
+      "traveler_id": "otto-lidenbrock",
+      "destination_key": "Rome|Italy",
+      "first_visit": "2021-09-08",
+      "visits": 5
     },
     {
       "traveler_id": "pablo-picasso",
@@ -7859,12 +8878,6 @@
       "visits": 4
     },
     {
-      "traveler_id": "pedro-romero",
-      "destination_key": "Miami|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
-    },
-    {
       "traveler_id": "persephone",
       "destination_key": "Portland|United States",
       "first_visit": "2021-05-04",
@@ -7875,6 +8888,18 @@
       "destination_key": "Washington|United States",
       "first_visit": "2019-10-04",
       "visits": 4
+    },
+    {
+      "traveler_id": "phileas-fogg",
+      "destination_key": "Athens|Greece",
+      "first_visit": "2021-09-08",
+      "visits": 5
+    },
+    {
+      "traveler_id": "pierre-aronnax",
+      "destination_key": "Orlando|United States",
+      "first_visit": "2021-08-25",
+      "visits": 5
     },
     {
       "traveler_id": "poseidon",
@@ -7901,18 +8926,6 @@
       "visits": 1
     },
     {
-      "traveler_id": "rinaldi",
-      "destination_key": "Boston|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
-    },
-    {
-      "traveler_id": "robert-cohn",
-      "destination_key": "Chicago|United States",
-      "first_visit": "2021-11-24",
-      "visits": 10
-    },
-    {
       "traveler_id": "rose-maylie",
       "destination_key": "Rome|Italy",
       "first_visit": "2025-07-11",
@@ -7937,6 +8950,12 @@
       "visits": 8
     },
     {
+      "traveler_id": "tanis-judique",
+      "destination_key": "Las Vegas|United States",
+      "first_visit": "2023-07-10",
+      "visits": 1
+    },
+    {
       "traveler_id": "thelonious-monk",
       "destination_key": "Brisbane|Australia",
       "first_visit": "2020-10-10",
@@ -7955,6 +8974,12 @@
       "visits": 1
     },
     {
+      "traveler_id": "vergil-gunch",
+      "destination_key": "Orlando|United States",
+      "first_visit": "2023-08-07",
+      "visits": 1
+    },
+    {
       "traveler_id": "wes-montgomery",
       "destination_key": "Shanghai|China",
       "first_visit": "2017-10-14",
@@ -7965,6 +8990,12 @@
       "destination_key": "San Francisco|United States",
       "first_visit": "2017-11-04",
       "visits": 5
+    },
+    {
+      "traveler_id": "zilla-riesling",
+      "destination_key": "Las Vegas|United States",
+      "first_visit": "2023-07-10",
+      "visits": 1
     }
   ]
 }
